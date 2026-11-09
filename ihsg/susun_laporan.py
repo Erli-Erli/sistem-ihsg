@@ -18,7 +18,6 @@ from .umum import (AKAR, WIB, pct, pengaturan, rp, rp_singkat, sekarang, tgl_pan
 
 BLOK = ["global", "asing", "teknikal", "berita"]
 JUDUL = {"pagi": "PAGI", "siang": "SIANG", "sore": "SORE"}
-JAM = {"pagi": "08.30", "siang": "12.15", "sore": "16.30"}
 
 
 class MasukanSalah(ValueError):
@@ -195,7 +194,8 @@ def teks_laporan(snap, lap, skor, ket, pr, cat) -> str:
     sesi = snap["sesi"]
     hari = _d(snap["tanggal"])
     ih = snap["ihsg"]
-    t = [f"IHSG {JUDUL[sesi]} — {tgl_panjang(hari)} ({JAM[sesi]})"]
+    jam = datetime.fromisoformat(lap["waktu_run"]).astimezone(WIB).strftime("%H.%M")
+    t = [f"IHSG {JUDUL[sesi]} — {tgl_panjang(hari)} ({jam})"]
     for p in snap.get("peringatan", []):
         t.append(f"⚠ {p}")
 

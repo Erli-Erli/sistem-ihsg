@@ -18,7 +18,7 @@ Jangan menghitungnya sendiri, dan jangan mengubah angka hasil program.
    - Jalankan `git pull` lalu `pip install -r requirements.txt` (tambahkan `--break-system-packages` bila perlu).
    - Baca `snapshot/terbaru.json`, lalu cek dua hal:
      - Jika `hari_bursa` bernilai false, berhenti. Jangan menulis apa pun.
-     - Jika `tanggal` bukan hari ini (WIB) atau `sesi` tidak cocok, berarti snapshot belum datang. Kerjakan langkah 2 dulu, lalu jalankan `git pull` lagi. Jika snapshot masih belum cocok, berhenti dan tulis ringkasan singkat bahwa snapshot terlambat. Jangan memakai snapshot lama.
+     - Jika `tanggal` bukan hari ini (WIB) atau `sesi` tidak cocok, berarti jadwal GitHub terlambat atau terlewat. Jalankan sendiri workflow snapshot sesi itu: `env -u GH_TOKEN gh workflow run pagi.yml` (atau `siang.yml` / `sore.yml`) `-R Erli-Erli/sistem-ihsg`. Sambil menunggu (biasanya 2–5 menit; sore bisa sampai 15 menit), kerjakan langkah 2. Lalu `git pull` dan cek lagi. Jika setelah ±20 menit snapshot masih belum cocok, berhenti dan tulis ringkasan singkat bahwa snapshot terlambat. Jangan memakai snapshot lama.
 2. Cari berita dengan pencarian web, sejak laporan terakhir. Yang dicari per sesi:
    - Pagi:
      - Pasar AS dan global semalam.

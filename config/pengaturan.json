@@ -1,0 +1,17 @@
+{
+  "versi_aturan": "1.0",
+  "versi_instruksi": "1.0",
+  "modal_contoh": 10000000,
+  "risiko_per_posisi": 0.01,
+  "bobot": {"global": 0.25, "asing": 0.30, "teknikal": 0.25, "berita": 0.20},
+  "peluang_per_skor": 0.05,
+  "batas_peluang": [0.40, 0.60],
+  "atr_rentang": 0.75,
+  "pengali_rentang_peristiwa": 1.5,
+  "filter": {"nilai_min_20h": 10000000000, "harga_min": 200},
+  "asing_ambang_net_reguler": 300000000000,
+  "berita_jendela_jam": 18,
+  "berita_ambang": [0.5, 1.2],
+  "pantau_jumlah": 7,
+  "pantau_maks_per_sektor": 2
+}

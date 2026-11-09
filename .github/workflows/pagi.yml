@@ -1,0 +1,37 @@
+name: Pagi — data, berita, snapshot
+# 07.35 WIB (00.35 UTC), Senin–Jumat. Claude membaca snapshot pukul 08.30.
+on:
+  schedule:
+    - cron: "35 0 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tulis-repo
+  cancel-in-progress: false
+jobs:
+  jalan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      TZ: Asia/Jakarta
+      DATABASE_URL_ETL: ${{ secrets.DATABASE_URL_ETL }}
+      DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m ihsg.seed
+      - name: Harga saham (cadangan bila sore kemarin gagal) dan data global
+        run: python -m ihsg.ambil_harga
+      - name: Berita RSS
+        run: python -m ihsg.ambil_berita
+        continue-on-error: true
+      - name: Daftar pantau mingguan (hanya bila minggu ini belum ada)
+        run: python -m ihsg.pilih_pantau
+      - run: python -m ihsg.snapshot --sesi pagi
+      - name: Simpan snapshot ke repositori
+        run: bash alat/commit_snapshot.sh pagi

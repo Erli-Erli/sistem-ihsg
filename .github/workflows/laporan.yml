@@ -1,0 +1,34 @@
+name: Laporan — simpan ke database dan kirim Telegram
+# Berjalan setiap kali Claude mengirim file ke folder laporan/,
+# plus jadwal cadangan untuk mengulang pengiriman yang gagal.
+on:
+  push:
+    paths:
+      - "laporan/**"
+  schedule:
+    - cron: "55 1,5,9 * * 1-5"   # 08.55, 12.55, 16.55 WIB
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: laporan
+  cancel-in-progress: false
+jobs:
+  jalan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Jakarta
+      DATABASE_URL_ETL: ${{ secrets.DATABASE_URL_ETL }}
+      DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m ihsg.simpan_laporan
+      - run: python -m ihsg.kirim_telegram

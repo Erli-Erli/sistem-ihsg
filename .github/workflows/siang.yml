@@ -1,0 +1,32 @@
+name: Siang — berita, harga sesi I, snapshot
+# 12.02 WIB (05.02 UTC). Claude membaca snapshot pukul 12.20.
+on:
+  schedule:
+    - cron: "2 5 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tulis-repo
+  cancel-in-progress: false
+jobs:
+  jalan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Jakarta
+      DATABASE_URL_ETL: ${{ secrets.DATABASE_URL_ETL }}
+      DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Berita RSS
+        run: python -m ihsg.ambil_berita
+        continue-on-error: true
+      - run: python -m ihsg.snapshot --sesi siang
+      - name: Simpan snapshot ke repositori
+        run: bash alat/commit_snapshot.sh siang

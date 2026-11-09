@@ -1,0 +1,28 @@
+name: Uji sambungan (jalankan manual saat setup)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Jakarta
+      DATABASE_URL_ETL: ${{ secrets.DATABASE_URL_ETL }}
+      DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Peran etl_penulis bisa menulis data master
+        run: python -m ihsg.seed
+      - name: Peran claude_analis bisa membaca
+        run: python -m ihsg.evaluasi --ringkas
+      - name: Telegram
+        run: python -m ihsg.kirim_telegram --uji

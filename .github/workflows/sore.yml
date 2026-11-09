@@ -1,0 +1,37 @@
+name: Sore — harga penutupan, evaluasi, snapshot
+# 16.15 WIB (09.15 UTC). Menunggu s.d. 10 menit sampai bar IHSG hari ini muncul.
+# Claude membaca snapshot pukul 16.40.
+on:
+  schedule:
+    - cron: "15 9 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tulis-repo
+  cancel-in-progress: false
+jobs:
+  jalan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Asia/Jakarta
+      DATABASE_URL_ETL: ${{ secrets.DATABASE_URL_ETL }}
+      DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m ihsg.seed
+      - run: python -m ihsg.ambil_harga --tunggu 600
+      - name: Berita RSS
+        run: python -m ihsg.ambil_berita
+        continue-on-error: true
+      - name: Nilai prediksi dan kandidat
+        run: python -m ihsg.evaluasi
+      - run: python -m ihsg.snapshot --sesi sore
+      - name: Simpan snapshot ke repositori
+        run: bash alat/commit_snapshot.sh sore

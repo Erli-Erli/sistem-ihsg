@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -23,10 +24,29 @@ BATAS = 4000  # batas Telegram 4096 karakter per pesan
 
 
 def _rahasia() -> tuple[str, str]:
-    tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not tok or not chat:
-        sys.exit("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID belum diisi di GitHub Secrets.")
+    """Ambil token dan ID chat. Spasi, baris baru, atau teks lain yang ikut tersalin diabaikan."""
+    mentah_tok = os.environ.get("TELEGRAM_BOT_TOKEN") or ""
+    mentah_chat = os.environ.get("TELEGRAM_CHAT_ID") or ""
+    m = re.search(r"\d{6,}:[A-Za-z0-9_-]{30,}", mentah_tok)
+    c = re.search(r"-?\d{5,}", mentah_chat)
+    if not m:
+        sys.exit("TELEGRAM_BOT_TOKEN kosong atau bentuknya bukan token bot (angka:huruf-acak).")
+    if not c:
+        sys.exit("TELEGRAM_CHAT_ID kosong atau bukan angka.")
+    tok, chat = m.group(0), c.group(0)
+    if chat == tok.split(":")[0]:
+        sys.exit("TELEGRAM_CHAT_ID berisi nomor bot. Isi dengan ID akun Telegram Anda.")
     return tok, chat
+
+
+def cek_bot() -> str:
+    """Tanya Telegram siapa pemilik token ini (getMe). Mengembalikan @username bot."""
+    tok, _ = _rahasia()
+    try:
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/getMe", timeout=30) as r:
+            return "@" + json.loads(r.read())["result"]["username"]
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"token ditolak Telegram (HTTP {e.code}); pakai token terbaru dari @BotFather") from None
 
 
 def _potong(teks: str) -> list[str]:
@@ -67,6 +87,9 @@ def utama() -> None:
     ap.add_argument("--uji", action="store_true")
     a = ap.parse_args()
     if a.uji:
+        tok, chat = _rahasia()
+        print(f"token: {len(tok)} karakter, nomor bot {tok.split(':')[0]}; chat_id {len(chat)} digit")
+        print(f"token dikenali sebagai {cek_bot()}")
         kirim("Uji kirim dari GitHub Actions: sistem IHSG tersambung.")
         print("pesan uji terkirim")
         return

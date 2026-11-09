@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Cadangan (pg_dump) dengan peran baca
         run: |
-          docker run --rm -e URL="$DATABASE_URL_ANALIS" -v "$PWD:/out" postgres:17 \
+          docker run --rm -e URL="$DATABASE_URL_ANALIS" -v "$PWD:/out" postgres:18 \
             sh -c 'pg_dump "$URL" --no-owner --no-privileges -Fc -f /out/cadangan.dump'
           ls -lh cadangan.dump
       - uses: actions/upload-artifact@v4

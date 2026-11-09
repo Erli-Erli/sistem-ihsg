@@ -53,20 +53,24 @@ def ambil_saham(c) -> dict:
         if df.empty:
             ringkas["gagal"].append(kode)
             continue
+        baris = []
         for t, r in df.iterrows():
             if pd.isna(r.get("Close")):
                 continue
             vol = int(r["Volume"]) if not pd.isna(r.get("Volume")) else None
             nilai = float(r["Close"]) * vol if (vol and kode != "IHSG") else None
-            c.execute(
-                """INSERT INTO pasar.harga_harian (kode, tanggal, open, high, low, close, volume, nilai)
-                   VALUES (%s,%s,%s,%s,%s,%s,%s,%s)
-                   ON CONFLICT (kode, tanggal) DO UPDATE SET open=EXCLUDED.open, high=EXCLUDED.high,
-                     low=EXCLUDED.low, close=EXCLUDED.close, volume=EXCLUDED.volume, nilai=EXCLUDED.nilai,
-                     fetched_at=now()""",
-                (kode, t.date(), _angka(r["Open"]), _angka(r["High"]), _angka(r["Low"]),
-                 float(r["Close"]), vol, nilai),
-            )
+            baris.append((kode, t.date(), _angka(r["Open"]), _angka(r["High"]), _angka(r["Low"]),
+                          float(r["Close"]), vol, nilai))
+        # dikirim sekaligus (pipeline) — jauh lebih cepat dari satu per satu lintas benua
+        c.executemany(
+            """INSERT INTO pasar.harga_harian (kode, tanggal, open, high, low, close, volume, nilai)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s)
+               ON CONFLICT (kode, tanggal) DO UPDATE SET open=EXCLUDED.open, high=EXCLUDED.high,
+                 low=EXCLUDED.low, close=EXCLUDED.close, volume=EXCLUDED.volume, nilai=EXCLUDED.nilai,
+                 fetched_at=now()""",
+            baris,
+        )
+        c.connection.commit()
         ringkas["ok"] += 1
     return ringkas
 
@@ -83,15 +87,15 @@ def ambil_global(c) -> dict:
             continue
         df = df.dropna(subset=["Close"])
         df["chg"] = df["Close"].pct_change() * 100
-        for t, r in df.iterrows():
-            c.execute(
-                """INSERT INTO pasar.global_harian (simbol, tanggal, close, perubahan_pct)
-                   VALUES (%s,%s,%s,%s)
-                   ON CONFLICT (simbol, tanggal) DO UPDATE SET close=EXCLUDED.close,
-                     perubahan_pct=COALESCE(EXCLUDED.perubahan_pct, pasar.global_harian.perubahan_pct),
-                     fetched_at=now()""",
-                (s, t.date(), float(r["Close"]), _angka(r["chg"])),
-            )
+        c.executemany(
+            """INSERT INTO pasar.global_harian (simbol, tanggal, close, perubahan_pct)
+               VALUES (%s,%s,%s,%s)
+               ON CONFLICT (simbol, tanggal) DO UPDATE SET close=EXCLUDED.close,
+                 perubahan_pct=COALESCE(EXCLUDED.perubahan_pct, pasar.global_harian.perubahan_pct),
+                 fetched_at=now()""",
+            [(s, t.date(), float(r["Close"]), _angka(r["chg"])) for t, r in df.iterrows()],
+        )
+        c.connection.commit()
         ringkas["ok"] += 1
     return ringkas
 

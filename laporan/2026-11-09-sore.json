@@ -1,0 +1,117 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-09",
+ "sesi": "sore",
+ "waktu_run": "2026-11-09T16:47:48.566670+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-09T16:43:44.176490+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +2,4%, Nasdaq +1,1%, S&P +0,3%, yield AS 4,86% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 9 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "di bawah MA20 5.275, di bawah MA50 5.919; LQ45 naik 25/turun 18"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,23 dari 13 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 4956.6,
+   "rentang_atas": 5190.94,
+   "harga_acuan": 5073.77,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-10"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 262,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IHSG naik 0,46% tetapi penguatan sesi I 0,82% terpangkas; masih di bawah MA20"
+  },
+  {
+   "artikel_id": 271,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "laba BMRI s.d. Oktober Rp46,5 T; melengkapi kinerja bank besar yang solid"
+  },
+  {
+   "artikel_id": 282,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "rencana buyback BBRI Rp1 T menopang permintaan saham bank besar"
+  },
+  {
+   "artikel_id": 383,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sukuk BRIS oversubscribed; positif emiten, dampak indeks kecil"
+  },
+  {
+   "artikel_id": 265,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat tipis di Rp18.070, masih dekat level lemah"
+  },
+  {
+   "artikel_id": 124,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "risiko penurunan status Indonesia oleh MSCI (11–12 Nov) masih membayangi"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Laba BMRI-BBRI solid, buyback BBRI; risiko MSCI 11–12 Nov",
+  "portofolio": "BBRI siapkan buyback Rp1 T; sukuk BRIS oversubscribed 2,5x",
+  "penutup": "IHSG naik tipis tetapi masih di bawah MA20; arah berikutnya bergantung pada keputusan MSCI pekan ini."
+ },
+ "teks": "IHSG SORE — Senin, 9 Nov 2026 (16.47)\nTutup: 5.073,77 (+0,46%)\n\nUntuk Selasa, 10 Nov 2026:\nGlobal   +1  EIDO +2,4%, Nasdaq +1,1%, S&P +0,3%, yield AS 4,86% naik\nAsing     0  data asing 9 Nov belum ada\nTeknikal -1  di bawah MA20 5.275, di bawah MA50 5.919; LQ45 naik 25/turun 18\nBerita    0  Laba BMRI-BBRI solid, buyback BBRI; risiko MSCI 11–12 Nov\nKalender  -  tidak ada peristiwa berdampak tinggi 24 jam\n\nGabungan: 0,00 -> peluang naik besok 50%\nRentang: 4.957-5.191 | Support 4.824\nIHSG naik tipis tetapi masih di bawah MA20; arah berikutnya bergantung pada keputusan MSCI pekan ini.\n\nPortofolio: BBRI siapkan buyback Rp1 T; sukuk BRIS oversubscribed 2,5x"
+}

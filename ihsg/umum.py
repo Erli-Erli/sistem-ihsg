@@ -54,6 +54,23 @@ def hari_bursa_sebelum(d: date, libur: set[date] | None = None) -> date:
     return n
 
 
+# ── Jendela waktu per sesi (WIB) ──
+# Jadwal GitHub bisa terlambat berjam-jam. Snapshot dari jadwal otomatis hanya dibuat
+# di dalam jendela ini; jalankan manual (workflow_dispatch) selalu diizinkan.
+JENDELA = {"pagi": ("06:00", "10:30"), "siang": ("11:30", "14:30"), "sore": ("15:45", "20:00")}
+
+
+def dalam_jendela(sesi: str, waktu: datetime | None = None) -> bool:
+    w = (waktu or sekarang()).strftime("%H:%M")
+    a, b = JENDELA[sesi]
+    return a <= w <= b
+
+
+def dari_jadwal_otomatis() -> bool:
+    import os
+    return os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+
+
 # ── Fraksi harga BEI ──
 def fraksi(harga: float) -> int:
     if harga < 200:

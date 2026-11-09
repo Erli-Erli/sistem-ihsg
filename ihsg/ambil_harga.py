@@ -15,7 +15,7 @@ import pandas as pd
 import yfinance as yf
 
 from .db import sambung
-from .umum import baca_csv, hari_bursa, hari_ini
+from .umum import baca_csv, hari_bursa, hari_ini, sekarang
 
 
 def _riwayat(simbol: str, mulai: date, coba: int = 3) -> pd.DataFrame:
@@ -109,13 +109,16 @@ def utama() -> None:
     with sambung("etl") as kon, kon.cursor() as c:
         g = ambil_global(c)
         kon.commit()
-        print(f"global: {g['ok']} simbol ok, gagal: {g['gagal'] or '-'}")
-        if a.global_saja:
-            return
+    print(f"global: {g['ok']} simbol ok, gagal: {g['gagal'] or '-'}")
+    if a.global_saja:
+        return
 
-        # tunggu bar IHSG hari ini (cek ringan: hanya ^JKSE)
+    # Tunggu bar IHSG hari ini (cek ringan: hanya ^JKSE), hanya pada jam wajar setelah penutupan.
+    # Koneksi database tidak ditahan selama menunggu: Neon menidurkan database yang menganggur.
+    jam = sekarang().strftime("%H:%M")
+    if a.tunggu and hari_bursa(hari_ini()) and "15:45" <= jam <= "18:00":
         batas = time.time() + a.tunggu
-        while a.tunggu and hari_bursa(hari_ini()):
+        while True:
             df = _riwayat("^JKSE", hari_ini() - timedelta(days=5), coba=1)
             if not df.empty and df.index[-1].date() == hari_ini():
                 break
@@ -124,13 +127,13 @@ def utama() -> None:
             print("  bar IHSG hari ini belum ada, tunggu 120 detik...")
             time.sleep(120)
 
+    with sambung("etl") as kon, kon.cursor() as c:
         s = ambil_saham(c)
         kon.commit()
         t = _tanggal_terakhir(c, "pasar.harga_harian", "kode", "IHSG")
-        print(f"saham: {s['ok']} kode ok, gagal: {s['gagal'] or '-'}; IHSG terakhir {t}")
-        if t != hari_ini() and hari_bursa(hari_ini()):
-            print("PERINGATAN: data IHSG hari ini belum tersedia di yfinance.")
-
+    print(f"saham: {s['ok']} kode ok, gagal: {s['gagal'] or '-'}; IHSG terakhir {t}")
+    if t != hari_ini() and hari_bursa(hari_ini()) and jam >= "15:45":
+        print("PERINGATAN: data IHSG hari ini belum tersedia di yfinance.")
 
 if __name__ == "__main__":
     utama()

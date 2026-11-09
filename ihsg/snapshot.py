@@ -306,6 +306,10 @@ def utama() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--sesi", required=True, choices=["pagi", "siang", "sore"])
     a = ap.parse_args()
+    from .umum import dalam_jendela, dari_jadwal_otomatis
+    if dari_jadwal_otomatis() and not dalam_jendela(a.sesi):
+        print(f"jadwal otomatis terlambat: sekarang {sekarang():%H:%M} WIB di luar jendela sesi {a.sesi}; snapshot dilewati")
+        return
     snap = buat(a.sesi)
     tulis(snap)
     print(f"snapshot {snap['tanggal']} {snap['sesi']}: hari_bursa={snap['hari_bursa']}, "

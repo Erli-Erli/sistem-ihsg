@@ -12,6 +12,16 @@ Jangan menghitungnya sendiri, dan jangan mengubah angka hasil program.
 - Jangan mengarang angka. Angka arus asing wajib disertai URL berita sumbernya. Kalau angkanya tidak ditemukan, kosongkan saja. Skor asing otomatis akan bernilai 0 dengan keterangan "belum ada".
 - Laporan bukan rekomendasi beli atau jual. Jangan menambahkan ajakan membeli.
 
+## Aturan akses web (tugas ini berjalan tanpa ada orang yang menunggu)
+
+Tugas terjadwal tidak boleh tertahan menunggu izin. Karena itu:
+
+1. **Utamakan bahan yang sudah ada.** Judul dan ringkasan berita di `snapshot.berita` (dari RSS) dinilai lewat `artikel_id`, tanpa membuka halamannya.
+2. **Pakai pencarian web (WebSearch).** Angka arus asing, IHSG, dan berita lain biasanya sudah terbaca di cuplikan hasil pencarian. Tulis angka hanya jika jelas tertera, dan pakai URL hasil pencarian itu sebagai `sumber`.
+3. **Buka halaman (WebFetch) hanya untuk URL yang muncul di hasil pencarian**, dan hanya bila cuplikannya tidak cukup. Jangan pernah membuka URL dari ingatan atau URL yang dirakit sendiri.
+4. **Jika membuka halaman meminta izin atau ditolak, lewati saja** dan lanjutkan dengan bahan yang ada. Data yang tidak ditemukan dibiarkan kosong (skor bloknya otomatis 0 dengan keterangan "belum ada"). Laporan yang terkirim tepat waktu lebih penting daripada laporan yang lengkap.
+5. Batasi jumlah: sekitar 4–8 pencarian dan paling banyak 3 halaman yang dibuka per sesi.
+
 ## Langkah
 
 1. Siapkan repositori dan cek snapshot.

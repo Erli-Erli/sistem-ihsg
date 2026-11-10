@@ -9,6 +9,7 @@ setiap kali, lalu teks laporan untuk Telegram disusun otomatis.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import sys
 from datetime import date, datetime, timedelta
@@ -114,26 +115,41 @@ def _kandidat(snap: dict, m: dict) -> list[dict]:
     return sorted(hasil, key=lambda x: (x["tier"], -x["poin_kriteria"], x["kode"]))
 
 
-def _baris_blok(nama: str, s: int, ket: str) -> str:
-    return f"{nama:<9}{s:+d}  {ket}" if s else f"{nama:<9} 0  {ket}"
+def _e(x) -> str:
+    """Amankan teks bebas untuk format HTML Telegram."""
+    return html.escape(str(x), quote=False)
 
 
-def _baris_kalender(snap: dict, catatan: str | None) -> str:
+def _ikon(s) -> str:
+    return "🟢" if s > 0 else "🔴" if s < 0 else "⚪"
+
+
+def _blok_html(nama: str, s: int, ket: str) -> list[str]:
+    return [f"{_ikon(s)} <b>{nama} {s:+d}</b>" if s else f"{_ikon(s)} <b>{nama} 0</b>", f"     {_e(ket)}"]
+
+
+def _kalender_html(snap: dict, catatan: str | None) -> str:
     t = snap.get("peristiwa_tinggi_24j", [])
     if catatan:
-        return f"Kalender  {'!' if t else '-'}  {catatan}"
+        return f"📅 <b>Kalender:</b> {'⚠️ ' if t else ''}{_e(catatan)}"
     if not t:
-        return "Kalender  -  tidak ada peristiwa berdampak tinggi 24 jam"
+        return "📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam"
     p = t[0]
     lagi = f" (+{len(t) - 1} lainnya)" if len(t) > 1 else ""
-    return f"Kalender  !  {p['nama']} {tgl_pendek(_d(p['tanggal']))} {p.get('waktu_wib') or ''}{lagi}".rstrip()
+    return (f"📅 <b>Kalender:</b> ⚠️ {_e(p['nama'])}, {tgl_pendek(_d(p['tanggal']))} "
+            f"{p.get('waktu_wib') or ''} WIB{lagi}")
 
 
-def _baris_kandidat(k: dict) -> list[str]:
-    lbl = f" [{k['label']}]" if k.get("label") else ""
-    return [f"T{k['tier']} {k['kode']} | Masuk {rp(k['masuk_bawah'])}-{rp(k['masuk_atas'])} | "
-            f"Support {rp(k['support'])} ({k['sumber_support']}){lbl}",
-            f"   SL {rp(k['stop_loss'])} | TP1 {rp(k['tp1'])} | TP2 {rp(k['tp2'])} | {k['lot_contoh']} lot"]
+def _kandidat_html(k: dict) -> list[str]:
+    lbl = f" <i>({_e(k['label'])})</i>" if k.get("label") else ""
+    return [f"<b>T{k['tier']} · {k['kode']}</b>{lbl}",
+            f"   Masuk {rp(k['masuk_bawah'])}–{rp(k['masuk_atas'])} · SL {rp(k['stop_loss'])}",
+            f"   TP1 {rp(k['tp1'])} · TP2 {rp(k['tp2'])} · {k['lot_contoh']} lot",
+            f"   Support {rp(k['support'])} ({_e(k['sumber_support'])})"]
+
+
+def _arah_kata(p: float) -> str:
+    return "📈 condong naik" if p >= 0.55 else "📉 condong turun" if p <= 0.45 else "⚖️ netral"
 
 
 def susun(snap: dict, m: dict, waktu: datetime | None = None) -> dict:
@@ -190,121 +206,138 @@ def _support_ihsg(ih: dict) -> str:
     return " / ".join(lv) if lv else "-"
 
 
+IKON_SESI = {"pagi": "🌅", "siang": "🕛", "sore": "🌇"}
+GARIS = "━━━━━━━━━━━━━━"
+
+
 def teks_laporan(snap, lap, skor, ket, pr, cat) -> str:
+    """Teks laporan untuk Telegram (format HTML: <b>, <i>). Baris dibuat pendek agar rapi di layar HP."""
     sesi = snap["sesi"]
     hari = _d(snap["tanggal"])
     ih = snap["ihsg"]
     jam = datetime.fromisoformat(lap["waktu_run"]).astimezone(WIB).strftime("%H.%M")
-    t = [f"IHSG {JUDUL[sesi]} — {tgl_panjang(hari)} ({jam})"]
+    t = [f"{IKON_SESI[sesi]} <b>IHSG {JUDUL[sesi]}</b>", f"{tgl_panjang(hari)} · {jam} WIB"]
     for p in snap.get("peringatan", []):
-        t.append(f"⚠ {p}")
+        t.append(f"⚠️ {_e(p)}")
+    t.append("")
 
+    # ───────────── SIANG ─────────────
     if sesi == "siang":
         intr = snap.get("intraday", {}).get("^JKSE")
         if intr:
             chg = (intr["harga"] / ih["close"] - 1) * 100
-            t.append(f"Sesi I: {rp(intr['harga'], 2)} ({pct(chg)}) | rentang {rp(intr['low'], 0)}-{rp(intr['high'], 0)}")
+            t.append(f"<b>Sesi I:</b> {rp(intr['harga'], 2)} ({pct(chg)})")
+            t.append(f"<b>Gerak sesi I:</b> {rp(intr['low'], 0)} – {rp(intr['high'], 0)}")
         else:
-            t.append("Sesi I: data intraday tidak tersedia")
+            t.append("<b>Sesi I:</b> data intraday tidak tersedia")
         for p in snap.get("prediksi_pagi", []):
-            posisi = ""
+            t.append(f"<b>Prediksi pagi:</b> naik {round(float(p['peluang_naik']) * 100)}%, "
+                     f"rentang {rp(p['rentang_bawah'], 0)}–{rp(p['rentang_atas'], 0)}")
             if intr:
-                posisi = " -> di dalam rentang" if float(p["rentang_bawah"]) <= intr["harga"] <= float(p["rentang_atas"]) \
-                    else " -> di luar rentang"
-            t.append(f"Prediksi pagi: peluang naik {round(float(p['peluang_naik']) * 100)}%, "
-                     f"rentang {rp(p['rentang_bawah'], 0)}-{rp(p['rentang_atas'], 0)}{posisi}")
+                di = float(p["rentang_bawah"]) <= intr["harga"] <= float(p["rentang_atas"])
+                t.append("     ✅ masih di dalam rentang" if di else "     ❌ keluar dari rentang")
         if cat.get("asing_sesi1"):
-            t.append(f"Asing sesi I: {cat['asing_sesi1']}")
+            t += ["", "🌏 <b>Asing sesi I</b>", _e(cat["asing_sesi1"])]
         if cat.get("sesi2"):
-            t.append(f"Sesi II: {cat['sesi2']}")
+            t += ["", "🔭 <b>Sesi II</b>", _e(cat["sesi2"])]
         kd = snap.get("kandidat_hari_ini", [])
         if kd:
-            t.append("")
-            t.append("Kandidat pagi:")
+            t += ["", "🎯 <b>Kandidat pagi</b>"]
             for k in kd[:5]:
                 i = snap.get("intraday", {}).get(f"{k['kode']}.JK")
                 if not i:
-                    t.append(f"{k['kode']}: data intraday tidak ada")
+                    t.append(f"• {k['kode']}: data intraday tidak ada")
                     continue
                 if i["low"] <= float(k["stop_loss"]):
-                    st = "SL tersentuh"
+                    st = "🛑 SL tersentuh"
                 elif i["high"] >= float(k["tp1"]) and i["low"] <= float(k["masuk_atas"]):
-                    st = "zona & TP1 tersentuh"
+                    st = "🎯 zona & TP1 tersentuh"
                 elif i["low"] <= float(k["masuk_atas"]):
-                    st = "zona tersentuh, belum kena SL"
+                    st = "✅ zona tersentuh, aman dari SL"
                 else:
-                    st = "zona belum tersentuh"
-                t.append(f"{k['kode']} {rp(i['harga'])}: {st} (low {rp(i['low'])})")
+                    st = "⏳ zona belum tersentuh"
+                t.append(f"• <b>{k['kode']}</b> {rp(i['harga'])} — {st}")
         if cat.get("penutup"):
-            t += ["", cat["penutup"]]
+            t += ["", f"💬 <i>{_e(cat['penutup'])}</i>"]
         return "\n".join(t)
 
+    # ───────────── SORE: hasil hari ini ─────────────
     if sesi == "sore":
-        t.append(f"Tutup: {rp(ih['close'], 2)} ({pct(ih['chg_pct'])})")
+        t.append(f"<b>Tutup:</b> {rp(ih['close'], 2)} ({pct(ih['chg_pct'])})")
         for p in snap.get("prediksi_pagi", []):
             if p.get("harga_aktual") is None:
-                t.append("Prediksi pagi: belum bisa dinilai (data penutupan belum masuk)")
+                t.append("<b>Prediksi pagi:</b> belum bisa dinilai")
                 continue
-            arah = {True: "BENAR", False: "SALAH", None: "netral"}[p.get("arah_benar")]
-            t.append(f"Prediksi pagi: naik {round(float(p['peluang_naik']) * 100)}% -> {arah} | "
-                     f"dalam rentang: {'ya' if p.get('dalam_rentang') else 'tidak'} | Brier {rp(float(p['skor_brier']), 2)}")
+            arah = {True: "✅ BENAR", False: "❌ SALAH", None: "⚖️ netral (tidak dinilai)"}[p.get("arah_benar")]
+            t.append(f"<b>Prediksi pagi:</b> naik {round(float(p['peluang_naik']) * 100)}% → {arah}")
+            t.append(f"     Dalam rentang: {'✅ ya' if p.get('dalam_rentang') else '❌ tidak'} · "
+                     f"Brier {rp(float(p['skor_brier']), 2)}")
         reg = [a for a in lap["asing"] if a["kode"] == "TOTAL" and _d(a["tanggal"]) == hari]
-        if reg:
-            bag = [f"{a['jenis_pasar']} {rp_singkat(a['net'])}" for a in reg]
-            t.append(f"Asing hari ini: {' | '.join(bag)}")
         beli = [a["kode"] for a in sorted(lap["asing"], key=lambda a: -a["net"])
                 if a["kode"] != "TOTAL" and a["net"] > 0 and _d(a["tanggal"]) == hari][:5]
-        if beli:
-            t.append(f"Top beli asing: {', '.join(beli)}")
-        t.append("")
-        t.append(f"Untuk {tgl_panjang(_d(snap['tanggal_target']))}:")
+        jual = [a["kode"] for a in sorted(lap["asing"], key=lambda a: a["net"])
+                if a["kode"] != "TOTAL" and a["net"] < 0 and _d(a["tanggal"]) == hari][:5]
+        if reg or beli or jual:
+            t += ["", "🌏 <b>Asing hari ini</b>"]
+            for a in reg:
+                t.append(f"• {a['jenis_pasar'].capitalize()}: {rp_singkat(a['net'])}")
+            if beli:
+                t.append(f"• Top beli: {', '.join(beli)}")
+            if jual:
+                t.append(f"• Top jual: {', '.join(jual)}")
+        t += ["", GARIS, f"🔮 <b>Untuk {tgl_panjang(_d(snap['tanggal_target']))}</b>", ""]
     else:
-        t.append(f"Acuan: {rp(ih['close'], 2)} ({tgl_pendek(_d(ih['tanggal']))} {pct(ih['chg_pct'])})")
-        t.append("")
+        t.append(f"<b>Acuan:</b> {rp(ih['close'], 2)} ({tgl_pendek(_d(ih['tanggal']))}, {pct(ih['chg_pct'])})")
+
+    # ───────────── ringkasan prediksi (pagi & sore) ─────────────
+    peluang = round(pr["peluang_naik"] * 100)
+    t.append(f"<b>Peluang naik:</b> {peluang}% {_arah_kata(pr['peluang_naik'])}")
+    t.append(f"<b>Rentang:</b> {rp(pr['rentang_bawah'], 0)} – {rp(pr['rentang_atas'], 0)}")
+    t.append(f"<b>Support:</b> {_support_ihsg(ih)}")
+    if pr["volatilitas_tinggi"]:
+        t.append("⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar")
+    if cat.get("penutup"):
+        t += ["", f"💬 <i>{_e(cat['penutup'])}</i>"]
 
     nama = {"global": "Global", "asing": "Asing", "teknikal": "Teknikal", "berita": "Berita"}
+    t += ["", f"📊 <b>Skor per blok</b> (gabungan {rp(pr['gabungan'], 2)})"]
     for b in BLOK:
-        t.append(_baris_blok(nama[b], skor[b], cat.get(b) or ket[b]))
-    t.append(_baris_kalender(snap, cat.get("kalender")))
-    t.append("")
-    tarik = " (ditarik ke 50% karena peristiwa)" if pr["volatilitas_tinggi"] else ""
-    kata = "ditutup naik" if sesi == "pagi" else "naik besok"
-    t.append(f"Gabungan: {rp(pr['gabungan'], 2)} -> peluang {kata} {round(pr['peluang_naik'] * 100)}%{tarik}")
-    vol = " | VOLATILITAS TINGGI" if pr["volatilitas_tinggi"] else ""
-    t.append(f"Rentang: {rp(pr['rentang_bawah'], 0)}-{rp(pr['rentang_atas'], 0)} | Support {_support_ihsg(ih)}{vol}")
-    if cat.get("penutup"):
-        t.append(cat["penutup"])
+        t += _blok_html(nama[b], skor[b], cat.get(b) or ket[b])
+    t.append(_kalender_html(snap, cat.get("kalender")))
+
     if cat.get("portofolio"):
-        t += ["", f"Portofolio: {cat['portofolio']}"]
+        t += ["", "💼 <b>Portofolio</b>", _e(cat["portofolio"])]
 
     if sesi == "sore":
         ev = snap.get("evaluasi", {}).get("prediksi", {})
+        baris = []
         for hz, e in ev.items():
             if e.get("ketepatan") is None:
                 continue
-            nama_hz = "prediksi pagi" if hz == "penutupan_hari_ini" else "prediksi sore"
+            nama_hz = "Pagi" if hz == "penutupan_hari_ini" else "Sore"
             if e["n_berarah"] < 20:
-                t.append(f"Ketepatan {nama_hz}: {e['benar']}/{e['n_berarah']} (belum bermakna, perlu ≥20 hari)")
+                baris.append(f"• {nama_hz}: {e['benar']}/{e['n_berarah']} benar (perlu ≥20 hari)")
             else:
-                t.append(f"Ketepatan {nama_hz}: {e['benar']}/{e['n_berarah']} "
-                         f"({round(e['ketepatan'] * 100)}% ±{round(e['margin_error'] * 100)}%) "
-                         f"| pembanding selalu naik {round(e['pembanding']['selalu_naik'] * 100)}%")
+                baris.append(f"• {nama_hz}: {e['benar']}/{e['n_berarah']} = {round(e['ketepatan'] * 100)}% "
+                             f"±{round(e['margin_error'] * 100)}% (selalu naik: "
+                             f"{round(e['pembanding']['selalu_naik'] * 100)}%)")
+        if baris:
+            t += ["", "📈 <b>Ketepatan sejauh ini</b>"] + baris
 
     if sesi == "pagi":
         tampil = [k for k in lap["kandidat"] if k["tier"] <= 3]
-        t.append("")
+        t += ["", GARIS, "🎯 <b>Kandidat rebound</b>"]
         if snap.get("kandidat_batas", {}).get("aktif"):
-            t.append(f"REBOUND (dibatasi: {', '.join(snap['kandidat_batas']['alasan'])})")
-        else:
-            t.append("REBOUND — bukan sinyal beli, masih diuji")
+            t.append(f"<i>Dibatasi: {_e(', '.join(snap['kandidat_batas']['alasan']))}</i>")
         if not tampil:
             t.append("Tidak ada kandidat Tier 1–3 hari ini.")
         for k in tampil[:3]:
-            t += _baris_kandidat(k)
+            t += [""] + _kandidat_html(k)
         if len(tampil) > 3:
-            t.append(f"(+{len(tampil) - 3} kandidat Tier 1–3 lain tercatat)")
+            t += ["", f"<i>+{len(tampil) - 3} kandidat lain tercatat</i>"]
         png = pengaturan()
-        t.append(f"Lot contoh: modal {rp_singkat(png['modal_contoh'])}, risiko {round(png['risiko_per_posisi'] * 100)}%")
+        t += ["", f"<i>Lot contoh: modal {rp_singkat(png['modal_contoh'])}, risiko "
+                  f"{round(png['risiko_per_posisi'] * 100)}%. Bukan sinyal beli.</i>"]
     return "\n".join(t)
 
 

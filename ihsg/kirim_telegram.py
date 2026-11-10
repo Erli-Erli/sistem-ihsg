@@ -61,24 +61,44 @@ def _potong(teks: str) -> list[str]:
     return bagian
 
 
+def _polos(teks: str) -> str:
+    """Versi teks biasa (tanpa tag HTML) untuk cadangan bila format ditolak Telegram."""
+    import html as _h
+    return _h.unescape(re.sub(r"</?[a-z]+>", "", teks))
+
+
+def _kirim_satu(tok: str, chat: str, isi: str, html_mode: bool) -> None:
+    data = {"chat_id": chat, "text": isi, "disable_web_page_preview": "true"}
+    if html_mode:
+        data["parse_mode"] = "HTML"
+    req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage",
+                                 data=urllib.parse.urlencode(data).encode())
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            hasil = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        try:
+            ket = json.loads(e.read()).get("description", "")
+        except Exception:
+            ket = ""
+        raise RuntimeError(f"HTTP {e.code} {ket}".replace(tok, "***")) from None
+    except urllib.error.URLError as e:
+        raise RuntimeError(f"jaringan: {e.reason}".replace(tok, "***")) from None
+    if not hasil.get("ok"):
+        raise RuntimeError(str(hasil.get("description")).replace(tok, "***"))
+
+
 def kirim(teks: str) -> None:
     tok, chat = _rahasia()
+    html_mode = "<b>" in teks or "<i>" in teks
     for isi in _potong(teks):
-        data = urllib.parse.urlencode({"chat_id": chat, "text": isi, "disable_web_page_preview": "true"}).encode()
-        req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage", data=data)
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                hasil = json.loads(r.read())
-        except urllib.error.HTTPError as e:
-            try:
-                ket = json.loads(e.read()).get("description", "")
-            except Exception:
-                ket = ""
-            raise RuntimeError(f"HTTP {e.code} {ket}".replace(tok, "***")) from None
-        except urllib.error.URLError as e:
-            raise RuntimeError(f"jaringan: {e.reason}".replace(tok, "***")) from None
-        if not hasil.get("ok"):
-            raise RuntimeError(str(hasil.get("description")).replace(tok, "***"))
+            _kirim_satu(tok, chat, isi, html_mode)
+        except RuntimeError as e:
+            if html_mode and "HTTP 400" in str(e):
+                _kirim_satu(tok, chat, _polos(isi), False)   # format ditolak: kirim sebagai teks biasa
+            else:
+                raise
         time.sleep(1)
 
 

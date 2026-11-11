@@ -1,0 +1,168 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-11",
+ "sesi": "sore",
+ "waktu_run": "2026-11-11T16:44:34.207748+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-11T16:43:20.523335+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -1,1%, Nasdaq -0,7%, S&P -0,4%, yield AS 4,98% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 11 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.194, di bawah MA50 5.860; LQ45 naik 14/turun 25"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,10 dari 29 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Pengumuman MSCI November 2026 Index Review (status Indonesia)"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.75,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.75,
+   "peluang_naik": 0.4813,
+   "arah": "turun",
+   "rentang_bawah": 4952.3,
+   "rentang_atas": 5277.78,
+   "harga_acuan": 5115.04,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-12"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 1696,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "peluang kenaikan bunga The Fed tembus 88% usai inflasi AS; tekan rupiah dan arus asing"
+  },
+  {
+   "artikel_id": 1831,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "120 anggota DPR usulkan hak menyatakan pendapat pemakzulan Gibran; ketidakpastian politik meningkat"
+  },
+  {
+   "artikel_id": 1824,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isu penyadapan Presiden; bagian tema politik yang sama, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 1708,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup Rp18.140; pelemahan sudah dinilai sesi siang"
+  },
+  {
+   "artikel_id": 1705,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IHSG ditutup -0,21% ke 5.115; reaksi harga yang sudah terjadi"
+  },
+  {
+   "artikel_id": 1573,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asing jual bersih Rp287 M di sesi I; arus asing dinilai lewat blok asing"
+  },
+  {
+   "artikel_id": 1572,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asing borong 6 saham BUMN di sesi I; rotasi, bukan arus masuk luas"
+  },
+  {
+   "artikel_id": 1712,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba BRI Rp48,2 T; kinerja sudah dirilis, tertutup isu pangkas bunga kredit petani"
+  },
+  {
+   "artikel_id": 1711,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "wacana koperasi akuisisi KB Bank; masih wacana"
+  },
+  {
+   "artikel_id": 1697,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Panda bond kedua oversubscribed; sudah dinilai sesi siang"
+  },
+  {
+   "artikel_id": 1827,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "CPO rebound 3%; dampak terbatas ke sektor perkebunan"
+  },
+  {
+   "artikel_id": 1829,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "imbauan Dirut BEI; tidak mengubah fundamental"
+  },
+  {
+   "artikel_id": 1571,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Tahir lepas saham MPRO setelah masuk HSC; satu emiten kecil"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net asing sehari penuh belum terbit; sesi I jual bersih Rp287 M",
+  "berita": "Peluang Fed naik 88%; usulan pemakzulan Gibran; rupiah Rp18.140",
+  "kalender": "Hasil review MSCI Kamis 12 Nov 05.00 WIB; 383 saham HSC keluar IHSG Jumat",
+  "portofolio": "BBRI diminta pangkas bunga kredit petani; laba BRI Rp48,2 T",
+  "penutup": "IHSG ditutup turun 0,21% ke 5.115 jelang pengumuman MSCI, dibayangi peluang kenaikan bunga Fed, rupiah lemah, dan ketidakpastian politik."
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nRabu, 11 Nov 2026 · 16.44 WIB\n\n<b>Tutup:</b> 5.115,04 (-0,21%)\n<b>Prediksi pagi:</b> naik 49% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,24\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Kamis, 12 Nov 2026</b>\n\n<b>Peluang naik:</b> 48% ⚖️ netral\n<b>Rentang:</b> 4.952 – 5.278\n<b>Support:</b> 4.824\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>IHSG ditutup turun 0,21% ke 5.115 jelang pengumuman MSCI, dibayangi peluang kenaikan bunga Fed, rupiah lemah, dan ketidakpastian politik.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,75)\n🔴 <b>Global -1</b>\n     EIDO -1,1%, Nasdaq -0,7%, S&amp;P -0,4%, yield AS 4,98% naik\n⚪ <b>Asing 0</b>\n     Net asing sehari penuh belum terbit; sesi I jual bersih Rp287 M\n🔴 <b>Teknikal -2</b>\n     di bawah MA20 5.194, di bawah MA50 5.860; LQ45 naik 14/turun 25\n⚪ <b>Berita 0</b>\n     Peluang Fed naik 88%; usulan pemakzulan Gibran; rupiah Rp18.140\n📅 <b>Kalender:</b> ⚠️ Hasil review MSCI Kamis 12 Nov 05.00 WIB; 383 saham HSC keluar IHSG Jumat\n\n💼 <b>Portofolio</b>\nBBRI diminta pangkas bunga kredit petani; laba BRI Rp48,2 T\n\n📈 <b>Ketepatan sejauh ini</b>\n• Pagi: 1/1 benar (perlu ≥20 hari)"
+}

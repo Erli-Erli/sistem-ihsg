@@ -1,0 +1,674 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-12",
+ "sesi": "pagi",
+ "waktu_run": "2026-11-12T08:38:56.681608+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-12T08:37:53.923025+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +0,1%, Nasdaq +1,6%, S&P +1,3%, yield AS 5,00% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "11 Nov net jual reguler Rp20 M"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.194, di bawah MA50 5.860; LQ45 naik 14/turun 25"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,12 dari 17 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Pengumuman MSCI November 2026 Index Review (status Indonesia)"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.25,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.25,
+   "peluang_naik": 0.4938,
+   "arah": "turun",
+   "rentang_bawah": 4952.3,
+   "rentang_atas": 5277.78,
+   "harga_acuan": 5115.04,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_hari_ini",
+   "tanggal_target": "2026-11-12"
+  }
+ ],
+ "kandidat": [
+  {
+   "kode": "PTBA",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 3000.0,
+   "support": 2900.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 2900,
+   "masuk_atas": 2970,
+   "stop_loss": 2820,
+   "tp1": 3070,
+   "tp2": 3340,
+   "atr": 148.17,
+   "lot_contoh": 6,
+   "tier": 3,
+   "poin_kriteria": 4,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "INDF",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 6900.0,
+   "support": 6878.5,
+   "sumber_support": "MA50",
+   "masuk_bawah": 6875,
+   "masuk_atas": 6975,
+   "stop_loss": 6750,
+   "tp1": 7300,
+   "tp2": 7325,
+   "atr": 209.66,
+   "lot_contoh": 4,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "KLBF",
+   "kriteria": [
+    "pantulan",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 770.0,
+   "support": 743.2,
+   "sumber_support": "MA50",
+   "masuk_bawah": 740,
+   "masuk_atas": 755,
+   "stop_loss": 725,
+   "tp1": 800,
+   "tp2": 805,
+   "atr": 29.08,
+   "lot_contoh": 33,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "MEDC",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 1165.0,
+   "support": 1130.0,
+   "sumber_support": "low 10 Nov",
+   "masuk_bawah": 1130,
+   "masuk_atas": 1160,
+   "stop_loss": 1095,
+   "tp1": 1255,
+   "tp2": 1320,
+   "atr": 69.72,
+   "lot_contoh": 15,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AADI",
+   "kriteria": [
+    "tren",
+    "dekat_support"
+   ],
+   "harga_acuan": 10125.0,
+   "support": 10025.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 10025,
+   "masuk_atas": 10250,
+   "stop_loss": 9775,
+   "tp1": 10800,
+   "tp2": 11425,
+   "atr": 479.03,
+   "lot_contoh": 2,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AKRA",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 1270.0,
+   "support": 1255.0,
+   "sumber_support": "low 11 Nov",
+   "masuk_bawah": 1255,
+   "masuk_atas": 1285,
+   "stop_loss": 1220,
+   "tp1": 1330,
+   "tp2": 1445,
+   "atr": 60.78,
+   "lot_contoh": 15,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBCA",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 5325.0,
+   "support": 4820.0,
+   "sumber_support": "low 3 Nov",
+   "masuk_bawah": 4820,
+   "masuk_atas": 4910,
+   "stop_loss": 4720,
+   "tp1": 5125,
+   "tp2": 5375,
+   "atr": 194.33,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "BBRI",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 2860.0,
+   "support": 2650.0,
+   "sumber_support": "low 4 Nov",
+   "masuk_bawah": 2650,
+   "masuk_atas": 2700,
+   "stop_loss": 2590,
+   "tp1": 2810,
+   "tp2": 2970,
+   "atr": 108.81,
+   "lot_contoh": 9,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "BMRI",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 3770.0,
+   "support": 3550.0,
+   "sumber_support": "low 4 Nov",
+   "masuk_bawah": 3550,
+   "masuk_atas": 3600,
+   "stop_loss": 3490,
+   "tp1": 3710,
+   "tp2": 3870,
+   "atr": 116.11,
+   "lot_contoh": 9,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "BRPT",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 765.0,
+   "support": 765.0,
+   "sumber_support": "low 11 Nov",
+   "masuk_bawah": 765,
+   "masuk_atas": 810,
+   "stop_loss": 715,
+   "tp1": 950,
+   "tp2": 1045,
+   "atr": 92.02,
+   "lot_contoh": 10,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "CPIN",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 2310.0,
+   "support": 2270.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 2270,
+   "masuk_atas": 2320,
+   "stop_loss": 2210,
+   "tp1": 2480,
+   "tp2": 2590,
+   "atr": 107.43,
+   "lot_contoh": 9,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "EXCL",
+   "kriteria": [
+    "jenuh_jual",
+    "asing"
+   ],
+   "harga_acuan": 1520.0,
+   "support": 1410.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 1410,
+   "masuk_atas": 1460,
+   "stop_loss": 1355,
+   "tp1": 1615,
+   "tp2": 1720,
+   "atr": 101.15,
+   "lot_contoh": 9,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "JPFA",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 1470.0,
+   "support": 1440.0,
+   "sumber_support": "low 11 Nov",
+   "masuk_bawah": 1440,
+   "masuk_atas": 1475,
+   "stop_loss": 1400,
+   "tp1": 1585,
+   "tp2": 1660,
+   "atr": 77.27,
+   "lot_contoh": 13,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "MBMA",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 298.0,
+   "support": 280.0,
+   "sumber_support": "low 4 Nov",
+   "masuk_bawah": 280,
+   "masuk_atas": 292,
+   "stop_loss": 266,
+   "tp1": 330,
+   "tp2": 356,
+   "atr": 24.5,
+   "lot_contoh": 38,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "TLKM",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 2060.0,
+   "support": 1845.0,
+   "sumber_support": "low 3 Nov",
+   "masuk_bawah": 1845,
+   "masuk_atas": 1890,
+   "stop_loss": 1795,
+   "tp1": 2030,
+   "tp2": 2120,
+   "atr": 97.13,
+   "lot_contoh": 10,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "UNTR",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 23600.0,
+   "support": 22675.0,
+   "sumber_support": "low 4 Nov",
+   "masuk_bawah": 22675,
+   "masuk_atas": 23100,
+   "stop_loss": 22225,
+   "tp1": 24050,
+   "tp2": 25275,
+   "atr": 851.45,
+   "lot_contoh": 1,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "WIFI",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 780.0,
+   "support": 760.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 760,
+   "masuk_atas": 800,
+   "stop_loss": 715,
+   "tp1": 925,
+   "tp2": 1010,
+   "atr": 83.17,
+   "lot_contoh": 11,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  }
+ ],
+ "skor_berita": [
+  {
+   "artikel_id": 2222,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "Wall Street menguat, Nasdaq +1,6% didorong pulihnya saham AI (CoreWeave)"
+  },
+  {
+   "artikel_id": 2102,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "MSCI keluarkan BRPT, BRMS + 7 saham RI; potensi arus keluar pasif saat rebalancing"
+  },
+  {
+   "artikel_id": 2221,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "ketegangan AS-Iran naik lagi, minyak rebound; risiko geopolitik"
+  },
+  {
+   "artikel_id": 2097,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asing nyaris netral (net sell Rp20 M reguler); bank besar diborong, sudah tercakup data asing"
+  },
+  {
+   "artikel_id": 2098,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "net sell per saham kecil; tercakup data asing"
+  },
+  {
+   "artikel_id": 2099,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Danantara upayakan jaga investor di tengah isu Wapres mundur; risiko politik sudah dinilai kemarin"
+  },
+  {
+   "artikel_id": 2224,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "perubahan LQ45/IDX80 terkait HSC; teknis, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 2223,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "emas turun karena inflasi AS; dampak indeks terbatas"
+  },
+  {
+   "artikel_id": 2225,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba ITMG naik 25%; spesifik emiten"
+  },
+  {
+   "artikel_id": 2064,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK dukung kebijakan HSC; sudah diperkirakan"
+  },
+  {
+   "artikel_id": 2096,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekor delisting; tidak berdampak langsung ke indeks"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "reguler",
+   "net": -20080000000,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -20760000000,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "BBRI",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 138050000000,
+   "peringkat": 1,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "BMRI",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 87590000000,
+   "peringkat": 2,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "BBCA",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 51910000000,
+   "peringkat": 3,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "ASII",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 29550000000,
+   "peringkat": 4,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "TLKM",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 22800000000,
+   "peringkat": 5,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "BBNI",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 21330000000,
+   "peringkat": 6,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "DSSA",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 15040000000,
+   "peringkat": 7,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "KLBF",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 12230000000,
+   "peringkat": 8,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "PTBA",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 10050000000,
+   "peringkat": 9,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "BRIS",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": 9660000000,
+   "peringkat": 10,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065741-17-784472/ihsg-ditutup-turun-021-asing-malah-borong-10-saham-ini"
+  },
+  {
+   "kode": "PTRO",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -54740000000,
+   "peringkat": 1,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "BRPT",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -50320000000,
+   "peringkat": 2,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "BUVA",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -46340000000,
+   "peringkat": 3,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "SINI",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -27750000000,
+   "peringkat": 4,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "RAJA",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -25360000000,
+   "peringkat": 5,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "JPFA",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -25290000000,
+   "peringkat": 6,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "BREN",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -25280000000,
+   "peringkat": 7,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "ANTM",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -23060000000,
+   "peringkat": 8,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "ITMG",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -21690000000,
+   "peringkat": 9,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  },
+  {
+   "kode": "RATU",
+   "tanggal": "2026-11-11",
+   "jenis_pasar": "semua",
+   "net": -21030000000,
+   "peringkat": 10,
+   "sumber": "https://www.cnbcindonesia.com/market/20261112065423-17-784471/ihsg-ditutup-turun-021-asing-lepas-10-saham-ini"
+  }
+ ],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Wall St naik; MSCI coret BRPT, BRMS + 7 saham",
+  "portofolio": "Asing beli BBRI Rp138 M, BBCA Rp52 M, BRIS Rp9,7 M",
+  "kalender": "Hasil review MSCI rilis; efektif akhir Nov",
+  "penutup": "Wall Street yang menguat dan pembelian asing di bank besar menopang, tetapi pencoretan saham RI dari MSCI, ketegangan AS-Iran, dan isu politik domestik membatasi; IHSG masih di bawah MA20."
+ },
+ "teks": "🌅 <b>IHSG PAGI</b>\nKamis, 12 Nov 2026 · 08.38 WIB\n\n<b>Acuan:</b> 5.115,04 (11 Nov, -0,21%)\n<b>Peluang naik:</b> 49% ⚖️ netral\n<b>Rentang:</b> 4.952 – 5.278\n<b>Support:</b> 4.824\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>Wall Street yang menguat dan pembelian asing di bank besar menopang, tetapi pencoretan saham RI dari MSCI, ketegangan AS-Iran, dan isu politik domestik membatasi; IHSG masih di bawah MA20.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,25)\n🟢 <b>Global +1</b>\n     EIDO +0,1%, Nasdaq +1,6%, S&amp;P +1,3%, yield AS 5,00% naik\n⚪ <b>Asing 0</b>\n     11 Nov net jual reguler Rp20 M\n🔴 <b>Teknikal -2</b>\n     di bawah MA20 5.194, di bawah MA50 5.860; LQ45 naik 14/turun 25\n⚪ <b>Berita 0</b>\n     Wall St naik; MSCI coret BRPT, BRMS + 7 saham\n📅 <b>Kalender:</b> ⚠️ Hasil review MSCI rilis; efektif akhir Nov\n\n💼 <b>Portofolio</b>\nAsing beli BBRI Rp138 M, BBCA Rp52 M, BRIS Rp9,7 M\n\n━━━━━━━━━━━━━━\n🎯 <b>Kandidat rebound</b>\n<i>Dibatasi: IHSG di bawah MA50, peristiwa berdampak tinggi 24 jam</i>\n\n<b>T3 · PTBA</b> <i>(pantau saja)</i>\n   Masuk 2.900–2.970 · SL 2.820\n   TP1 3.070 · TP2 3.340 · 6 lot\n   Support 2.900 (low 6 Nov)\n\n<b>T3 · INDF</b> <i>(pantau saja)</i>\n   Masuk 6.875–6.975 · SL 6.750\n   TP1 7.300 · TP2 7.325 · 4 lot\n   Support 6.878 (MA50)\n\n<b>T3 · KLBF</b> <i>(pantau saja)</i>\n   Masuk 740–755 · SL 725\n   TP1 800 · TP2 805 · 33 lot\n   Support 743 (MA50)\n\n<i>+1 kandidat lain tercatat</i>\n\n<i>Lot contoh: modal Rp10 jt, risiko 1%. Bukan sinyal beli.</i>"
+}

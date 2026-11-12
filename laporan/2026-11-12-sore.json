@@ -1,0 +1,203 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-12",
+ "sesi": "sore",
+ "waktu_run": "2026-11-12T16:44:48.484239+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-12T16:44:08.309342+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +0,1%, Nasdaq +1,6%, S&P +1,3%, yield AS 5,00% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 12 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.163, di bawah MA50 5.831; LQ45 naik 33/turun 9"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,03 dari 35 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Pengumuman MSCI November 2026 Index Review (status Indonesia)"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.5,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.5,
+   "peluang_naik": 0.5125,
+   "arah": "naik",
+   "rentang_bawah": 5088.85,
+   "rentang_atas": 5412.95,
+   "harga_acuan": 5250.9,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-13"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 2619,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "Prabowo terima surat berhenti Gibran dan proses berjalan damai; ketidakpastian politik berkurang"
+  },
+  {
+   "artikel_id": 2613,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kelanjutan peristiwa mundurnya Wapres; tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 2615,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pujian Prabowo untuk Gibran; tema sama, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 2616,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tema sama, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 2618,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tema sama, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 2482,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Prabowo bertemu pimpinan DPR-MPR soal mundurnya Gibran; tema sama"
+  },
+  {
+   "artikel_id": 2496,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "Pemerintah, BEI, dan OJK umumkan 3 agenda reformasi pasar modal jelang evaluasi MSCI"
+  },
+  {
+   "artikel_id": 2504,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video pertemuan OJK-BEI di Kemenko; tema reformasi yang sama"
+  },
+  {
+   "artikel_id": 2501,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup melemah ke Rp18.225; pelemahan rupiah sudah dinilai sesi siang"
+  },
+  {
+   "artikel_id": 2614,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah Rp18.239; tema sama, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 2495,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IHSG ditutup +2,66% ke 5.250,90; reaksi harga yang sudah terjadi"
+  },
+  {
+   "artikel_id": 2363,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asing beli bersih Rp83,6 M di sesi I; arus asing dinilai lewat blok asing"
+  },
+  {
+   "artikel_id": 2366,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pergantian konstituen LQ45; sudah diumumkan sebelumnya"
+  },
+  {
+   "artikel_id": 2503,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "mekanisme saham BUMN yang masuk HSC diserahkan ke emiten; belum ada keputusan"
+  },
+  {
+   "artikel_id": 2493,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penerbitan obligasi korporasi anjlok; dampak tidak langsung ke IHSG"
+  },
+  {
+   "artikel_id": 2489,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Gapki proyeksi produksi sawit 2027 turun; jangka panjang dan sektoral"
+  },
+  {
+   "artikel_id": 2612,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BRIS kuasai 59% daftar tunggu haji; informasi rutin"
+  },
+  {
+   "artikel_id": 2488,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen interim POWR; satu emiten"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net asing sehari penuh belum terbit; sesi I beli bersih Rp83,6 M",
+  "berita": "Prabowo terima mundurnya Gibran; agenda reformasi pasar modal",
+  "kalender": "383 saham HSC keluar dari IHSG mulai Jumat",
+  "portofolio": "BBRI +5,94% dan BBCA +2,82% jadi penopang indeks",
+  "penutup": "IHSG ditutup naik 2,66% ke 5.250,90 setelah pengunduran diri Wapres diterima dengan tenang dan hasil MSCI dirilis, meski rupiah masih di dekat rekor terlemah."
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nKamis, 12 Nov 2026 · 16.44 WIB\n\n<b>Tutup:</b> 5.250,90 (+2,66%)\n<b>Prediksi pagi:</b> naik 49% → ❌ SALAH\n     Dalam rentang: ✅ ya · Brier 0,26\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Jumat, 13 Nov 2026</b>\n\n<b>Peluang naik:</b> 51% ⚖️ netral\n<b>Rentang:</b> 5.089 – 5.413\n<b>Support:</b> 4.824\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>IHSG ditutup naik 2,66% ke 5.250,90 setelah pengunduran diri Wapres diterima dengan tenang dan hasil MSCI dirilis, meski rupiah masih di dekat rekor terlemah.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,50)\n🟢 <b>Global +1</b>\n     EIDO +0,1%, Nasdaq +1,6%, S&amp;P +1,3%, yield AS 5,00% naik\n⚪ <b>Asing 0</b>\n     Net asing sehari penuh belum terbit; sesi I beli bersih Rp83,6 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.163, di bawah MA50 5.831; LQ45 naik 33/turun 9\n⚪ <b>Berita 0</b>\n     Prabowo terima mundurnya Gibran; agenda reformasi pasar modal\n📅 <b>Kalender:</b> ⚠️ 383 saham HSC keluar dari IHSG mulai Jumat\n\n💼 <b>Portofolio</b>\nBBRI +5,94% dan BBCA +2,82% jadi penopang indeks\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 0/1 benar (perlu ≥20 hari)\n• Pagi: 1/2 benar (perlu ≥20 hari)"
+}

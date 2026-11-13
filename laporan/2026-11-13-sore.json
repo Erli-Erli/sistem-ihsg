@@ -1,0 +1,237 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-13",
+ "sesi": "sore",
+ "waktu_run": "2026-11-13T16:45:31.534179+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-13T16:43:51.615862+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "EIDO +2,5%, Nasdaq -0,4%, S&P -0,3%, yield AS 5,10% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 13 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.171, di bawah MA50 5.805; LQ45 naik 37/turun 5"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,08 dari 53 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.25,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.25,
+   "peluang_naik": 0.5125,
+   "arah": "naik",
+   "rentang_bawah": 5236.23,
+   "rentang_atas": 5452.59,
+   "harga_acuan": 5344.41,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-16"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 3285,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "Kemenkeu akui gejolak politik bisa memengaruhi rating utang RI; risiko persepsi premi risiko naik"
+  },
+  {
+   "artikel_id": 3279,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Airlangga: mundurnya Gibran tak ubah proyeksi ekonomi 5,45%; menenangkan tetapi sudah diperkirakan"
+  },
+  {
+   "artikel_id": 3282,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "komentar Airlangga soal dolar Rp18.200; rupiah justru ditutup menguat tipis"
+  },
+  {
+   "artikel_id": 3286,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup menguat 0,19% ke Rp18.190; pergerakan kecil"
+  },
+  {
+   "artikel_id": 3288,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asing keluar Rp97 T dari saham akibat MSCI; data historis yang sudah diketahui"
+  },
+  {
+   "artikel_id": 3271,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "respons BEI atas penghapusan 8 saham dari MSCI; keputusan sudah diumumkan sebelumnya"
+  },
+  {
+   "artikel_id": 3275,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK lanjutkan reformasi pasar modal; tema sama yang sudah dinilai kemarin"
+  },
+  {
+   "artikel_id": 3273,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana belanja negara Rp945,2 T hingga akhir 2026; sesuai rencana"
+  },
+  {
+   "artikel_id": 3270,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "realisasi subsidi dan kompensasi; data rutin"
+  },
+  {
+   "artikel_id": 3274,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "realisasi anggaran MBG; data rutin"
+  },
+  {
+   "artikel_id": 3291,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pembayaran bunga utang Rp494 T; sudah dalam APBN"
+  },
+  {
+   "artikel_id": 3290,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "minat investor asing pada sukuk RI; dampak tidak langsung ke saham"
+  },
+  {
+   "artikel_id": 3150,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba INCO naik 182%; positif untuk satu emiten saja"
+  },
+  {
+   "artikel_id": 3283,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "fasilitas kredit BMAS dari induk; satu emiten kecil"
+  },
+  {
+   "artikel_id": 3408,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ekspansi fiber optik TLKM; informasi operasional"
+  },
+  {
+   "artikel_id": 3406,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "CPO menguat tipis di tengah rencana tarif DSI; tarif DSI sudah dinilai sesi siang"
+  },
+  {
+   "artikel_id": 3382,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penjelasan BEI soal 383 saham HSC; sudah diketahui"
+  },
+  {
+   "artikel_id": 3151,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penjelasan HSC; tema sama"
+  },
+  {
+   "artikel_id": 3152,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penjelasan HSC; tema sama"
+  },
+  {
+   "artikel_id": 3284,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IHSG ditutup +1,78% ke 5.344,41; reaksi harga yang sudah terjadi"
+  },
+  {
+   "artikel_id": 3287,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penjelasan lonjakan IHSG; reaksi harga"
+  },
+  {
+   "artikel_id": 3153,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "saham diborong asing sesi I; arus asing dinilai lewat blok asing"
+  },
+  {
+   "artikel_id": 3154,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asing jual bersih Rp235,8 M di sesi I; arus asing dinilai lewat blok asing"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net asing sehari penuh belum terbit; sesi I jual bersih Rp235,8 M",
+  "berita": "Politik bisa ganggu rating utang; rupiah stabil",
+  "kalender": "PPI AS malam ini; proses pengganti Wapres berlanjut",
+  "penutup": "IHSG menutup pekan dengan kenaikan 1,78% ke 5.344 dan seluruh sektor hijau, tetapi asing masih jual bersih di sesi I dan risiko rating akibat gejolak politik perlu dicermati awal pekan depan."
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nJumat, 13 Nov 2026 · 16.45 WIB\n\n<b>Tutup:</b> 5.344,41 (+1,78%)\n<b>Prediksi pagi:</b> naik 53% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,22\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Senin, 16 Nov 2026</b>\n\n<b>Peluang naik:</b> 51% ⚖️ netral\n<b>Rentang:</b> 5.236 – 5.453\n<b>Support:</b> 4.824\n\n💬 <i>IHSG menutup pekan dengan kenaikan 1,78% ke 5.344 dan seluruh sektor hijau, tetapi asing masih jual bersih di sesi I dan risiko rating akibat gejolak politik perlu dicermati awal pekan depan.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,25)\n⚪ <b>Global 0</b>\n     EIDO +2,5%, Nasdaq -0,4%, S&amp;P -0,3%, yield AS 5,10% naik\n⚪ <b>Asing 0</b>\n     Net asing sehari penuh belum terbit; sesi I jual bersih Rp235,8 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.171, di bawah MA50 5.805; LQ45 naik 37/turun 5\n⚪ <b>Berita 0</b>\n     Politik bisa ganggu rating utang; rupiah stabil\n📅 <b>Kalender:</b> PPI AS malam ini; proses pengganti Wapres berlanjut\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/2 benar (perlu ≥20 hari)\n• Pagi: 2/3 benar (perlu ≥20 hari)"
+}

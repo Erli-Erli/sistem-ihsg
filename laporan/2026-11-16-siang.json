@@ -1,0 +1,295 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-16",
+ "sesi": "siang",
+ "waktu_run": "2026-11-16T12:22:55.615258+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-16T12:21:56.745740+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "EIDO +1,2%, Nasdaq -0,9%, S&P -0,4%, yield AS 5,15% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 13 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.171, di bawah MA50 5.805; LQ45 naik 37/turun 5"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,04 dari 52 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 3938,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "Prabowo minta negara nikmati 70% keuntungan tambang; risiko regulasi menekan emiten tambang (sektoral, bobot besar)"
+  },
+  {
+   "artikel_id": 3931,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 3938, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 3909,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah melemah ke ~Rp18.200/USD dipicu ekspektasi kenaikan bunga The Fed; menekan minat aset rupiah"
+  },
+  {
+   "artikel_id": 3812,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 3909 (rupiah), tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 3826,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 3909 (rupiah), tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 3828,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bursa Asia melemah, ekonomi Jepang kontraksi; global sudah dinilai di blok global"
+  },
+  {
+   "artikel_id": 3930,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana pertemuan Trump-Putin-Xi; dampak belum jelas"
+  },
+  {
+   "artikel_id": 3934,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sidang pemilihan wapres pengganti mundur ke 9 Des; proses sudah diketahui"
+  },
+  {
+   "artikel_id": 3935,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "lima multifinance NPF >5%; terbatas pada sektor pembiayaan"
+  },
+  {
+   "artikel_id": 3818,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 3935, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 3810,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kredit macet pinjol; tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 3811,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan paylater; tidak relevan langsung"
+  },
+  {
+   "artikel_id": 3814,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kesepakatan BI-OJK soal LAPS; administratif"
+  },
+  {
+   "artikel_id": 3815,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 3933,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "strategi ASII hingga 2030; satu emiten, jangka panjang"
+  },
+  {
+   "artikel_id": 3813,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 3933"
+  },
+  {
+   "artikel_id": 3819,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba ANTM naik 46%; satu emiten, sudah dirilis"
+  },
+  {
+   "artikel_id": 3820,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba TUGU; satu emiten kecil"
+  },
+  {
+   "artikel_id": 3822,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 3821,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "FTSE coret 14 saham; satu kejadian dengan FTSE yang sudah dinilai sesi pagi"
+  },
+  {
+   "artikel_id": 3823,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekomendasi analis; bukan kabar baru"
+  },
+  {
+   "artikel_id": 3824,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sanksi emiten kecil ASLI"
+  },
+  {
+   "artikel_id": 3825,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jadwal cum date dividen; rutin"
+  },
+  {
+   "artikel_id": 3936,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 3937,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kenaikan harga pangan; dampak inflasi kecil, belum terkonfirmasi data"
+  },
+  {
+   "artikel_id": 3929,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 3932,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 3805,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 3809,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga sesi I; reaksi harga, bukan berita"
+  },
+  {
+   "artikel_id": 3816,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan harga; penyebab dinilai lewat berita sumbernya"
+  },
+  {
+   "artikel_id": 3817,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan video; tidak ada kabar baru"
+  },
+  {
+   "artikel_id": 3910,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga; pasar menanti RDG BI dan risalah Fed"
+  },
+  {
+   "artikel_id": 3911,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga pembukaan"
+  },
+  {
+   "artikel_id": 3827,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga pembukaan"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Isu bagi hasil tambang 70%; rupiah ~Rp18.200",
+  "asing_sesi1": "Angka net asing sesi I belum ditemukan di sumber utama.",
+  "sesi2": "Sesi I ditutup 5.297,83 (-0,87%), hampir semua sektor merah; saham tambang tertekan isu bagi hasil 70% dan rupiah melemah jelang RDG BI.",
+  "penutup": "Tekanan sesi I didorong sentimen domestik (tambang, rupiah); pasar menanti RDG BI."
+ },
+ "teks": "🕛 <b>IHSG SIANG</b>\nSenin, 16 Nov 2026 · 12.22 WIB\n\n<b>Sesi I:</b> 5.297,83 (-0,87%)\n<b>Gerak sesi I:</b> 5.272 – 5.356\n<b>Prediksi pagi:</b> naik 51%, rentang 5.236–5.453\n     ✅ masih di dalam rentang\n\n🌏 <b>Asing sesi I</b>\nAngka net asing sesi I belum ditemukan di sumber utama.\n\n🔭 <b>Sesi II</b>\nSesi I ditutup 5.297,83 (-0,87%), hampir semua sektor merah; saham tambang tertekan isu bagi hasil 70% dan rupiah melemah jelang RDG BI.\n\n🎯 <b>Kandidat pagi</b>\n• <b>ASII</b> 5.550 — ✅ zona tersentuh, aman dari SL\n• <b>BBNI</b> 3.550 — ✅ zona tersentuh, aman dari SL\n• <b>BBRI</b> 3.070 — ✅ zona tersentuh, aman dari SL\n• <b>BRPT</b> 760 — ✅ zona tersentuh, aman dari SL\n• <b>EXCL</b> 1.470 — ⏳ zona belum tersentuh\n\n💬 <i>Tekanan sesi I didorong sentimen domestik (tambang, rupiah); pasar menanti RDG BI.</i>"
+}

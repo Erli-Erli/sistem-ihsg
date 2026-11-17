@@ -1,0 +1,453 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-17",
+ "sesi": "pagi",
+ "waktu_run": "2026-11-17T08:37:36.875536+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-17T08:36:34.561586+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,8%, Nasdaq -2,5%, S&P -1,9%, yield AS 5,12% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "16 Nov net jual reguler Rp303 M"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.187, di bawah MA50 5.779; LQ45 naik 16/turun 25"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,12 dari 34 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.3,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.3,
+   "peluang_naik": 0.485,
+   "arah": "turun",
+   "rentang_bawah": 5216.07,
+   "rentang_atas": 5425.89,
+   "harga_acuan": 5320.98,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_hari_ini",
+   "tanggal_target": "2026-11-17"
+  }
+ ],
+ "kandidat": [
+  {
+   "kode": "ASII",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 5700.0,
+   "support": 5430.45,
+   "sumber_support": "MA200",
+   "masuk_bawah": 5425,
+   "masuk_atas": 5525,
+   "stop_loss": 5325,
+   "tp1": 5825,
+   "tp2": 5850,
+   "atr": 204.14,
+   "lot_contoh": 5,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "BBRI",
+   "kriteria": [
+    "pantulan",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 3100.0,
+   "support": 3037.8,
+   "sumber_support": "MA50",
+   "masuk_bawah": 3030,
+   "masuk_atas": 3090,
+   "stop_loss": 2980,
+   "tp1": 3250,
+   "tp2": 3260,
+   "atr": 109.89,
+   "lot_contoh": 9,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AADI",
+   "kriteria": [
+    "tren",
+    "dekat_support"
+   ],
+   "harga_acuan": 10175.0,
+   "support": 10025.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 10025,
+   "masuk_atas": 10250,
+   "stop_loss": 9775,
+   "tp1": 10800,
+   "tp2": 11425,
+   "atr": 475.54,
+   "lot_contoh": 2,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ADRO",
+   "kriteria": [
+    "tren",
+    "dekat_support"
+   ],
+   "harga_acuan": 2440.0,
+   "support": 2429.95,
+   "sumber_support": "MA200",
+   "masuk_bawah": 2420,
+   "masuk_atas": 2470,
+   "stop_loss": 2380,
+   "tp1": 2600,
+   "tp2": 2610,
+   "atr": 93.46,
+   "lot_contoh": 11,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBCA",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 5600.0,
+   "support": 4820.0,
+   "sumber_support": "low 3 Nov",
+   "masuk_bawah": 4820,
+   "masuk_atas": 4910,
+   "stop_loss": 4720,
+   "tp1": 5150,
+   "tp2": 5375,
+   "atr": 195.33,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "BRPT",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 750.0,
+   "support": 725.0,
+   "sumber_support": "low 12 Nov",
+   "masuk_bawah": 725,
+   "masuk_atas": 770,
+   "stop_loss": 675,
+   "tp1": 910,
+   "tp2": 1005,
+   "atr": 90.45,
+   "lot_contoh": 10,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "EXCL",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan"
+   ],
+   "harga_acuan": 1525.0,
+   "support": 1410.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 1410,
+   "masuk_atas": 1455,
+   "stop_loss": 1360,
+   "tp1": 1595,
+   "tp2": 1690,
+   "atr": 97.33,
+   "lot_contoh": 10,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "INDF",
+   "kriteria": [
+    "tren",
+    "pantulan"
+   ],
+   "harga_acuan": 7125.0,
+   "support": 6863.0,
+   "sumber_support": "MA50",
+   "masuk_bawah": 6850,
+   "masuk_atas": 6950,
+   "stop_loss": 6750,
+   "tp1": 7250,
+   "tp2": 7275,
+   "atr": 201.21,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "PTBA",
+   "kriteria": [
+    "tren",
+    "dekat_support"
+   ],
+   "harga_acuan": 3180.0,
+   "support": 3119.0,
+   "sumber_support": "MA50",
+   "masuk_bawah": 3110,
+   "masuk_atas": 3190,
+   "stop_loss": 3040,
+   "tp1": 3410,
+   "tp2": 3420,
+   "atr": 146.05,
+   "lot_contoh": 6,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "TLKM",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 2180.0,
+   "support": 1845.0,
+   "sumber_support": "low 3 Nov",
+   "masuk_bawah": 1845,
+   "masuk_atas": 1890,
+   "stop_loss": 1795,
+   "tp1": 2030,
+   "tp2": 2120,
+   "atr": 94.14,
+   "lot_contoh": 10,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "UNTR",
+   "kriteria": [
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 25000.0,
+   "support": 24811.5,
+   "sumber_support": "MA50",
+   "masuk_bawah": 24800,
+   "masuk_atas": 25225,
+   "stop_loss": 24375,
+   "tp1": 26500,
+   "tp2": 26525,
+   "atr": 852.64,
+   "lot_contoh": 1,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  }
+ ],
+ "skor_berita": [
+  {
+   "artikel_id": 4471,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "bursa Asia dibuka melemah, saham teknologi tertekan setelah Wall Street turun"
+  },
+  {
+   "artikel_id": 4335,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "mundurnya Jensen Huang memicu risiko sentimen AI global"
+  },
+  {
+   "artikel_id": 4078,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "OJK soroti daya beli seret, risiko kredit bank"
+  },
+  {
+   "artikel_id": 4472,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tema sama dengan peringatan OJK soal kredit, sudah dinilai"
+  },
+  {
+   "artikel_id": 4466,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah lemah sudah diketahui; langkah stabilisasi DNDF"
+  },
+  {
+   "artikel_id": 4474,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing dinilai di blok asing"
+  },
+  {
+   "artikel_id": 4475,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing dinilai di blok asing"
+  },
+  {
+   "artikel_id": 4459,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data DPK BRIS rutin"
+  },
+  {
+   "artikel_id": 4591,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aksi korporasi MBMA, dampak terbatas"
+  },
+  {
+   "artikel_id": 4339,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penegakan hukum manipulasi saham, kecil"
+  },
+  {
+   "artikel_id": 4337,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jadwal pemilihan wapres diundur, sudah diketahui"
+  },
+  {
+   "artikel_id": 4329,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana investasi mineral ASEAN, jangka panjang"
+  },
+  {
+   "artikel_id": 4594,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "gempa tanpa tsunami, tidak relevan untuk pasar"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "reguler",
+   "net": -303290000000,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  },
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "semua",
+   "net": -169990000000,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  },
+  {
+   "kode": "BBRI",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "semua",
+   "net": 272800000000,
+   "peringkat": 1,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  },
+  {
+   "kode": "BBCA",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "semua",
+   "net": 106300000000,
+   "peringkat": 2,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  },
+  {
+   "kode": "ASII",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "semua",
+   "net": 101000000000,
+   "peringkat": 3,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  },
+  {
+   "kode": "ANTM",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "semua",
+   "net": -129600000000,
+   "peringkat": 1,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  },
+  {
+   "kode": "BRPT",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "semua",
+   "net": -86900000000,
+   "peringkat": 2,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  },
+  {
+   "kode": "BRMS",
+   "tanggal": "2026-11-16",
+   "jenis_pasar": "semua",
+   "net": -74700000000,
+   "peringkat": 3,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611"
+  }
+ ],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Wall St & saham teknologi tertekan; OJK soroti kredit",
+  "portofolio": "Asing beli BBRI Rp273 M dan BBCA Rp106 M (16/11)",
+  "kalender": "RDG BI besok 18/11 pukul 14.30 WIB",
+  "penutup": "Sentimen global lemah, pasar cenderung menunggu keputusan BI besok."
+ },
+ "teks": "🌅 <b>IHSG PAGI</b>\nSelasa, 17 Nov 2026 · 08.37 WIB\n\n<b>Acuan:</b> 5.320,98 (16 Nov, -0,44%)\n<b>Peluang naik:</b> 48% ⚖️ netral\n<b>Rentang:</b> 5.216 – 5.426\n<b>Support:</b> 4.824\n\n💬 <i>Sentimen global lemah, pasar cenderung menunggu keputusan BI besok.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,30)\n🔴 <b>Global -1</b>\n     EIDO -0,8%, Nasdaq -2,5%, S&amp;P -1,9%, yield AS 5,12% turun\n🔴 <b>Asing -1</b>\n     16 Nov net jual reguler Rp303 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.187, di bawah MA50 5.779; LQ45 naik 16/turun 25\n⚪ <b>Berita 0</b>\n     Wall St &amp; saham teknologi tertekan; OJK soroti kredit\n📅 <b>Kalender:</b> RDG BI besok 18/11 pukul 14.30 WIB\n\n💼 <b>Portofolio</b>\nAsing beli BBRI Rp273 M dan BBCA Rp106 M (16/11)\n\n━━━━━━━━━━━━━━\n🎯 <b>Kandidat rebound</b>\n<i>Dibatasi: IHSG di bawah MA50</i>\n\n<b>T3 · ASII</b> <i>(pantau saja; sudah telat, jangan dikejar)</i>\n   Masuk 5.425–5.525 · SL 5.325\n   TP1 5.825 · TP2 5.850 · 5 lot\n   Support 5.430 (MA200)\n\n<b>T3 · BBRI</b> <i>(pantau saja)</i>\n   Masuk 3.030–3.090 · SL 2.980\n   TP1 3.250 · TP2 3.260 · 9 lot\n   Support 3.038 (MA50)\n\n<i>Lot contoh: modal Rp10 jt, risiko 1%. Bukan sinyal beli.</i>"
+}

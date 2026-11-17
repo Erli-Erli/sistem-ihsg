@@ -1,0 +1,534 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-17",
+ "sesi": "siang",
+ "waktu_run": "2026-11-17T12:32:51.576593+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-17T12:32:18.143988+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,8%, Nasdaq -2,5%, S&P -1,9%, yield AS 5,12% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "16 Nov net jual reguler Rp303 M"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.187, di bawah MA50 5.779; LQ45 naik 16/turun 25"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,03 dari 68 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 4724,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isu geopolitik APEC; dampak belum jelas"
+  },
+  {
+   "artikel_id": 4604,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4725,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4726,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4727,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BRIS naik 8%; reaksi harga satu emiten"
+  },
+  {
+   "artikel_id": 4605,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4728,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4606,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga sesi I"
+  },
+  {
+   "artikel_id": 4729,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4607,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "batubara rebound dari level rendah; dampak sektoral kecil"
+  },
+  {
+   "artikel_id": 4608,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah melemah dekati Rp18.300/USD dan ULN naik jelang RDG BI; menekan minat aset rupiah"
+  },
+  {
+   "artikel_id": 4730,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4609,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4731,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "saham AS satu emiten; tidak relevan langsung"
+  },
+  {
+   "artikel_id": 4732,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana merger anak usaha TOWR; satu emiten"
+  },
+  {
+   "artikel_id": 4610,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penahanan tersangka manipulasi saham; kasus kecil"
+  },
+  {
+   "artikel_id": 4611,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4733,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4612,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyek Danantara di Aceh; belum rinci"
+  },
+  {
+   "artikel_id": 4613,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "izin satu sekuritas dicabut; tidak berdampak luas"
+  },
+  {
+   "artikel_id": 4614,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan multifinance; terbatas sektor pembiayaan"
+  },
+  {
+   "artikel_id": 4704,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga; pasar wait and see RDG BI dan risalah Fed"
+  },
+  {
+   "artikel_id": 4615,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4616,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan harga; reaksi harga, bukan kabar baru"
+  },
+  {
+   "artikel_id": 4617,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kasus manipulasi emiten kecil DOOH"
+  },
+  {
+   "artikel_id": 4705,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga pembukaan"
+  },
+  {
+   "artikel_id": 4618,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 4608 (rupiah), tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 4619,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga pembukaan"
+  },
+  {
+   "artikel_id": 4620,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4621,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4592,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4593,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4473,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4595,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4596,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4597,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4598,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4599,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4600,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4476,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4477,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4478,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4458,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4460,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4461,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4462,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4463,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4464,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4465,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4467,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4338,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4328,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4208,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4330,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4331,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4332,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4308,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4333,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4334,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4336,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4209,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4210,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4309,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4211,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4212,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4213,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4214,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4195,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Rupiah dekati Rp18.300; pasar tunggu RDG BI",
+  "asing_sesi1": "Angka net asing sesi I belum ditemukan di sumber utama.",
+  "sesi2": "Sesi I ditutup 5.341,61 (+0,39%), sempat naik ~1% setelah dibuka melemah; transaksi Rp5,01 T. Rupiah lemah dan sikap menunggu RDG BI (18/11) membatasi penguatan.",
+  "kalender": "RDG BI besok 18/11 pukul 14.30 WIB",
+  "penutup": "IHSG bertahan hijau di sesi I, namun rupiah lemah dan penantian RDG BI menahan laju."
+ },
+ "teks": "🕛 <b>IHSG SIANG</b>\nSelasa, 17 Nov 2026 · 12.32 WIB\n\n<b>Sesi I:</b> 5.341,61 (+0,39%)\n<b>Gerak sesi I:</b> 5.302 – 5.385\n<b>Prediksi pagi:</b> naik 48%, rentang 5.216–5.426\n     ✅ masih di dalam rentang\n\n🌏 <b>Asing sesi I</b>\nAngka net asing sesi I belum ditemukan di sumber utama.\n\n🔭 <b>Sesi II</b>\nSesi I ditutup 5.341,61 (+0,39%), sempat naik ~1% setelah dibuka melemah; transaksi Rp5,01 T. Rupiah lemah dan sikap menunggu RDG BI (18/11) membatasi penguatan.\n\n🎯 <b>Kandidat pagi</b>\n• <b>ASII</b> 5.800 — ⏳ zona belum tersentuh\n• <b>BBRI</b> 3.120 — ⏳ zona belum tersentuh\n\n💬 <i>IHSG bertahan hijau di sesi I, namun rupiah lemah dan penantian RDG BI menahan laju.</i>"
+}

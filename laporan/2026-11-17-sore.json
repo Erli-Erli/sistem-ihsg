@@ -1,0 +1,342 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-17",
+ "sesi": "sore",
+ "waktu_run": "2026-11-17T16:44:24.485362+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-17T16:43:40.613041+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,8%, Nasdaq -2,5%, S&P -1,9%, yield AS 5,12% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 17 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.188, di bawah MA50 5.752; LQ45 naik 15/turun 18"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,04 dari 80 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Keputusan RDG Bank Indonesia November"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5151.22,
+   "rentang_atas": 5458.28,
+   "harga_acuan": 5304.75,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-18"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 4989,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "skenario turun ke pasar standalone bisa picu arus keluar asing ~Rp200 T; risiko status pasar"
+  },
+  {
+   "artikel_id": 4987,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kasus Megaspeed; terkait emiten MGLV, bukan pasar luas"
+  },
+  {
+   "artikel_id": 4988,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi rupiah 2027; spekulatif"
+  },
+  {
+   "artikel_id": 4867,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga penutupan"
+  },
+  {
+   "artikel_id": 4990,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup menguat tipis; dampak kecil jelang RDG BI"
+  },
+  {
+   "artikel_id": 4991,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 4987"
+  },
+  {
+   "artikel_id": 4992,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4868,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4869,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4993,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "MGLV jatuh terseret isu Megaspeed; satu emiten"
+  },
+  {
+   "artikel_id": 4870,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4994,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4857,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aksi korporasi FLMC; emiten kecil"
+  },
+  {
+   "artikel_id": 4858,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kebijakan keamanan pembayaran; tidak relevan langsung"
+  },
+  {
+   "artikel_id": 4737,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "uji coba pelaporan; rutin"
+  },
+  {
+   "artikel_id": 4738,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 4990"
+  },
+  {
+   "artikel_id": 4859,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "diplomasi KTT ASEAN-India; tidak langsung relevan"
+  },
+  {
+   "artikel_id": 4739,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target Danantara jangka panjang; normatif"
+  },
+  {
+   "artikel_id": 4837,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "layanan KPEI; dampak kecil"
+  },
+  {
+   "artikel_id": 4860,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4861,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4862,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "usulan serikat buruh; belum kebijakan"
+  },
+  {
+   "artikel_id": 4863,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target kinerja AXIO; emiten kecil"
+  },
+  {
+   "artikel_id": 4864,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4865,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 4987"
+  },
+  {
+   "artikel_id": 4866,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4740,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pergantian direksi ADCP; emiten kecil"
+  },
+  {
+   "artikel_id": 4741,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "merger asuransi BUMN; tidak berdampak ke IHSG"
+  },
+  {
+   "artikel_id": 4742,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "panduan OJK; dampak kecil"
+  },
+  {
+   "artikel_id": 4838,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "opini analis; normatif"
+  },
+  {
+   "artikel_id": 4743,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "konsolidasi menara Grup Djarum (TOWR); satu emiten"
+  },
+  {
+   "artikel_id": 4744,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing sesi I; dicatat di catatan, bukan berita"
+  },
+  {
+   "artikel_id": 4745,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 4744"
+  },
+  {
+   "artikel_id": 4746,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4747,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 4741"
+  },
+  {
+   "artikel_id": 4748,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 4749,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba InfraNexia; satu emiten"
+  },
+  {
+   "artikel_id": 4750,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sengketa lahan anak usaha INDY; satu emiten"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Angka asing penutupan 17 Nov belum terbit; sesi I net sell Rp45 M, bank BUMN diburu.",
+  "berita": "Isu Megaspeed tekan MGLV; pasar tunggu RDG BI",
+  "kalender": "RDG BI besok 18/11 pukul 14.30 WIB",
+  "penutup": "IHSG gagal pertahankan penguatan sesi I dan ditutup turun 0,30% ke 5.304, searah bursa Asia; pasar menanti RDG BI."
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSelasa, 17 Nov 2026 · 16.44 WIB\n\n<b>Tutup:</b> 5.304,75 (-0,31%)\n<b>Prediksi pagi:</b> naik 48% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,24\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Rabu, 18 Nov 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.151 – 5.458\n<b>Support:</b> 4.824\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>IHSG gagal pertahankan penguatan sesi I dan ditutup turun 0,30% ke 5.304, searah bursa Asia; pasar menanti RDG BI.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO -0,8%, Nasdaq -2,5%, S&amp;P -1,9%, yield AS 5,12% turun\n⚪ <b>Asing 0</b>\n     Angka asing penutupan 17 Nov belum terbit; sesi I net sell Rp45 M, bank BUMN diburu.\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.188, di bawah MA50 5.752; LQ45 naik 15/turun 18\n⚪ <b>Berita 0</b>\n     Isu Megaspeed tekan MGLV; pasar tunggu RDG BI\n📅 <b>Kalender:</b> ⚠️ RDG BI besok 18/11 pukul 14.30 WIB\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/4 benar (perlu ≥20 hari)\n• Pagi: 3/5 benar (perlu ≥20 hari)"
+}

@@ -1,0 +1,258 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-18",
+ "sesi": "sore",
+ "waktu_run": "2026-11-18T16:45:03.093876+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-18T16:44:21.504587+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO +0,5%, Nasdaq -0,7%, S&P -1,0%, yield AS 5,10% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 18 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.184, di bawah MA50 5.723; LQ45 naik 7/turun 35"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,00 dari 37 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Keputusan RDG Bank Indonesia November"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5094.57,
+   "rentang_atas": 5401.19,
+   "harga_acuan": 5247.88,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-19"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 5538,
+   "url": null,
+   "target": "IHSG",
+   "skor": -2,
+   "alasan": "BI Rate naik 25 bps ke 6% di luar konsensus tahan; beban valuasi dan likuiditas saham"
+  },
+  {
+   "artikel_id": 5535,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 5538"
+  },
+  {
+   "artikel_id": 5673,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 5538"
+  },
+  {
+   "artikel_id": 5668,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "reaksi harga atas kenaikan BI Rate"
+  },
+  {
+   "artikel_id": 5665,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga penutupan"
+  },
+  {
+   "artikel_id": 5671,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "FTSE Russell pertahankan status pasar RI; kurangi risiko arus keluar indeks"
+  },
+  {
+   "artikel_id": 5537,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "modal asing masuk US$4,8 M lewat SBN/sukuk; dukung rupiah, bukan langsung saham"
+  },
+  {
+   "artikel_id": 5787,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 5537"
+  },
+  {
+   "artikel_id": 5539,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan BI ekonomi solid; sudah diperkirakan"
+  },
+  {
+   "artikel_id": 5536,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat tipis usai BI Rate naik; dampak kecil"
+  },
+  {
+   "artikel_id": 5670,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 5536"
+  },
+  {
+   "artikel_id": 5789,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 5536"
+  },
+  {
+   "artikel_id": 5790,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "peringatan risiko global dari BI; umum"
+  },
+  {
+   "artikel_id": 5540,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "peringatan risiko global dari BI; umum"
+  },
+  {
+   "artikel_id": 5534,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kredit tumbuh 13,21%; netral bagi bank"
+  },
+  {
+   "artikel_id": 5652,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 5534"
+  },
+  {
+   "artikel_id": 5674,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "insentif likuiditas bank; sudah berjalan"
+  },
+  {
+   "artikel_id": 5786,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "insentif DNDF untuk stabilitas rupiah; teknis"
+  },
+  {
+   "artikel_id": 5546,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing sesi I; data parsial"
+  },
+  {
+   "artikel_id": 5545,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 5546"
+  },
+  {
+   "artikel_id": 5654,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "RUU Perampasan Aset; dampak pasar tidak langsung"
+  },
+  {
+   "artikel_id": 5675,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sorotan bursa ke EMAS; satu emiten"
+  },
+  {
+   "artikel_id": 5533,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "MGLV klarifikasi isu GPU; satu emiten"
+  },
+  {
+   "artikel_id": 5542,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tarif admin BCA naik; dampak kecil ke BBCA"
+  },
+  {
+   "artikel_id": 5784,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "stock split RDTX; satu emiten"
+  },
+  {
+   "artikel_id": 5788,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isu pengganti wapres; belum ada keputusan"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Data asing harian penuh belum terbit; sesi I net sell Rp337,8 M",
+  "berita": "BI Rate naik 25 bps ke 6% di luar dugaan; FTSE pertahankan status RI",
+  "portofolio": "BBCA naik 4,55% melawan pasar; BBRI turun 1,94%",
+  "penutup": "IHSG turun 1,07% ke 5.247 usai kenaikan BI Rate yang mengejutkan; tekanan berpotensi berlanjut besok."
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nRabu, 18 Nov 2026 · 16.45 WIB\n\n<b>Tutup:</b> 5.247,88 (-1,07%)\n<b>Prediksi pagi:</b> naik 49% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,24\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Kamis, 19 Nov 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.095 – 5.401\n<b>Support:</b> 4.925 / 4.824\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>IHSG turun 1,07% ke 5.247 usai kenaikan BI Rate yang mengejutkan; tekanan berpotensi berlanjut besok.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO +0,5%, Nasdaq -0,7%, S&amp;P -1,0%, yield AS 5,10% turun\n⚪ <b>Asing 0</b>\n     Data asing harian penuh belum terbit; sesi I net sell Rp337,8 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.184, di bawah MA50 5.723; LQ45 naik 7/turun 35\n⚪ <b>Berita 0</b>\n     BI Rate naik 25 bps ke 6% di luar dugaan; FTSE pertahankan status RI\n📅 <b>Kalender:</b> ⚠️ Keputusan RDG Bank Indonesia November, 18 Nov 14:30 WIB\n\n💼 <b>Portofolio</b>\nBBCA naik 4,55% melawan pasar; BBRI turun 1,94%\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/4 benar (perlu ≥20 hari)\n• Pagi: 4/6 benar (perlu ≥20 hari)"
+}

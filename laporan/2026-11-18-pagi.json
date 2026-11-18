@@ -1,0 +1,439 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-18",
+ "sesi": "pagi",
+ "waktu_run": "2026-11-18T08:38:23.082276+07:00",
+ "versi_aturan": "1.0",
+ "versi_instruksi": "1.0",
+ "data_asof": "2026-11-18T08:36:50.776317+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO +0,3%, Nasdaq -0,7%, S&P -1,0%, yield AS 5,10% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "17 Nov net jual reguler Rp440 M"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.188, di bawah MA50 5.752; LQ45 naik 15/turun 18"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,03 dari 36 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Keputusan RDG Bank Indonesia November"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.3,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.3,
+   "peluang_naik": 0.4925,
+   "arah": "turun",
+   "rentang_bawah": 5151.22,
+   "rentang_atas": 5458.28,
+   "harga_acuan": 5304.75,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_hari_ini",
+   "tanggal_target": "2026-11-18"
+  }
+ ],
+ "kandidat": [
+  {
+   "kode": "INDF",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 7250.0,
+   "support": 6858.0,
+   "sumber_support": "MA50",
+   "masuk_bawah": 6850,
+   "masuk_atas": 6950,
+   "stop_loss": 6750,
+   "tp1": 7250,
+   "tp2": 7275,
+   "atr": 197.55,
+   "lot_contoh": 5,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "AADI",
+   "kriteria": [
+    "tren",
+    "dekat_support"
+   ],
+   "harga_acuan": 10175.0,
+   "support": 10025.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 10025,
+   "masuk_atas": 10250,
+   "stop_loss": 9775,
+   "tp1": 10750,
+   "tp2": 11425,
+   "atr": 455.86,
+   "lot_contoh": 2,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AKRA",
+   "kriteria": [
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 1260.0,
+   "support": 1240.0,
+   "sumber_support": "low 16 Nov",
+   "masuk_bawah": 1240,
+   "masuk_atas": 1265,
+   "stop_loss": 1210,
+   "tp1": 1330,
+   "tp2": 1400,
+   "atr": 55.4,
+   "lot_contoh": 18,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ASII",
+   "kriteria": [
+    "tren",
+    "asing"
+   ],
+   "harga_acuan": 5650.0,
+   "support": 5423.45,
+   "sumber_support": "MA200",
+   "masuk_bawah": 5400,
+   "masuk_atas": 5500,
+   "stop_loss": 5300,
+   "tp1": 5800,
+   "tp2": 5825,
+   "atr": 200.27,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "BBRI",
+   "kriteria": [
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 3100.0,
+   "support": 3031.6,
+   "sumber_support": "MA50",
+   "masuk_bawah": 3030,
+   "masuk_atas": 3080,
+   "stop_loss": 2970,
+   "tp1": 3240,
+   "tp2": 3250,
+   "atr": 109.18,
+   "lot_contoh": 9,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBTN",
+   "kriteria": [
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 1050.0,
+   "support": 1029.0,
+   "sumber_support": "MA50",
+   "masuk_bawah": 1025,
+   "masuk_atas": 1045,
+   "stop_loss": 1005,
+   "tp1": 1105,
+   "tp2": 1110,
+   "atr": 40.1,
+   "lot_contoh": 25,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BRPT",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 710.0,
+   "support": 700.0,
+   "sumber_support": "low 17 Nov",
+   "masuk_bawah": 700,
+   "masuk_atas": 740,
+   "stop_loss": 655,
+   "tp1": 865,
+   "tp2": 950,
+   "atr": 87.56,
+   "lot_contoh": 11,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "EXCL",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan"
+   ],
+   "harga_acuan": 1545.0,
+   "support": 1410.0,
+   "sumber_support": "low 6 Nov",
+   "masuk_bawah": 1410,
+   "masuk_atas": 1455,
+   "stop_loss": 1360,
+   "tp1": 1595,
+   "tp2": 1690,
+   "atr": 95.02,
+   "lot_contoh": 10,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "MBMA",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 332.0,
+   "support": 280.0,
+   "sumber_support": "low 4 Nov",
+   "masuk_bawah": 280,
+   "masuk_atas": 292,
+   "stop_loss": 266,
+   "tp1": 322,
+   "tp2": 356,
+   "atr": 24.23,
+   "lot_contoh": 38,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  }
+ ],
+ "skor_berita": [
+  {
+   "artikel_id": 5265,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "bursa Asia menguat tajam pagi ini setelah kinerja Nvidia, sentimen regional membaik"
+  },
+  {
+   "artikel_id": null,
+   "url": "https://investasi.kontan.co.id/news/wall-street-terkapar-dow-sp-500-dan-nasdaq-melemah-jelang-rilis-kinerja-nvidia",
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "Dow -1,64%, peluang kenaikan bunga Fed Desember menguat"
+  },
+  {
+   "artikel_id": 5007,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BI diperkirakan menahan suku bunga, sudah diantisipasi"
+  },
+  {
+   "artikel_id": 5267,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK jelaskan likuiditas bank, tidak ada kejutan"
+  },
+  {
+   "artikel_id": 5273,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "lelang sukuk serap Rp10 T, yield tinggi sudah diketahui"
+  },
+  {
+   "artikel_id": 5393,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "minyak naik terbatas, dampak campuran"
+  },
+  {
+   "artikel_id": 5270,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing dinilai di blok asing"
+  },
+  {
+   "artikel_id": 5271,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing dinilai di blok asing"
+  },
+  {
+   "artikel_id": 5390,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pergantian direksi ADCP, dampak terbatas"
+  },
+  {
+   "artikel_id": 5388,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pergantian komut SMAR, tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 5274,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kasus penipuan pasar kecil"
+  }
+ ],
+ "artikel_baru": [
+  {
+   "url": "https://investasi.kontan.co.id/news/wall-street-terkapar-dow-sp-500-dan-nasdaq-melemah-jelang-rilis-kinerja-nvidia",
+   "judul": "Wall Street Terkapar: Dow, S&P 500 dan Nasdaq Melemah Jelang Rilis Kinerja Nvidia",
+   "sumber": "Kontan",
+   "published_at": "2026-11-18T05:20:00+07:00",
+   "ringkasan": null,
+   "kode_terkait": []
+  }
+ ],
+ "asing": [
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "reguler",
+   "net": -440130000000,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": -484040000000,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "BMRI",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 236090000000,
+   "peringkat": 1,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "BRIS",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 50700000000,
+   "peringkat": 2,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "ASII",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 26440000000,
+   "peringkat": 3,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "MEDC",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 17200000000,
+   "peringkat": 4,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "KLBF",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 11640000000,
+   "peringkat": 5,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "MBMA",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 10840000000,
+   "peringkat": 6,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "INDF",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 10400000000,
+   "peringkat": 7,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "LSIP",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 5950000000,
+   "peringkat": 8,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "AKRA",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 5750000000,
+   "peringkat": 9,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  },
+  {
+   "kode": "SMGR",
+   "tanggal": "2026-11-17",
+   "jenis_pasar": "semua",
+   "net": 5460000000,
+   "peringkat": 10,
+   "sumber": "https://www.cnbcindonesia.com/market/20261118063820-17-786116/asing-diam-diam-borong-10-saham-ini-saat-ihsg-masih-loyo"
+  }
+ ],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Wall St turun jelang Nvidia; Asia rebound pagi ini",
+  "portofolio": "Asing beli BRIS Rp50,7 M (17/11); BBCA dilepas asing",
+  "kalender": "Keputusan RDG BI hari ini 14.30 WIB",
+  "penutup": "Asia membaik usai Nvidia, tetapi asing masih jual bersih; pasar menunggu keputusan BI siang ini."
+ },
+ "teks": "🌅 <b>IHSG PAGI</b>\nRabu, 18 Nov 2026 · 08.38 WIB\n\n<b>Acuan:</b> 5.304,75 (17 Nov, -0,31%)\n<b>Peluang naik:</b> 49% ⚖️ netral\n<b>Rentang:</b> 5.151 – 5.458\n<b>Support:</b> 4.824\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>Asia membaik usai Nvidia, tetapi asing masih jual bersih; pasar menunggu keputusan BI siang ini.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,30)\n🔴 <b>Global -1</b>\n     EIDO +0,3%, Nasdaq -0,7%, S&amp;P -1,0%, yield AS 5,10% turun\n🔴 <b>Asing -1</b>\n     17 Nov net jual reguler Rp440 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.188, di bawah MA50 5.752; LQ45 naik 15/turun 18\n⚪ <b>Berita 0</b>\n     Wall St turun jelang Nvidia; Asia rebound pagi ini\n📅 <b>Kalender:</b> ⚠️ Keputusan RDG BI hari ini 14.30 WIB\n\n💼 <b>Portofolio</b>\nAsing beli BRIS Rp50,7 M (17/11); BBCA dilepas asing\n\n━━━━━━━━━━━━━━\n🎯 <b>Kandidat rebound</b>\n<i>Dibatasi: IHSG di bawah MA50, peristiwa berdampak tinggi 24 jam</i>\n\n<b>T3 · INDF</b> <i>(pantau saja; sudah telat, jangan dikejar)</i>\n   Masuk 6.850–6.950 · SL 6.750\n   TP1 7.250 · TP2 7.275 · 5 lot\n   Support 6.858 (MA50)\n\n<i>Lot contoh: modal Rp10 jt, risiko 1%. Bukan sinyal beli.</i>"
+}

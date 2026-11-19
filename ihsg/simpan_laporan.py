@@ -114,6 +114,20 @@ def simpan_analisis(lap: dict, berkas: str, isi_hash: str) -> str:
                 (run_id, lap["tanggal"], k["kode"], k["tier"], k["poin_kriteria"], k["kriteria"], k["harga_acuan"],
                  k["support"], k["sumber_support"], k["masuk_bawah"], k["masuk_atas"], k["stop_loss"],
                  k["tp1"], k["tp2"], k["atr"], k["lot_contoh"], k.get("label")))
+        # saringan dicatat dari laporan pagi saja (daftar sore hanya pratinjau untuk besok)
+        if lap["sesi"] == "pagi" and lap.get("saringan"):
+            c.execute("SELECT to_regclass('sinyal.saringan') AS t")
+            if c.fetchone()["t"]:
+                c.executemany(
+                    """INSERT INTO sinyal.saringan (run_id, tanggal, kode, peringkat, setup, skor, alasan, harga_acuan,
+                           chg_pct, vol_x, rsi14, masuk_bawah, masuk_atas, stop_loss, tp1, tp2, atr, lot_contoh)
+                       VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    [(run_id, lap["tanggal"], x["kode"], x["peringkat"], x["setup"], x["skor"], x.get("alasan"),
+                      x["harga_acuan"], x.get("chg_pct"), x.get("vol_x"), x.get("rsi14"), x["masuk_bawah"],
+                      x["masuk_atas"], x["stop_loss"], x["tp1"], x["tp2"], x["atr"], x.get("lot_contoh"))
+                     for x in lap["saringan"]])
+            else:
+                print("  tabel sinyal.saringan belum ada (jalankan sql/003_saringan.sql); saringan tidak dicatat")
         for s in lap.get("skor_berita", []):
             aid = s.get("artikel_id")
             if not aid and s.get("url"):

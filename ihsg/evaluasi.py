@@ -1,4 +1,4 @@
-"""Nilai prediksi dan kandidat yang datanya sudah lengkap, lalu ringkas ketepatannya.
+"""Nilai prediksi, kandidat, dan saringan yang datanya sudah lengkap, lalu ringkas ketepatannya.
 
     python -m ihsg.evaluasi            # nilai yang belum dinilai
     python -m ihsg.evaluasi --ringkas  # cetak ringkasan saja
@@ -62,6 +62,67 @@ def nilai_kandidat(c) -> int:
     return n
 
 
+def _ada_tabel(c, nama: str) -> bool:
+    c.execute("SELECT to_regclass(%s) AS t", (nama,))
+    return bool(c.fetchone()["t"])
+
+
+def nilai_saringan(c) -> int:
+    """Nilai saringan pagi setelah 5 hari bursa: perubahan hari pertama dan simulasi zona/SL/TP
+    (aturan simulasi sama dengan kandidat rebound)."""
+    if not _ada_tabel(c, "sinyal.saringan"):
+        return 0
+    c.execute(
+        """SELECT s.* FROM sinyal.saringan s LEFT JOIN sinyal.hasil_saringan h USING (saringan_id)
+           WHERE h.saringan_id IS NULL ORDER BY s.tanggal""")
+    n = 0
+    for k in c.fetchall():
+        c.execute(
+            """SELECT tanggal, open, high, low, close FROM pasar.harga_harian
+               WHERE kode = %s AND tanggal >= %s ORDER BY tanggal LIMIT 5""", (k["kode"], k["tanggal"]))
+        bar = pd.DataFrame(c.fetchall())
+        if len(bar) < 5 or bar["tanggal"].iloc[0] != k["tanggal"]:
+            continue
+        h = aturan.simulasi_kandidat(k, bar)
+        if h is None:
+            continue
+        acuan = float(k["harga_acuan"])
+        persen = lambda x: round((float(x) / acuan - 1) * 100, 2)
+        c.execute(
+            """INSERT INTO sinyal.hasil_saringan (saringan_id, chg_hari_1, high_hari_1, chg_hari_5, zona_tersentuh,
+                   harga_masuk, hasil_pertama, hari_ke, hasil_r)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT (saringan_id) DO NOTHING""",
+            (k["saringan_id"], persen(bar["close"].iloc[0]), persen(bar["high"].iloc[0]), persen(bar["close"].iloc[4]),
+             h["zona_tersentuh"], h["harga_masuk"], h["hasil_pertama"], h["hari_ke"], h["hasil_r"]))
+        n += 1
+    return n
+
+
+def _ringkas_saringan(c) -> dict:
+    if not _ada_tabel(c, "sinyal.hasil_saringan"):
+        return {}
+    c.execute(
+        """SELECT s.setup, h.chg_hari_1, h.high_hari_1, h.hasil_r FROM sinyal.saringan s
+           JOIN sinyal.hasil_saringan h USING (saringan_id)""")
+    rows = c.fetchall()
+    out = {}
+    for nama in ["semua", "rebound", "breakout", "momentum"]:
+        x = [r for r in rows if nama == "semua" or nama in r["setup"]]
+        if not x:
+            continue
+        masuk = [float(r["hasil_r"]) for r in x if r["hasil_r"] is not None]
+        out[nama] = {
+            "n": len(x),
+            "naik_3pct_hari_1": round(sum(1 for r in x if float(r["chg_hari_1"]) >= 3) / len(x), 3),
+            "high_3pct_hari_1": round(sum(1 for r in x if float(r["high_hari_1"]) >= 3) / len(x), 3),
+            "rata_chg_hari_1": round(sum(float(r["chg_hari_1"]) for r in x) / len(x), 2),
+            "masuk": len(masuk),
+            "rata_r": round(sum(masuk) / len(masuk), 3) if masuk else None,
+            "menang": round(sum(1 for v in masuk if v > 0) / len(masuk), 3) if masuk else None,
+        }
+    return out
+
+
 def _me(p: float, n: int) -> float:
     return 1.96 * math.sqrt(p * (1 - p) / n) if n else float("nan")
 
@@ -83,7 +144,7 @@ def ringkasan(c) -> dict:
         ih["naik_sebelum"] = ih["naik"].shift()
         arah_kemarin = dict(zip(ih["tanggal"], ih["naik_sebelum"]))
 
-    out: dict = {"prediksi": {}, "kandidat": {}}
+    out: dict = {"prediksi": {}, "kandidat": {}, "saringan": _ringkas_saringan(c)}
     for hz in sorted({r["horizon"] for r in rows}):
         rr = [r for r in rows if r["horizon"] == hz]
         n = len(rr)
@@ -140,6 +201,14 @@ def teks_mingguan(r: dict) -> str:
             if k["masuk"]:
                 t.append(f"  {tier.replace('_', ' ').title()}: {k['masuk']} masuk, rata-rata {k['rata_r']}R, "
                          f"menang {round(k['menang'] * 100)}%")
+    if r.get("saringan"):
+        t.append("Saringan harian (hari pertama | simulasi 5 hari):")
+        for nama, s in r["saringan"].items():
+            baris = (f"  {nama.title()}: {s['n']} saham, naik ≥3% {round(s['naik_3pct_hari_1'] * 100)}%, "
+                     f"sentuh +3% {round(s['high_3pct_hari_1'] * 100)}%, rata {s['rata_chg_hari_1']}%")
+            if s["masuk"]:
+                baris += f" | {s['masuk']} masuk, {s['rata_r']}R, menang {round(s['menang'] * 100)}%"
+            t.append(baris)
     if len(t) == 1:
         t.append("Belum ada prediksi yang dinilai.")
     t.append("Catatan: di bawah ~60 hari, selisih dengan pembanding belum bisa disimpulkan.")
@@ -153,9 +222,9 @@ def utama() -> None:
     a = ap.parse_args()
     with sambung("analis") as kon, kon.cursor() as c:
         if not a.ringkas:
-            n1, n2 = nilai_prediksi(c), nilai_kandidat(c)
+            n1, n2, n3 = nilai_prediksi(c), nilai_kandidat(c), nilai_saringan(c)
             kon.commit()
-            print(f"dinilai: {n1} prediksi, {n2} kandidat")
+            print(f"dinilai: {n1} prediksi, {n2} kandidat, {n3} saringan")
         r = ringkasan(c)
     print(json.dumps(r, indent=1, default=str))
     if a.kirim:

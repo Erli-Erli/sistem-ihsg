@@ -1,6 +1,6 @@
 {
-  "versi_aturan": "1.0",
-  "versi_instruksi": "1.0",
+  "versi_aturan": "1.1",
+  "versi_instruksi": "1.1",
   "modal_contoh": 10000000,
   "risiko_per_posisi": 0.01,
   "bobot": {"global": 0.25, "asing": 0.30, "teknikal": 0.25, "berita": 0.20},
@@ -13,5 +13,25 @@
   "berita_jendela_jam": 18,
   "berita_ambang": [0.5, 1.2],
   "pantau_jumlah": 7,
-  "pantau_maks_per_sektor": 2
+  "pantau_maks_per_sektor": 2,
+  "kandidat_maks_tampil": 0,
+  "saringan": {
+    "skor_min": 3,
+    "maks_tampil": 0,
+    "rebound_rsi_maks": 25,
+    "rebound_turun20_pct": -30,
+    "breakout_vol_x": 1.5,
+    "breakout_naik_pct": 3,
+    "momentum_rsi_min": 75,
+    "momentum_naik5_pct": 10,
+    "posisi_tutup_min": 0.7,
+    "vol_kuat_x": 2,
+    "masuk_atr": 0.5,
+    "sl_atr": 1.0,
+    "tp1_atr": 1.0,
+    "tp2_atr": 2.0
+  },
+  "catatan_versi": {
+    "1.1": "2026-11-19: saringan harian semua saham BEI likuid (rebound/breakout/momentum), tanpa batas jumlah; kandidat rebound lama ditampilkan semua (kandidat_maks_tampil 0 = tanpa batas). Alasan: dari 90 saham likuid yang naik >=5% pada 3-18 Nov 2026, 64 di luar LQ45 dan aturan lama hanya menangkap 2."
+  }
 }

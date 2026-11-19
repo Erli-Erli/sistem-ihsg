@@ -1,6 +1,6 @@
 # Sistem Analisis IHSG — Fase 1
 
-Sistem ini mengirim laporan IHSG ke Telegram tiga kali setiap hari bursa. Setiap laporan memuat skor per blok, peluang arah, rentang harga, dan kandidat rebound dengan tier. Semua prediksi dicatat lalu dinilai otomatis.
+Sistem ini mengirim laporan IHSG ke Telegram tiga kali setiap hari bursa. Setiap laporan memuat skor per blok, peluang arah, rentang harga, kandidat rebound LQ45 dengan tier, dan **saringan harian** semua saham BEI likuid (tanpa batas jumlah). Semua prediksi dicatat lalu dinilai otomatis.
 
 Sistem ini alat bantu analisis. Ia **tidak mengeksekusi order**, dan laporannya bukan rekomendasi beli atau jual.
 
@@ -33,7 +33,8 @@ Claude tidak pernah memegang password database. Pertukaran data berjalan lewat f
   - Penyimpanan dan pengiriman: `simpan_laporan`, `kirim_telegram`.
   - Penilaian: `evaluasi`.
   - Daftar pantau: `pilih_pantau`.
-- `config/`: daftar saham (LQ45 periode Nov 2026–Jan 2027 ditambah portofolio), simbol global, sumber RSS, libur bursa, kalender peristiwa, dan angka aturan (`pengaturan.json`).
+  - Saringan harian: `aturan.nilai_saringan` (dipanggil `snapshot`), uji ulang dengan `alat/uji_saringan.py`.
+- `config/`: daftar saham (LQ45 periode Nov 2026–Jan 2027 ditambah portofolio), semua saham BEI untuk saringan (`semesta.csv`), simbol global, sumber RSS, libur bursa, kalender peristiwa, dan angka aturan (`pengaturan.json`).
 - `TUGAS_CLAUDE.md`: instruksi untuk tugas terjadwal Claude.
 - `alat/siapkan_peran.py`: pembuat password peran. Jalankan di komputer Anda.
 
@@ -55,6 +56,8 @@ Claude tidak pernah memegang password database. Pertukaran data berjalan lewat f
    - Skrip juga mencetak **Langkah B**, yaitu dua alamat koneksi. Biarkan jendela terminal terbuka untuk langkah 2.
 
    > Jangan tempel connection string atau hasil skrip ini ke chat mana pun, termasuk ke Claude.
+
+5. Jalankan juga `sql/003_saringan.sql` di SQL Editor (tabel pencatat saringan harian).
 
 ### 2. GitHub Secrets
 
@@ -91,3 +94,6 @@ Setelah GitHub tersambung ke Claude, Claude membuat tiga tugas terjadwal (08.30,
 | Laporan berisi "⚠ Data IHSG terakhir ..." | yfinance terlambat. Jalankan workflow Sore manual setelah 16.30. |
 | Berita RSS "GAGAL" di log | Alamat RSS di `config/rss.csv` mungkin berubah. Sumber lain tetap berjalan, dan Claude tetap mencari berita lewat web. |
 | Daftar LQ45 berganti (Februari, Mei, Agustus, November) | Perbarui `config/emiten.csv`. |
+| Saham baru IPO tidak pernah muncul di saringan | Jalankan `python -m ihsg.perbarui_semesta` di komputer Anda, lalu commit `config/semesta.csv`. |
+| Log Actions: "tabel sinyal.saringan belum ada" | Jalankan `sql/003_saringan.sql` di Neon SQL Editor. |
+| Saringan terlalu panjang atau terlalu pendek | Ubah `saringan.skor_min` di `config/pengaturan.json` (3 = bawaan, 2 = lebih banyak saham, 4 = lebih ketat). `maks_tampil` 0 berarti tanpa batas. |

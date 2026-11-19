@@ -18,6 +18,11 @@ def utama() -> None:
                        lq45=EXCLUDED.lq45, portofolio=EXCLUDED.portofolio, diperbarui_at=now()""",
                 (r["kode"], r["nama"], r["sektor"], r["lq45"] == "true", r["portofolio"] == "true"),
             )
+        # semua saham BEI (config/semesta.csv) untuk saringan harian; baris LQ45/portofolio di atas tidak diubah
+        c.executemany(
+            "INSERT INTO master.emiten (kode, nama, sektor) VALUES (%s,%s,%s) ON CONFLICT (kode) DO NOTHING",
+            [(r["kode"], r["nama"], r["sektor"] or None) for r in baca_csv("semesta.csv")],
+        )
         # saham yang keluar dari config dianggap keluar LQ45 / portofolio
         kode = [r["kode"] for r in baca_csv("emiten.csv")]
         c.execute(

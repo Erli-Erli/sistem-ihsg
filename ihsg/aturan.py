@@ -347,3 +347,98 @@ def simulasi_kandidat(k: dict, bar: pd.DataFrame) -> dict | None:
     akhir = float(bar.iloc[4]["close"])
     return {"zona_tersentuh": True, "harga_masuk": masuk, "hasil_pertama": "waktu", "hari_ke": 4,
             "hasil_r": round((akhir - masuk) / R, 3)}
+
+
+# ───────────────────────── saringan harian (versi_aturan 1.1) ─────────────────────────
+# Tiga setup yang diuji ulang pada data Nov 2025–Nov 2026 (lihat alat/uji_saringan.py):
+#   rebound  : jenuh jual ekstrem (RSI14 sangat rendah atau turun tajam 20 hari)
+#   breakout : tutup di atas high 20 hari sebelumnya, volume melonjak, tutup dekat high
+#   momentum : RSI14 tinggi, naik tajam 5 hari, tutup dekat high
+# Rebound lebih baik saat IHSG lemah (di bawah MA20) dan buruk saat IHSG kuat (saham jatuh sendirian).
+# Breakout/momentum lebih baik saat IHSG di atas MA20.
+SETUP_NAMA = {"rebound": "Rebound", "breakout": "Breakout", "momentum": "Momentum"}
+
+
+def nilai_saringan(kode: str, d: pd.DataFrame, ihsg_atas_ma20: bool | None, asing_top: set[str],
+                   png: dict) -> dict | None:
+    """Nilai satu saham untuk saringan harian. d sudah lewat indikator() dan berakhir di hari acuan.
+    Mengembalikan None bila tidak ada setup yang cocok."""
+    s = png["saringan"]
+    if len(d) < 25:
+        return None
+    r = d.iloc[-1]
+    close, atr, rsi = float(r["close"]), _f(r["atr14"]), _f(r["rsi14"])
+    if not atr or atr <= 0:
+        return None
+    chg1 = _f(r["chg_pct"]) or 0.0
+    rentang = float(r["high"]) - float(r["low"])
+    posisi = (close - float(r["low"])) / rentang if rentang > 0 else 0.5
+    vol20 = _f(d["volume"].iloc[-21:-1].astype(float).mean())
+    volx = round(float(r["volume"]) / vol20, 2) if vol20 else 0.0
+    high20_sebelum = float(d["high"].iloc[-21:-1].max())
+    naik5 = (close / float(d["close"].iloc[-6]) - 1) * 100
+    naik20 = (close / float(d["close"].iloc[-21]) - 1) * 100
+
+    setup = []
+    if (rsi is not None and rsi <= s["rebound_rsi_maks"]) or naik20 <= s["rebound_turun20_pct"]:
+        setup.append("rebound")
+    if (close >= high20_sebelum and volx >= s["breakout_vol_x"] and chg1 >= s["breakout_naik_pct"]
+            and posisi >= s["posisi_tutup_min"]):
+        setup.append("breakout")
+    if (rsi is not None and rsi >= s["momentum_rsi_min"] and naik5 >= s["momentum_naik5_pct"]
+            and posisi >= s["posisi_tutup_min"]):
+        setup.append("momentum")
+    if not setup:
+        return None
+
+    skor, alasan = 2, []
+    if "rebound" in setup:
+        alasan.append(f"RSI {rp(rsi or 0, 0)}, 20 hari {pct(naik20, 0)}")
+        if ihsg_atas_ma20 is False:
+            skor += 1
+            alasan.append("IHSG lemah (rebound lebih sering berhasil)")
+        elif ihsg_atas_ma20:
+            skor -= 1
+            alasan.append("IHSG kuat tapi saham ini jatuh sendiri")
+        if chg1 < 0:
+            skor += 1
+            alasan.append("kemarin masih turun")
+    else:
+        alasan.append(f"5 hari {pct(naik5, 0)}, RSI {rp(rsi or 0, 0)}")
+        if ihsg_atas_ma20:
+            skor += 1
+            alasan.append("IHSG di atas MA20")
+        if len(setup) > 1:
+            skor += 1
+    if volx >= s["vol_kuat_x"]:
+        skor += 1
+        alasan.append(f"volume {rp(volx, 1)}x rata-rata")
+    if kode in asing_top:
+        skor += 1
+        alasan.append("masuk top beli asing")
+
+    # Level: masuk di sekitar/di bawah penutupan kemarin (jangan kejar gap naik),
+    # stop loss dan target dalam kelipatan ATR.
+    masuk_atas = bulat_bawah(close)
+    masuk_bawah = min(bulat_bawah(close - s["masuk_atr"] * atr), masuk_atas)
+    sl = bulat_bawah(masuk_bawah - s["sl_atr"] * atr)
+    if sl >= masuk_bawah:
+        sl = masuk_bawah - fraksi(masuk_bawah)
+    tp1 = max(bulat_bawah(masuk_atas + s["tp1_atr"] * atr), masuk_atas + fraksi(masuk_atas))
+    tp2 = max(bulat_bawah(masuk_atas + s["tp2_atr"] * atr), tp1 + fraksi(tp1))
+    jarak = masuk_atas - sl
+    lot = int(math.floor(png["modal_contoh"] * png["risiko_per_posisi"] / (jarak * 100))) if jarak > 0 else 0
+
+    return {
+        "kode": kode, "setup": setup, "skor": skor, "alasan": "; ".join(alasan),
+        "harga_acuan": round(close, 2), "chg_pct": round(chg1, 2), "vol_x": round(volx, 2),
+        "rsi14": round(rsi, 1) if rsi is not None else None, "atr": round(atr, 2),
+        "nilai20": round(_f(r.get("nilai20")) or 0),
+        "masuk_bawah": masuk_bawah, "masuk_atas": masuk_atas, "stop_loss": sl, "tp1": tp1, "tp2": tp2,
+        "lot_contoh": lot, "asing": kode in asing_top,
+    }
+
+
+def urutkan_saringan(daftar: list[dict]) -> list[dict]:
+    """Skor tertinggi dulu; bila sama, volume relatif lalu nilai transaksi terbesar."""
+    return sorted(daftar, key=lambda x: (-x["skor"], -x["vol_x"], -x["nilai20"], x["kode"]))

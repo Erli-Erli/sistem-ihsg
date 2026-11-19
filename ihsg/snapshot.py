@@ -2,8 +2,8 @@
 
     python -m ihsg.snapshot --sesi pagi|siang|sore
 
-Skor yang aturannya mekanis (global, teknikal, asing dari data yang sudah ada) dan
-kandidat rebound dihitung di sini, sehingga Claude tidak menghitung ulang angka.
+Skor yang aturannya mekanis (global, teknikal, asing dari data yang sudah ada), kandidat rebound,
+dan saringan harian semua saham likuid dihitung di sini, sehingga Claude tidak menghitung ulang angka.
 """
 from __future__ import annotations
 
@@ -41,6 +41,16 @@ def muat_harga(c, kode: list[str], sampai: date) -> dict[str, pd.DataFrame]:
         df[k] = pd.to_numeric(df[k], errors="coerce")
     df["tanggal"] = pd.to_datetime(df["tanggal"])
     return {k: aturan.indikator(g.set_index("tanggal").drop(columns="kode")) for k, g in df.groupby("kode")}
+
+
+def kode_likuid(c, acuan: date, nilai_min: float) -> list[str]:
+    """Saringan awal yang murah: rata-rata nilai transaksi ~20 hari bursa >= separuh ambang filter.
+    Filter sebenarnya (nilai 20 hari, harga, notasi) tetap dijalankan lewat aturan.lolos_filter."""
+    c.execute(
+        """SELECT kode FROM pasar.harga_harian WHERE kode <> 'IHSG' AND tanggal > %s AND tanggal <= %s
+           GROUP BY kode HAVING avg(COALESCE(nilai, 0)) >= %s""",
+        (acuan - timedelta(days=30), acuan, nilai_min / 2))
+    return sorted(r["kode"] for r in c.fetchall())
 
 
 def _bar_ringkas(d: pd.DataFrame, n: int = 5) -> list[dict]:
@@ -271,6 +281,30 @@ def buat(sesi: str, waktu: datetime | None = None, intraday: bool = True) -> dic
             snap["kandidat_batas"] = {"aktif": batasi, "alasan": alasan_batas}
             snap["kandidat_ditolak_filter"] = ditolak
 
+        # ── saringan harian semua saham likuid (pagi: untuk hari ini, sore: untuk besok) ──
+        if sesi in ("pagi", "sore"):
+            ma20 = f(ri["ma20"])
+            ihsg_atas = None if ma20 is None else float(ri["close"]) > ma20
+            likuid = kode_likuid(c, acuan, png["filter"]["nilai_min_20h"])
+            hs = {k: harga[k] for k in likuid if k in harga}
+            hs.update(muat_harga(c, [k for k in likuid if k not in harga], acuan))
+            saringan = []
+            for k, d in hs.items():
+                if d.index[-1].date() != ihsg.index[-1].date():
+                    continue
+                info = dict(emiten.get(k, {}))
+                info["uma_suspensi"] = aktif.get(k)
+                ok, _ = aturan.lolos_filter(d, info, png)
+                if not ok:
+                    continue
+                x = aturan.nilai_saringan(k, d, ihsg_atas, set(top_beli), png)
+                if x:
+                    x["nama"] = (emiten.get(k) or {}).get("nama")
+                    saringan.append(x)
+            snap["saringan"] = aturan.urutkan_saringan(saringan)
+            snap["saringan_info"] = {"ihsg_atas_ma20": ihsg_atas, "saham_likuid_dinilai": len(hs),
+                                     "berlaku_untuk": target}
+
         # ── run hari ini yang sudah ada (siang/sore) ──
         if sesi in ("siang", "sore"):
             c.execute(
@@ -283,12 +317,18 @@ def buat(sesi: str, waktu: datetime | None = None, intraday: bool = True) -> dic
                 """SELECT k.* FROM sinyal.kandidat k WHERE k.tanggal = %s AND k.tier <= 3
                    ORDER BY k.tier, k.kode""", (hari,))
             snap["kandidat_hari_ini"] = [dict(x) for x in c.fetchall()]
+            snap["saringan_hari_ini"] = []
+            c.execute("SELECT to_regclass('sinyal.saringan') AS t")
+            if c.fetchone()["t"]:
+                c.execute("SELECT s.* FROM sinyal.saringan s WHERE s.tanggal = %s ORDER BY s.peringkat", (hari,))
+                snap["saringan_hari_ini"] = [dict(x) for x in c.fetchall()]
         if sesi == "sore":
             from .evaluasi import ringkasan
             snap["evaluasi"] = ringkasan(c)
 
     if sesi == "siang" and intraday:
-        kode_i = [x["kode"] for x in snap.get("kandidat_hari_ini", [])]
+        kode_i = list(dict.fromkeys([x["kode"] for x in snap.get("kandidat_hari_ini", [])]
+                                    + [x["kode"] for x in snap.get("saringan_hari_ini", [])]))
         simbol = ["^JKSE"] + [f"{k}.JK" for k in kode_i] + [f"{p['kode']}.JK" for p in snap.get("portofolio", [])]
         snap["intraday"] = _intraday(simbol)
     return snap
@@ -313,7 +353,8 @@ def utama() -> None:
     snap = buat(a.sesi)
     tulis(snap)
     print(f"snapshot {snap['tanggal']} {snap['sesi']}: hari_bursa={snap['hari_bursa']}, "
-          f"kandidat T1-3={sum(1 for k in snap.get('kandidat', []) if k['tier'] <= 3)}, peringatan={snap['peringatan'] or '-'}")
+          f"kandidat T1-3={sum(1 for k in snap.get('kandidat', []) if k['tier'] <= 3)}, "
+          f"saringan={len(snap.get('saringan', []))}, peringatan={snap['peringatan'] or '-'}")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
-# Tugas analisis terjadwal Claude (versi_instruksi 1.0)
+# Tugas analisis terjadwal Claude (versi_instruksi 1.1)
 
 Dokumen ini dibaca oleh tugas terjadwal Claude pada 08.30, 12.20, dan 16.40 WIB, hari Senin sampai Jumat.
 Tugasmu adalah memberi **penilaian**: skor berita, angka arus asing dari berita, dan catatan singkat.
-Semua hitungan (skor blok, peluang, rentang, tier, level harga) dikerjakan oleh `ihsg.susun_laporan`.
+Semua hitungan (skor blok, peluang, rentang, tier, saringan harian, level harga) dikerjakan oleh `ihsg.susun_laporan`.
 Jangan menghitungnya sendiri, dan jangan mengubah angka hasil program.
 
 ## Larangan
@@ -37,7 +37,9 @@ Tugas terjadwal tidak boleh tertahan menunggu izin. Karena itu:
      - Data asing kemarin, tetapi hanya jika `snapshot.asing.total_reguler` belum memuat tanggal `tanggal_acuan`. Yang dicari: net asing pasar reguler dan semua pasar, serta daftar 10 beli bersih dan 10 jual bersih terbesar.
    - Siang: arus asing sesi I dan berita sejak pagi.
    - Sore: arus asing hari ini (reguler, semua pasar, 10 beli dan 10 jual terbesar) dan berita sepanjang hari.
-   - Kapan saja: pengumuman UMA, suspensi, dan notasi khusus yang menyangkut saham di snapshot.
+   - Kapan saja: pengumuman UMA, suspensi, dan notasi khusus yang menyangkut saham di snapshot,
+     **termasuk semua saham di `snapshot.saringan`** (banyak di antaranya di luar LQ45 dan lebih sering kena UMA).
+     Laporkan lewat `peristiwa_emiten` atau `status_emiten`; jangan menghapus saham dari saringan secara manual.
 
    Sumber yang diutamakan: CNBC Indonesia, Kontan, Bisnis, Investor.id, IDX Channel, Antara.
 3. Beri skor berita, dari −2 sampai +2, terhadap IHSG pada sesi berikutnya. Nilai isi beritanya, bukan reaksi harga yang sudah terjadi.
@@ -58,6 +60,16 @@ Tugas terjadwal tidak boleh tertahan menunggu izin. Karena itu:
    - Baca teks yang dicetak dan pastikan masuk akal: tidak ada angka janggal, dan catatan tidak bertentangan dengan skor.
 6. Simpan ke repositori: `git add masukan laporan`, lalu `git commit -m "laporan <tanggal> <sesi>"`, lalu `git push`. Kalau push ditolak, jalankan `git pull --rebase` lalu push lagi. Push ini otomatis memicu penyimpanan ke database dan pengiriman Telegram.
 7. Akhiri dengan ringkasan satu atau dua kalimat: laporan terkirim, plus kendala jika ada.
+
+## Saringan harian (sejak versi 1.1)
+
+- `snapshot.saringan` berisi semua saham BEI likuid yang cocok dengan setup rebound, breakout, atau momentum.
+  Laporan pagi menampilkan semuanya (tanpa batas jumlah) yang skornya ≥ `saringan.skor_min`; laporan sore
+  menampilkan pratinjau untuk besok; laporan siang menampilkan status intraday saringan pagi.
+- Saham di daftar 10 beli bersih asing yang kamu isi di `asing` otomatis menambah 1 poin. Jangan menambah
+  atau mengurangi skor dengan cara lain.
+- Catatan `penutup` boleh menyebut tema saringan (misalnya "banyak breakout di sektor tambang"), tetapi tetap
+  tanpa ajakan membeli.
 
 ## Format masukan
 

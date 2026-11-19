@@ -97,3 +97,7 @@ Setelah GitHub tersambung ke Claude, Claude membuat tiga tugas terjadwal (08.30,
 | Saham baru IPO tidak pernah muncul di saringan | Jalankan `python -m ihsg.perbarui_semesta` di komputer Anda, lalu commit `config/semesta.csv`. |
 | Log Actions: "tabel sinyal.saringan belum ada" | Jalankan `sql/003_saringan.sql` di Neon SQL Editor. |
 | Saringan terlalu panjang atau terlalu pendek | Ubah `saringan.skor_min` di `config/pengaturan.json` (3 = bawaan, 2 = lebih banyak saham, 4 = lebih ketat). `maks_tampil` 0 berarti tanpa batas. |
+
+## Kirim pratinjau saringan kapan saja
+
+Buka **Actions → Pratinjau saringan → Run workflow**. Workflow menghitung saringan dari penutupan terakhir yang sudah final, lalu mengirimnya ke Telegram. Database dan laporan tidak diubah.

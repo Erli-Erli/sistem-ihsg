@@ -1,0 +1,466 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-20",
+ "sesi": "sore",
+ "waktu_run": "2026-11-20T16:45:21.558866+07:00",
+ "versi_aturan": "1.1",
+ "versi_instruksi": "1.1",
+ "data_asof": "2026-11-20T16:44:27.968212+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -2,0%, Nasdaq -2,2%, S&P -2,0%, yield AS 5,05% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 20 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.160, di bawah MA50 5.667; LQ45 naik 14/turun 25"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,04 dari 49 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.75,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.75,
+   "peluang_naik": 0.4625,
+   "arah": "turun",
+   "rentang_bawah": 5046.62,
+   "rentang_atas": 5246.04,
+   "harga_acuan": 5146.33,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-23"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 7243,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga penutupan, reaksi yang sudah terjadi"
+  },
+  {
+   "artikel_id": 7113,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "wacana 70% hasil tambang milik negara; risiko kebijakan bagi emiten tambang"
+  },
+  {
+   "artikel_id": 7364,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "penjualan mobil Oktober tumbuh 20%; positif sektor otomotif dan konsumsi"
+  },
+  {
+   "artikel_id": 7119,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing sesi I; data parsial"
+  },
+  {
+   "artikel_id": 7118,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 7119"
+  },
+  {
+   "artikel_id": 7366,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup melemah tipis ke Rp18.270; sudah diperkirakan"
+  },
+  {
+   "artikel_id": 7246,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 7366"
+  },
+  {
+   "artikel_id": 7244,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kekhawatiran status standalone market; isu MSCI sudah diketahui"
+  },
+  {
+   "artikel_id": 7111,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "PBoC tahan suku bunga; sesuai perkiraan"
+  },
+  {
+   "artikel_id": 7233,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "deklarasi cegah perang nuklir; tidak mengubah risiko jangka pendek"
+  },
+  {
+   "artikel_id": 7230,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "biaya perang Iran; tidak ada eskalasi baru"
+  },
+  {
+   "artikel_id": 7115,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan kenaikan BI Rate; sudah diperkirakan"
+  },
+  {
+   "artikel_id": 7368,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "potensi likuiditas BBTN dari penurunan GWM; satu emiten"
+  },
+  {
+   "artikel_id": 7116,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK sebut ada bank proses merger; belum rinci"
+  },
+  {
+   "artikel_id": 7245,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK soal ancaman global bagi bank; pernyataan umum"
+  },
+  {
+   "artikel_id": 7110,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pihak di balik transaksi jumbo WIFI; satu emiten"
+  },
+  {
+   "artikel_id": 7121,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "temuan BEI kasus manipulasi waran; tidak berdampak luas"
+  },
+  {
+   "artikel_id": 7114,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI cabut izin 4 sekuritas sepanjang 2026; informasi lama"
+  },
+  {
+   "artikel_id": 7363,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen interim BFIN; satu emiten"
+  },
+  {
+   "artikel_id": 7369,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "TAPG terima dividen interim dari anak usaha; satu emiten"
+  },
+  {
+   "artikel_id": 7365,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana sinergi BNET; satu emiten"
+  },
+  {
+   "artikel_id": 7235,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "WSBP kirim beton proyek NCICD; satu emiten"
+  },
+  {
+   "artikel_id": 7234,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "demo buruh soal UMP Jakarta; dampak pasar kecil"
+  },
+  {
+   "artikel_id": 7367,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dukungan proyek smart city China; jangka panjang"
+  },
+  {
+   "artikel_id": 7117,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "skandal Citi; tidak relevan langsung bagi IHSG"
+  },
+  {
+   "artikel_id": 7372,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "diskon tarif tol musiman; tidak relevan untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Data asing harian penuh belum terbit; sesi I net sell Rp398,3 M",
+  "berita": "Wacana 70% hasil tambang milik negara; penjualan mobil +20%",
+  "penutup": "IHSG turun 0,92% ke 5.146 mengikuti aksi jual bursa Asia dan arus keluar asing, kini di bawah MA20 dengan RSI 40."
+ },
+ "saringan": [
+  {
+   "kode": "INDY",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 5,
+   "alasan": "RSI 28, 20 hari -32%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 2,8x rata-rata",
+   "harga_acuan": 1490.0,
+   "chg_pct": -5.7,
+   "vol_x": 2.78,
+   "rsi14": 28.5,
+   "atr": 125.61,
+   "nilai20": 38293371875,
+   "masuk_bawah": 1425,
+   "masuk_atas": 1490,
+   "stop_loss": 1295,
+   "tp1": 1615,
+   "tp2": 1740,
+   "lot_contoh": 5,
+   "asing": false,
+   "nama": "Indika Energy",
+   "peringkat": 1
+  },
+  {
+   "kode": "ENRG",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 5,
+   "alasan": "RSI 30, 20 hari -39%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; masuk top beli asing",
+   "harga_acuan": 535.0,
+   "chg_pct": -5.31,
+   "vol_x": 0.61,
+   "rsi14": 29.6,
+   "atr": 56.64,
+   "nilai20": 91574832600,
+   "masuk_bawah": 505,
+   "masuk_atas": 535,
+   "stop_loss": 448,
+   "tp1": 590,
+   "tp2": 645,
+   "lot_contoh": 11,
+   "asing": true,
+   "nama": "Energi Mega Persada Tbk",
+   "peringkat": 2
+  },
+  {
+   "kode": "BRPT",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 22, 20 hari -57%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 625.0,
+   "chg_pct": -4.58,
+   "vol_x": 1.04,
+   "rsi14": 22.4,
+   "atr": 81.35,
+   "nilai20": 185509545775,
+   "masuk_bawah": 580,
+   "masuk_atas": 625,
+   "stop_loss": 498,
+   "tp1": 705,
+   "tp2": 785,
+   "lot_contoh": 7,
+   "asing": false,
+   "nama": "Barito Pacific",
+   "peringkat": 3
+  },
+  {
+   "kode": "EMAS",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 26, 20 hari -33%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 4440.0,
+   "chg_pct": -3.48,
+   "vol_x": 0.72,
+   "rsi14": 26.5,
+   "atr": 348.55,
+   "nilai20": 62980175825,
+   "masuk_bawah": 4260,
+   "masuk_atas": 4440,
+   "stop_loss": 3910,
+   "tp1": 4780,
+   "tp2": 5125,
+   "lot_contoh": 1,
+   "asing": false,
+   "nama": "Merdeka Gold Resources Tbk.",
+   "peringkat": 4
+  },
+  {
+   "kode": "BRMS",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 29, 20 hari -36%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 278.0,
+   "chg_pct": -2.8,
+   "vol_x": 0.69,
+   "rsi14": 28.5,
+   "atr": 28.88,
+   "nilai20": 167930525470,
+   "masuk_bawah": 262,
+   "masuk_atas": 278,
+   "stop_loss": 232,
+   "tp1": 306,
+   "tp2": 334,
+   "lot_contoh": 21,
+   "asing": false,
+   "nama": "Bumi Resources Minerals Tbk.",
+   "peringkat": 5
+  },
+  {
+   "kode": "MMIX",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 21, 20 hari -40%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 354.0,
+   "chg_pct": -2.21,
+   "vol_x": 0.64,
+   "rsi14": 21.3,
+   "atr": 48.19,
+   "nilai20": 17366234495,
+   "masuk_bawah": 328,
+   "masuk_atas": 354,
+   "stop_loss": 278,
+   "tp1": 402,
+   "tp2": 450,
+   "lot_contoh": 13,
+   "asing": false,
+   "nama": "Multi Medika Internasional Tbk.",
+   "peringkat": 6
+  },
+  {
+   "kode": "CUAN",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 26, 20 hari -37%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 320.0,
+   "chg_pct": -6.43,
+   "vol_x": 0.51,
+   "rsi14": 25.6,
+   "atr": 38.77,
+   "nilai20": 126221109200,
+   "masuk_bawah": 300,
+   "masuk_atas": 320,
+   "stop_loss": 260,
+   "tp1": 358,
+   "tp2": 396,
+   "lot_contoh": 16,
+   "asing": false,
+   "nama": "Petrindo Jaya Kreasi Tbk.",
+   "peringkat": 7
+  },
+  {
+   "kode": "TOBA",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 37, 20 hari -36%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 332.0,
+   "chg_pct": -2.35,
+   "vol_x": 0.19,
+   "rsi14": 36.9,
+   "atr": 31.7,
+   "nilai20": 21126330570,
+   "masuk_bawah": 316,
+   "masuk_atas": 332,
+   "stop_loss": 284,
+   "tp1": 362,
+   "tp2": 394,
+   "lot_contoh": 20,
+   "asing": false,
+   "nama": "TBS Energi Utama Tbk.",
+   "peringkat": 8
+  },
+  {
+   "kode": "TEBE",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 38, 20 hari -33%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 1420.0,
+   "chg_pct": -2.74,
+   "vol_x": 0.17,
+   "rsi14": 38.4,
+   "atr": 156.89,
+   "nilai20": 16340252625,
+   "masuk_bawah": 1340,
+   "masuk_atas": 1420,
+   "stop_loss": 1180,
+   "tp1": 1575,
+   "tp2": 1730,
+   "lot_contoh": 4,
+   "asing": false,
+   "nama": "Dana Brata Luhur Tbk.",
+   "peringkat": 9
+  }
+ ],
+ "teks": "🌇 <b>IHSG SORE</b>\nJumat, 20 Nov 2026 · 16.45 WIB\n\n<b>Tutup:</b> 5.146,33 (-0,92%)\n<b>Prediksi pagi:</b> naik 47% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,22\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Senin, 23 Nov 2026</b>\n\n<b>Peluang naik:</b> 46% ⚖️ netral\n<b>Rentang:</b> 5.047 – 5.246\n<b>Support:</b> 5.028 / 4.824\n\n💬 <i>IHSG turun 0,92% ke 5.146 mengikuti aksi jual bursa Asia dan arus keluar asing, kini di bawah MA20 dengan RSI 40.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,75)\n🔴 <b>Global -1</b>\n     EIDO -2,0%, Nasdaq -2,2%, S&amp;P -2,0%, yield AS 5,05% turun\n⚪ <b>Asing 0</b>\n     Data asing harian penuh belum terbit; sesi I net sell Rp398,3 M\n🔴 <b>Teknikal -2</b>\n     di bawah MA20 5.160, di bawah MA50 5.667; LQ45 naik 14/turun 25\n⚪ <b>Berita 0</b>\n     Wacana 70% hasil tambang milik negara; penjualan mobil +20%\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/5 benar (perlu ≥20 hari)\n• Pagi: 6/8 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 23 Nov</b> · 9 saham\n<i>Dari 167 saham likuid · IHSG di bawah MA20</i>\n<i>Masuk hanya di zona. Buka di atas zona = jangan dikejar.</i>\n\n<b>1. INDY</b> · ★5 · Rebound\n   1.490 (-5,7%) · vol 2,8x\n   Masuk 1.425–1.490 · SL 1.295\n   TP1 1.615 · TP2 1.740 · 5 lot\n   <i>RSI 28, 20 hari -32%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 2,8x rata-rata</i>\n\n<b>2. ENRG</b> · ★5 · Rebound\n   535 (-5,3%) · vol 0,6x\n   Masuk 505–535 · SL 448\n   TP1 590 · TP2 645 · 11 lot\n   <i>RSI 30, 20 hari -39%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; masuk top beli asing</i>\n\n<b>3. BRPT</b> · ★4 · Rebound\n   625 (-4,6%) · vol 1,0x\n   Masuk 580–625 · SL 498\n   TP1 705 · TP2 785 · 7 lot\n   <i>RSI 22, 20 hari -57%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>4. EMAS</b> · ★4 · Rebound\n   4.440 (-3,5%) · vol 0,7x\n   Masuk 4.260–4.440 · SL 3.910\n   TP1 4.780 · TP2 5.125 · 1 lot\n   <i>RSI 26, 20 hari -33%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>5. BRMS</b> · ★4 · Rebound\n   278 (-2,8%) · vol 0,7x\n   Masuk 262–278 · SL 232\n   TP1 306 · TP2 334 · 21 lot\n   <i>RSI 29, 20 hari -36%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>6. MMIX</b> · ★4 · Rebound\n   354 (-2,2%) · vol 0,6x\n   Masuk 328–354 · SL 278\n   TP1 402 · TP2 450 · 13 lot\n   <i>RSI 21, 20 hari -40%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>7. CUAN</b> · ★4 · Rebound\n   320 (-6,4%) · vol 0,5x\n   Masuk 300–320 · SL 260\n   TP1 358 · TP2 396 · 16 lot\n   <i>RSI 26, 20 hari -37%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>8. TOBA</b> · ★4 · Rebound\n   332 (-2,4%) · vol 0,2x\n   Masuk 316–332 · SL 284\n   TP1 362 · TP2 394 · 20 lot\n   <i>RSI 37, 20 hari -36%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>9. TEBE</b> · ★4 · Rebound\n   1.420 (-2,7%) · vol 0,2x\n   Masuk 1.340–1.420 · SL 1.180\n   TP1 1.575 · TP2 1.730 · 4 lot\n   <i>RSI 38, 20 hari -33%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

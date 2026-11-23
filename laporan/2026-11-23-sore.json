@@ -1,0 +1,247 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-23",
+ "sesi": "sore",
+ "waktu_run": "2026-11-23T22:29:00.459128+07:00",
+ "versi_aturan": "1.2",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-11-23T16:49:34.605179+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -1,6%, Nasdaq -5,3%, S&P -3,7%, yield AS 4,91% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 23 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.152, di bawah MA50 5.641; LQ45 naik 21/turun 20"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,06 dari 33 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5113.5,
+   "rentang_atas": 5318.2,
+   "harga_acuan": 5215.85,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-24"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 7779,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "kabar telepon Prabowo-CEO MSCI: MSCI tidak harus menurunkan status RI; belum dikonfirmasi resmi"
+  },
+  {
+   "artikel_id": 7778,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 7779"
+  },
+  {
+   "artikel_id": 7783,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 7779"
+  },
+  {
+   "artikel_id": 8044,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "rupiah menguat 0,38% ke Rp18.190, menjauh dari rekor terlemah"
+  },
+  {
+   "artikel_id": 8156,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 8044"
+  },
+  {
+   "artikel_id": 7784,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "IEU-CEPA ditandatangani; positif bagi ekspor dan sentimen dagang"
+  },
+  {
+   "artikel_id": 8028,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "pemerintah kaji 2 opsi kuasai 70% hasil tambang; risiko kebijakan emiten tambang"
+  },
+  {
+   "artikel_id": 7898,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "Trump ancam serang Iran awal 2027; risiko geopolitik dan harga minyak"
+  },
+  {
+   "artikel_id": 8160,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "serangan kapal di Hormuz bulan Oktober; data lama, risiko sudah diketahui"
+  },
+  {
+   "artikel_id": 8042,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rapat darurat Korsel atas gejolak bursa; regional, IHSG tidak terseret hari ini"
+  },
+  {
+   "artikel_id": 8041,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bunga deposito naik ke 6%; mengikuti BI Rate, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 8157,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "harga CPO terendah 9 bulan; hanya sektor perkebunan"
+  },
+  {
+   "artikel_id": 8034,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "usulan dua nama cawapres; agenda politik, dampak pasar belum jelas"
+  },
+  {
+   "artikel_id": 7772,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI tertibkan algo trading tidak wajar; dampak kecil"
+  },
+  {
+   "artikel_id": 8038,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga penutupan, reaksi yang sudah terjadi"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-11-23",
+   "jenis_pasar": "semua",
+   "net": -755440000000,
+   "sumber": "https://periskop.id/pasar-modal/20261123/asing-jual-bersih-rp755-44-miliar-bmri"
+  },
+  {
+   "kode": "BBCA",
+   "tanggal": "2026-11-23",
+   "jenis_pasar": "semua",
+   "net": 174550000000,
+   "peringkat": 1,
+   "sumber": "https://investasi.kontan.co.id/news/asing-serok-saham-bbca-saat-tiga-saham-bank-bumn-dilepas-simak-rekomendasi-analis"
+  },
+  {
+   "kode": "BMRI",
+   "tanggal": "2026-11-23",
+   "jenis_pasar": "semua",
+   "net": -231260000000,
+   "sumber": "https://investasi.kontan.co.id/news/asing-serok-saham-bbca-saat-tiga-saham-bank-bumn-dilepas-simak-rekomendasi-analis"
+  },
+  {
+   "kode": "BBRI",
+   "tanggal": "2026-11-23",
+   "jenis_pasar": "semua",
+   "net": -187690000000,
+   "sumber": "https://investasi.kontan.co.id/news/asing-serok-saham-bbca-saat-tiga-saham-bank-bumn-dilepas-simak-rekomendasi-analis"
+  },
+  {
+   "kode": "BBNI",
+   "tanggal": "2026-11-23",
+   "jenis_pasar": "semua",
+   "net": -68990000000,
+   "sumber": "https://investasi.kontan.co.id/news/asing-serok-saham-bbca-saat-tiga-saham-bank-bumn-dilepas-simak-rekomendasi-analis"
+  }
+ ],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net sell semua pasar ±Rp755 M; BBCA dibeli Rp175 M",
+  "berita": "Kabar MSCI (belum resmi), rupiah menguat, IEU-CEPA",
+  "portofolio": "BBCA +2,25% ke 5.675, satu-satunya bank besar yang dibeli asing",
+  "penutup": "IHSG memantul 1,35% ke 5.216 setelah lima hari turun, didorong kabar MSCI yang belum dikonfirmasi; asing masih jual bersih sehingga pantulan belum kokoh."
+ },
+ "saringan": [],
+ "rekap": {
+  "mulai": "2026-11-17",
+  "sampai": "2026-11-23",
+  "jenis": {
+   "Saringan pagi": {
+    "dikirim": 9,
+    "tidak_masuk": 0,
+    "target": 2,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 7,
+    "rata_selesai_pct": null,
+    "rata_berjalan_pct": 6.19
+   },
+   "Rebound LQ45": {
+    "dikirim": 18,
+    "tidak_masuk": 6,
+    "target": 1,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 10,
+    "rata_selesai_pct": -3.64,
+    "rata_berjalan_pct": 2.03
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSenin, 23 Nov 2026 · 22.29 WIB\n\n<b>Tutup:</b> 5.215,85 (+1,35%)\n<b>Prediksi pagi:</b> naik 43% → ❌ SALAH\n     Dalam rentang: ✅ ya · Brier 0,32\n\n🌏 <b>Asing hari ini</b>\n• Semua: -Rp755 M\n• Top beli: BBCA\n• Top jual: BMRI, BBRI, BBNI\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Selasa, 24 Nov 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.114 – 5.318\n<b>Support:</b> 5.062 / 4.824\n\n💬 <i>IHSG memantul 1,35% ke 5.216 setelah lima hari turun, didorong kabar MSCI yang belum dikonfirmasi; asing masih jual bersih sehingga pantulan belum kokoh.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO -1,6%, Nasdaq -5,3%, S&amp;P -3,7%, yield AS 4,91% turun\n⚪ <b>Asing 0</b>\n     Net sell semua pasar ±Rp755 M; BBCA dibeli Rp175 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.152, di bawah MA50 5.641; LQ45 naik 21/turun 20\n⚪ <b>Berita 0</b>\n     Kabar MSCI (belum resmi), rupiah menguat, IEU-CEPA\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n💼 <b>Portofolio</b>\nBBCA +2,25% ke 5.675, satu-satunya bank besar yang dibeli asing\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/6 benar (perlu ≥20 hari)\n• Pagi: 6/9 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (17 Nov–23 Nov)\n• <b>Saringan pagi</b>: 9 dikirim\n   ✅ 2 target · 🛑 0 SL · ⏳ 7 berjalan\n   rata berjalan +6,2%\n• <b>Rebound LQ45</b>: 18 dikirim\n   ✅ 1 target · 🛑 1 SL · ⏳ 10 berjalan · ⛔ 6 tak masuk zona\n   rata selesai -3,6% · rata berjalan +2,0%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 24 Nov</b> · 0 saham\n<i>Dari 161 saham likuid · IHSG di atas MA20</i>\nTidak ada saham yang lolos saringan.\n\n<i>Dijeda setelah kena SL: ADRO (SL 18/11), ASII (SL 19/11), BBRI (SL 19/11), PTBA (SL 18/11)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

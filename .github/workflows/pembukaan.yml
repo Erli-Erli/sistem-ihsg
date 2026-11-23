@@ -1,0 +1,44 @@
+name: Pembukaan — laporan 09.15 dan saham baru 10.00
+# Otomatis penuh (tanpa Claude, tanpa database): status daftar pagi menurut cara dibuka,
+# dan pemindaian saham baru yang bergerak. Hasil disimpan di pembukaan/ untuk rekap sore.
+# Jadwal 09.13 dan 09.57 WIB; bila GitHub terlambat di luar jendela (pengaturan.json), dilewati.
+on:
+  schedule:
+    - cron: "13 2 * * 1-5"
+    - cron: "57 2 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      jam:
+        description: "0915 = laporan pembukaan, 1000 = saham baru"
+        required: true
+        default: "0915"
+        type: choice
+        options: ["0915", "1000"]
+permissions:
+  contents: write
+concurrency:
+  group: pembukaan
+  cancel-in-progress: false
+jobs:
+  jalan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Jakarta
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tentukan jam
+        run: |
+          if [ -n "${{ inputs.jam }}" ]; then echo "JAM=${{ inputs.jam }}" >> "$GITHUB_ENV"
+          elif [ "${{ github.event.schedule }}" = "13 2 * * 1-5" ]; then echo "JAM=0915" >> "$GITHUB_ENV"
+          else echo "JAM=1000" >> "$GITHUB_ENV"; fi
+      - run: python -m ihsg.pembukaan --jam "$JAM"
+      - name: Simpan hasil ke repositori
+        run: bash alat/commit_folder.sh pembukaan "pembukaan $(date +%F) $JAM"

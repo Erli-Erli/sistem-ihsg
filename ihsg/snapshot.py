@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta
 import pandas as pd
 
 from . import aturan
+from . import rekap as rekap_mod
 from .db import sambung
 from .umum import (AKAR, baca_csv, hari_bursa, hari_bursa_berikut, hari_bursa_sebelum, pengaturan,
                    sekarang, tgl_pendek)
@@ -41,6 +42,23 @@ def muat_harga(c, kode: list[str], sampai: date) -> dict[str, pd.DataFrame]:
         df[k] = pd.to_numeric(df[k], errors="coerce")
     df["tanggal"] = pd.to_datetime(df["tanggal"])
     return {k: aturan.indikator(g.set_index("tanggal").drop(columns="kode")) for k, g in df.groupby("kode")}
+
+
+def muat_bar(c, kode: list[str], mulai: date, sampai: date) -> dict[str, pd.DataFrame]:
+    """Bar harian (open/high/low/close) per kode untuk rentang tanggal."""
+    if not kode:
+        return {}
+    c.execute(
+        "SELECT kode, tanggal, open, high, low, close FROM pasar.harga_harian "
+        "WHERE kode = ANY(%s) AND tanggal BETWEEN %s AND %s ORDER BY kode, tanggal", (kode, mulai, sampai))
+    rows = c.fetchall()
+    if not rows:
+        return {}
+    df = pd.DataFrame(rows)
+    for k in ("open", "high", "low", "close"):
+        df[k] = pd.to_numeric(df[k], errors="coerce")
+    df["tanggal"] = pd.to_datetime(df["tanggal"])
+    return {k: g.set_index("tanggal").drop(columns="kode") for k, g in df.groupby("kode")}
 
 
 def kode_likuid(c, acuan: date, nilai_min: float) -> list[str]:
@@ -249,6 +267,25 @@ def buat(sesi: str, waktu: datetime | None = None, intraday: bool = True) -> dic
                               if emiten[k]["portofolio"] and k in harga]
         snap["daftar_pantau"] = [_ringkas_saham(k, harga[k], asing5) for k in pantau if k in harga]
 
+        # ── rekomendasi beberapa hari terakhir: jeda setelah SL, rekap (sore) ──
+        hari_ih = [t.date() for t in ihsg.index if t.date() <= acuan]
+        n_jeda, n_rekap = png.get("jeda_setelah_sl_hari", 0), png.get("rekap_hari", 5)
+        mulai_rek = hari_ih[max(0, len(hari_ih) - max(n_jeda, n_rekap) - 6)]
+        jeda: dict[str, str] = {}
+        try:
+            rek = rekap_mod.muat_rekomendasi(mulai_rek, acuan)
+            bar_rek = muat_bar(c, sorted({r["kode"] for r in rek}), mulai_rek, acuan)
+            hasil_rek = rekap_mod.jalankan_semua(rek, bar_rek, png.get("batas_hari_tanpa_tp1") or None)
+            if n_jeda and len(hari_ih) >= n_jeda:
+                jeda = rekap_mod.kode_jeda(hasil_rek, hari_ih[-n_jeda])
+            if sesi == "sore" and len(hari_ih) >= n_rekap:
+                awal = hari_ih[-n_rekap]
+                snap["rekap"] = {"mulai": awal, "sampai": acuan,
+                                 "jenis": rekap_mod.ringkas([h for h in hasil_rek if h["tanggal"] >= awal])}
+        except Exception as e:  # rekap tidak boleh menggagalkan snapshot
+            snap["peringatan"].append(f"Rekap/jeda SL gagal dihitung: {e.__class__.__name__}: {e}")
+        snap["jeda_sl"] = jeda
+
         # ── kandidat rebound (pagi) ──
         if sesi == "pagi":
             di_bawah_ma50 = f(ri["ma50"]) is not None and float(ri["close"]) < float(ri["ma50"])
@@ -265,6 +302,9 @@ def buat(sesi: str, waktu: datetime | None = None, intraday: bool = True) -> dic
                 d = harga[k]
                 if d.index[-1].date() != ihsg.index[-1].date():
                     ditolak[k] = "data harga tidak terbaru"
+                    continue
+                if k in jeda:
+                    ditolak[k] = f"dijeda setelah {jeda[k]}"
                     continue
                 info = dict(emiten.get(k, {}))
                 info["uma_suspensi"] = aktif.get(k)
@@ -288,20 +328,25 @@ def buat(sesi: str, waktu: datetime | None = None, intraday: bool = True) -> dic
             likuid = kode_likuid(c, acuan, png["filter"]["nilai_min_20h"])
             hs = {k: harga[k] for k in likuid if k in harga}
             hs.update(muat_harga(c, [k for k in likuid if k not in harga], acuan))
-            saringan = []
+            saringan, likuid_daftar = [], []
             for k, d in hs.items():
-                if d.index[-1].date() != ihsg.index[-1].date():
+                if d.index[-1].date() != ihsg.index[-1].date() or k in jeda:
                     continue
                 info = dict(emiten.get(k, {}))
                 info["uma_suspensi"] = aktif.get(k)
                 ok, _ = aturan.lolos_filter(d, info, png)
                 if not ok:
                     continue
+                # bahan pemindaian intraday 09.15/10.00 (ihsg.pembukaan), tanpa perlu database
+                likuid_daftar.append({"kode": k, "close": f(d["close"].iloc[-1]),
+                                      "vol20": round(float(d["volume"].iloc[-20:].astype(float).mean())),
+                                      "atr14": f(d["atr14"].iloc[-1])})
                 x = aturan.nilai_saringan(k, d, ihsg_atas, set(top_beli), png)
                 if x:
                     x["nama"] = (emiten.get(k) or {}).get("nama")
                     saringan.append(x)
             snap["saringan"] = aturan.urutkan_saringan(saringan)
+            snap["likuid"] = sorted(likuid_daftar, key=lambda x: x["kode"])
             snap["saringan_info"] = {"ihsg_atas_ma20": ihsg_atas, "saham_likuid_dinilai": len(hs),
                                      "berlaku_untuk": target}
 

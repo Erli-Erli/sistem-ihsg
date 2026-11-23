@@ -11,7 +11,7 @@ from datetime import date, datetime, time, timedelta
 import numpy as np
 import pandas as pd
 
-from .umum import WIB, bulat_bawah, fraksi, pct, rp, rp_singkat, tgl_pendek
+from .umum import WIB, bulat_atas, bulat_bawah, fraksi, pct, rp, rp_singkat, tgl_pendek
 
 
 # ───────────────────────── indikator ─────────────────────────
@@ -255,6 +255,8 @@ def nilai_kandidat(kode: str, d: pd.DataFrame, asing_top: set[str], png: dict,
     if kode in asing_top:
         kriteria.append("asing")
 
+    # Zona tetap menempel ke support. Uji 1.2 (zona dekat penutupan) lebih sering masuk tetapi
+    # hasilnya tidak lebih baik (lebih buruk di Agu-Nov 2026), jadi tidak dipakai.
     masuk_bawah = bulat_bawah(support)
     masuk_atas = max(bulat_bawah(support + 0.5 * atr), masuk_bawah)
     sl = bulat_bawah(support - 0.5 * atr)
@@ -283,6 +285,14 @@ def nilai_kandidat(kode: str, d: pd.DataFrame, asing_top: set[str], png: dict,
     return tetapkan_tier(kd, batasi)
 
 
+def rencana_buka(close: float, png: dict) -> dict:
+    """Batas harga pembukaan: dibuka turun > p% -> masuk awal; naik > p% -> lewati; di antaranya tunggu 09.15.
+    Dasar: uji data 5 menit Sep-Nov 2026 (rebound yang dibuka turun paling baik dibeli di awal;
+    yang dibuka naik lalu turun lagi ke zona cenderung terus turun)."""
+    p = png.get("rencana_buka_pct", 1.0) / 100
+    return {"buka_masuk": bulat_bawah(close * (1 - p)), "buka_lewati": bulat_atas(close * (1 + p))}
+
+
 def tetapkan_tier(kd: dict, batasi: bool) -> dict:
     """Poin = jumlah kriteria. 5→T1, 4→T2, 3→T3, 2→T4 (hanya dicatat), 0–1→T5 (dibuang).
     batasi=True (IHSG < MA50 atau ada peristiwa tinggi 24 jam): tier terbaik T3, semua 'pantau saja'."""
@@ -299,15 +309,73 @@ def tetapkan_tier(kd: dict, batasi: bool) -> dict:
     return kd
 
 
-def simulasi_kandidat(k: dict, bar: pd.DataFrame) -> dict | None:
-    """Nilai kandidat setelah 5 hari bursa. bar: 5 baris mulai hari kandidat (open/high/low/close).
+def jalankan_posisi(k: dict, bar: pd.DataFrame, batas_hari: int | None = None, maks_hari: int = 5,
+                    harga_masuk: float | None = None) -> dict:
+    """Jalankan satu rekomendasi pada bar harian mulai hari berlakunya (boleh kurang dari maks_hari).
 
-    Masuk hanya di hari pertama: di harga pembukaan bila sudah di zona, atau di batas atas zona.
-    Di hari masuk hanya stop loss yang diperiksa (urutan harga dalam hari tidak diketahui).
-    Jika TP1 dan SL tersentuh di hari yang sama, dianggap SL lebih dulu (konservatif).
-    Setelah TP1: setengah posisi dijual, stop sisa dipindah ke harga masuk, sisa keluar di TP2,
-    di harga masuk, atau di penutupan hari ke-5.
-    """
+    Masuk hanya di hari pertama: di harga pembukaan bila sudah di zona, atau di batas atas zona
+    (harga_masuk diisi untuk sinyal intraday yang masuk di harga saat sinyal).
+    Hari masuk: SL diperiksa; TP hanya dihitung bila masuk di harga pembukaan (urutan harga diketahui).
+    TP1 dan SL di hari yang sama: dianggap SL (konservatif).
+    Setelah TP1: setengah posisi dijual, stop sisa ke harga masuk; sisa keluar di TP2, harga masuk,
+    atau penutupan hari terakhir. batas_hari: bila TP1 belum tercapai sampai penutupan hari ke-n, keluar.
+    Hasil 'selesai' False berarti posisi masih berjalan (data belum cukup)."""
+    bar = bar.iloc[:maks_hari]
+    kosong = {"zona_tersentuh": False, "harga_masuk": None, "hari_ke": None, "hasil_r": None, "kena_tp2": False}
+    if len(bar) == 0:
+        return {**kosong, "hasil_pertama": "belum", "selesai": False}
+    b0 = bar.iloc[0]
+    sl, tp1, tp2, atas = float(k["stop_loss"]), float(k["tp1"]), float(k["tp2"]), float(k["masuk_atas"])
+    if harga_masuk is not None:
+        masuk, dari_buka = float(harga_masuk), False
+    else:
+        if float(b0["low"]) > atas:
+            return {**kosong, "hasil_pertama": "tidak_masuk", "selesai": True}
+        masuk = min(float(b0["open"]), atas)
+        dari_buka = float(b0["open"]) <= atas
+    if masuk <= sl:
+        return {**kosong, "zona_tersentuh": True, "hasil_pertama": "tidak_masuk", "hari_ke": 0, "selesai": True}
+    R = masuk - sl
+
+    def hasil(pertama, hari, r, selesai=True, tp2_=False):
+        return {"zona_tersentuh": True, "harga_masuk": round(masuk, 2), "hasil_pertama": pertama, "hari_ke": hari,
+                "hasil_r": round(r, 3) if r is not None else None, "kena_tp2": tp2_, "selesai": selesai}
+
+    tp1_hari = None
+    for i in range(len(bar)):
+        b = bar.iloc[i]
+        lo, hi, op, cl = float(b["low"]), float(b["high"]), float(b["open"]), float(b["close"])
+        if tp1_hari is None:
+            if lo <= sl:
+                keluar = sl if i == 0 else min(op, sl)   # gap turun di bawah SL: keluar di open
+                return hasil("SL", i, (keluar - masuk) / R)
+            if hi >= tp1 and (i > 0 or dari_buka):
+                tp1_hari = i      # sisa posisi dinilai mulai hari berikutnya
+                continue
+            if batas_hari and i == batas_hari - 1:
+                return hasil("waktu", i, (cl - masuk) / R)
+        else:
+            separuh = 0.5 * (tp1 - masuk) / R
+            if lo <= masuk:
+                return hasil("TP1", tp1_hari, separuh)
+            if hi >= tp2:
+                return hasil("TP1", tp1_hari, separuh + 0.5 * (tp2 - masuk) / R, tp2_=True)
+    akhir = float(bar.iloc[-1]["close"])
+    selesai = len(bar) >= maks_hari
+    if tp1_hari is not None:
+        return hasil("TP1", tp1_hari, 0.5 * (tp1 - masuk) / R + 0.5 * (akhir - masuk) / R, selesai)
+    return hasil("waktu" if selesai else "berjalan", len(bar) - 1, (akhir - masuk) / R, selesai)
+
+
+def simulasi_kandidat(k: dict, bar: pd.DataFrame, batas_hari: int | None = None) -> dict | None:
+    """Nilai kandidat setelah 5 hari bursa (lihat jalankan_posisi). None bila data belum 5 hari."""
+    if len(bar) < 5:
+        return None
+    return jalankan_posisi(k, bar, batas_hari)
+
+
+def _simulasi_lama(k: dict, bar: pd.DataFrame) -> dict | None:
+    """Versi 1.0 (disimpan untuk pembanding uji)."""
     if len(bar) < 5:
         return None
     bar = bar.iloc[:5]
@@ -435,7 +503,7 @@ def nilai_saringan(kode: str, d: pd.DataFrame, ihsg_atas_ma20: bool | None, asin
         "rsi14": round(rsi, 1) if rsi is not None else None, "atr": round(atr, 2),
         "nilai20": round(_f(r.get("nilai20")) or 0),
         "masuk_bawah": masuk_bawah, "masuk_atas": masuk_atas, "stop_loss": sl, "tp1": tp1, "tp2": tp2,
-        "lot_contoh": lot, "asing": kode in asing_top,
+        "lot_contoh": lot, "asing": kode in asing_top, **rencana_buka(close, png),
     }
 
 

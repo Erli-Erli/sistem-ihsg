@@ -1,4 +1,4 @@
-# Tugas analisis terjadwal Claude (versi_instruksi 1.1)
+# Tugas analisis terjadwal Claude (versi_instruksi 1.2)
 
 Dokumen ini dibaca oleh tugas terjadwal Claude pada 08.30, 12.20, dan 16.40 WIB, hari Senin sampai Jumat.
 Tugasmu adalah memberi **penilaian**: skor berita, angka arus asing dari berita, dan catatan singkat.
@@ -60,6 +60,12 @@ Tugas terjadwal tidak boleh tertahan menunggu izin. Karena itu:
    - Baca teks yang dicetak dan pastikan masuk akal: tidak ada angka janggal, dan catatan tidak bertentangan dengan skor.
 6. Simpan ke repositori: `git add masukan laporan`, lalu `git commit -m "laporan <tanggal> <sesi>"`, lalu `git push`. Kalau push ditolak, jalankan `git pull --rebase` lalu push lagi. Push ini otomatis memicu penyimpanan ke database dan pengiriman Telegram.
 7. Akhiri dengan ringkasan satu atau dua kalimat: laporan terkirim, plus kendala jika ada.
+
+## Laporan 09.15 dan 10.00 (sejak versi 1.2)
+
+Keduanya dibuat otomatis oleh `pembukaan.yml` dari laporan pagi yang kamu kirim. Kamu tidak perlu melakukan apa pun,
+tetapi kirim laporan pagi **sebelum 09.10** agar laporan 09.15 memakai daftar resmi (bukan snapshot).
+Saham di `snapshot.jeda_sl` sudah dikeluarkan otomatis; jangan menyarankannya di catatan.
 
 ## Saringan harian (sejak versi 1.1)
 

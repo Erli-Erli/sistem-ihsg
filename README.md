@@ -10,6 +10,8 @@ Sistem ini alat bantu analisis. Ia **tidak mengeksekusi order**, dan laporannya 
 |---|---|---|
 | 07.35 | Ambil harga, data global, dan berita, lalu tulis snapshot pagi | GitHub Actions `pagi.yml` |
 | 08.30 | Claude membaca snapshot, mencari berita, dan menyusun laporan pagi | Tugas terjadwal Claude |
+| 09.15 | Laporan pembukaan otomatis: status daftar pagi menurut cara dibuka + saham baru yang bergerak (tanpa Claude) | `pembukaan.yml` |
+| 10.00 | Pesan saham baru pola 10.00, **hanya dikirim bila ada** | `pembukaan.yml` |
 | 12.02 | Ambil berita dan harga sesi I, lalu tulis snapshot siang | `siang.yml` |
 | 12.20 | Laporan siang | Claude |
 | 16.15 | Ambil harga penutupan, nilai prediksi, lalu tulis snapshot sore | `sore.yml` |
@@ -34,6 +36,8 @@ Claude tidak pernah memegang password database. Pertukaran data berjalan lewat f
   - Penilaian: `evaluasi`.
   - Daftar pantau: `pilih_pantau`.
   - Saringan harian: `aturan.nilai_saringan` (dipanggil `snapshot`), uji ulang dengan `alat/uji_saringan.py`.
+  - Laporan 09.15 dan 10.00: `pembukaan` (hasil disimpan di folder `pembukaan/`).
+  - Rekap 5 hari (laporan sore) dan jeda saham setelah kena SL: `rekap`.
 - `config/`: daftar saham (LQ45 periode Nov 2026–Jan 2027 ditambah portofolio), semua saham BEI untuk saringan (`semesta.csv`), simbol global, sumber RSS, libur bursa, kalender peristiwa, dan angka aturan (`pengaturan.json`).
 - `TUGAS_CLAUDE.md`: instruksi untuk tugas terjadwal Claude.
 - `alat/siapkan_peran.py`: pembuat password peran. Jalankan di komputer Anda.
@@ -101,3 +105,12 @@ Setelah GitHub tersambung ke Claude, Claude membuat tiga tugas terjadwal (08.30,
 ## Kirim pratinjau saringan kapan saja
 
 Buka **Actions → Pratinjau saringan → Run workflow**. Workflow menghitung saringan dari penutupan terakhir yang sudah final, lalu mengirimnya ke Telegram. Database dan laporan tidak diubah.
+
+## Laporan pembukaan (sejak aturan 1.2)
+
+- **08.30**: setiap saham saringan punya rencana menurut harga pembukaan. Dibuka turun lebih dari 1% = masuk awal; dibuka naik lebih dari 1% = lewati; di antaranya = tunggu laporan 09.15.
+- **09.15**: status setiap saham daftar pagi, plus saham baru yang naik ≥2% dari harga buka dengan volume ramai dan masih dekat harga tertinggi pagi.
+- **10.00**: saham baru yang naik 3–7% dari kemarin dengan volume ≥30% rata-rata harian dan dekat harga tertinggi pagi. Tidak ada pesan bila tidak ada saham.
+- Saham yang kena SL tidak direkomendasikan lagi selama 5 hari bursa (`jeda_setelah_sl_hari`).
+- Laporan sore memuat rekap 5 hari bursa: berapa yang dikirim, kena target, kena SL, masih berjalan.
+- Kirim ulang manual: **Actions → Pembukaan → Run workflow**, pilih 0915 atau 1000. Bila jadwal GitHub terlambat melewati jendela waktunya (lihat `pembukaan.jendela` di pengaturan), laporan otomatis dilewati agar tidak mengirim data basi.

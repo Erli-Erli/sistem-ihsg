@@ -13,6 +13,11 @@ import pandas as pd
 
 from . import aturan
 from .db import sambung
+from .umum import pengaturan
+
+
+def _batas_hari() -> int | None:
+    return pengaturan().get("batas_hari_tanpa_tp1") or None
 
 
 def nilai_prediksi(c) -> int:
@@ -51,7 +56,7 @@ def nilai_kandidat(c) -> int:
         bar = pd.DataFrame(c.fetchall())
         if len(bar) < 5 or bar["tanggal"].iloc[0] != k["tanggal"]:
             continue
-        h = aturan.simulasi_kandidat(k, bar)
+        h = aturan.simulasi_kandidat(k, bar, _batas_hari())
         if h is None:
             continue
         c.execute(
@@ -83,7 +88,7 @@ def nilai_saringan(c) -> int:
         bar = pd.DataFrame(c.fetchall())
         if len(bar) < 5 or bar["tanggal"].iloc[0] != k["tanggal"]:
             continue
-        h = aturan.simulasi_kandidat(k, bar)
+        h = aturan.simulasi_kandidat(k, bar, _batas_hari())
         if h is None:
             continue
         acuan = float(k["harga_acuan"])

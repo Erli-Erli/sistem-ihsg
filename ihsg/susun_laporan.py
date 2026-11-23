@@ -180,16 +180,51 @@ def _saringan_html(daftar: list[dict], judul: str, info: dict) -> list[str]:
     if not daftar:
         t.append("Tidak ada saham yang lolos saringan.")
         return t
-    t.append("<i>Masuk hanya di zona. Buka di atas zona = jangan dikejar.</i>")
+    t.append("<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>")
     for x in daftar:
         setup = "+".join(aturan.SETUP_NAMA[s] for s in x["setup"])
         t += ["", f"<b>{x['peringkat']}. {x['kode']}</b> · ★{x['skor']} · {setup}",
               f"   {rp(x['harga_acuan'])} ({pct(x['chg_pct'], 1)}) · vol {rp(x['vol_x'], 1)}x",
               f"   Masuk {rp(x['masuk_bawah'])}–{rp(x['masuk_atas'])} · SL {rp(x['stop_loss'])}",
+              *([f"   Buka ≤{rp(x['buka_masuk'])} masuk awal · ≥{rp(x['buka_lewati'])} lewati"]
+                if x.get("buka_masuk") else []),
               f"   TP1 {rp(x['tp1'])} · TP2 {rp(x['tp2'])} · "
               + (f"{x['lot_contoh']} lot" if x["lot_contoh"] else "modal contoh < 1 lot")]
         if x.get("alasan"):
             t.append(f"   <i>{_e(x['alasan'])}</i>")
+    return t
+
+
+def _jeda_html(snap: dict) -> list[str]:
+    j = snap.get("jeda_sl") or {}
+    if not j:
+        return []
+    isi = ", ".join(f"{k} ({v})" for k, v in j.items())
+    return ["", f"<i>Dijeda setelah kena SL: {_e(isi)}</i>"]
+
+
+def _rekap_html(snap: dict) -> list[str]:
+    r = snap.get("rekap") or {}
+    if not r.get("jenis"):
+        return []
+    t = ["", GARIS, f"📋 <b>Rekap rekomendasi</b> ({tgl_pendek(_d(r['mulai']))}–{tgl_pendek(_d(r['sampai']))})"]
+    for jenis, x in r["jenis"].items():
+        tp2 = f" ({x['tp2']} TP2)" if x.get("tp2") else ""
+        t.append(f"• <b>{_e(jenis)}</b>: {x['dikirim']} dikirim")
+        bag = [f"✅ {x['target']} target{tp2}", f"🛑 {x['sl']} SL"]
+        if x.get("waktu"):
+            bag.append(f"⌛ {x['waktu']} habis waktu")
+        bag.append(f"⏳ {x['berjalan']} berjalan")
+        if x.get("tidak_masuk"):
+            bag.append(f"⛔ {x['tidak_masuk']} tak masuk zona")
+        t.append("   " + " · ".join(bag))
+        rata = []
+        if x.get("rata_selesai_pct") is not None:
+            rata.append(f"rata selesai {pct(x['rata_selesai_pct'], 1)}")
+        if x.get("rata_berjalan_pct") is not None:
+            rata.append(f"rata berjalan {pct(x['rata_berjalan_pct'], 1)}")
+        if rata:
+            t.append("   " + " · ".join(rata))
     return t
 
 
@@ -397,11 +432,15 @@ def teks_laporan(snap, lap, skor, ket, pr, cat) -> str:
         if len(tampil) > maks:
             t += ["", f"<i>+{len(tampil) - maks} kandidat lain tercatat</i>"]
         t += _saringan_html(lap["saringan"], "Saringan hari ini", snap.get("saringan_info", {}))
+        t += _jeda_html(snap)
         t += ["", f"<i>Lot contoh: modal {rp_singkat(png['modal_contoh'])}, risiko "
                   f"{round(png['risiko_per_posisi'] * 100)}%. Bukan sinyal beli.</i>"]
     if sesi == "sore":
+        t += _rekap_html(snap)
+        lap["rekap"] = snap.get("rekap")
         t += _saringan_html(lap["saringan"], f"Saringan untuk {tgl_pendek(_d(snap['tanggal_target']))}",
                             snap.get("saringan_info", {}))
+        t += _jeda_html(snap)
         t += ["", "<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"]
     return "\n".join(t)
 

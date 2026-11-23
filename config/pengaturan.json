@@ -1,6 +1,6 @@
 {
-  "versi_aturan": "1.1",
-  "versi_instruksi": "1.1",
+  "versi_aturan": "1.2",
+  "versi_instruksi": "1.2",
   "modal_contoh": 10000000,
   "risiko_per_posisi": 0.01,
   "bobot": {"global": 0.25, "asing": 0.30, "teknikal": 0.25, "berita": 0.20},
@@ -15,6 +15,17 @@
   "pantau_jumlah": 7,
   "pantau_maks_per_sektor": 2,
   "kandidat_maks_tampil": 0,
+  "jeda_setelah_sl_hari": 5,
+  "batas_hari_tanpa_tp1": 0,
+  "rencana_buka_pct": 1.0,
+  "rekap_hari": 5,
+  "pembukaan": {
+    "0915": {"jendela": ["09:05", "09:52"], "naik_dari_buka_min": 2, "naik_min": -99, "naik_maks": 10,
+             "vol_min": 0.15, "posisi_min": 0.8, "kirim_bila_kosong": true},
+    "1000": {"jendela": ["09:55", "10:45"], "naik_dari_buka_min": -99, "naik_min": 3, "naik_maks": 7,
+             "vol_min": 0.30, "posisi_min": 0.8, "kirim_bila_kosong": false},
+    "sl_atr": 1.0, "tp1_atr": 1.0, "tp2_atr": 2.0
+  },
   "saringan": {
     "skor_min": 3,
     "maks_tampil": 0,
@@ -32,6 +43,7 @@
     "tp2_atr": 2.0
   },
   "catatan_versi": {
+    "1.2": "2026-11-23: saham yang kena SL dijeda 5 hari bursa (uji setahun: saringan membaik di kedua periode); rencana masuk menurut harga pembukaan; laporan otomatis 09.15 dan 10.00 (pemindaian intraday, uji data 5 menit Sep-Nov 2026); rekap 5 hari di laporan sore. Batas waktu 3 hari dan zona rebound dekat penutupan diuji tetapi TIDAK dipakai (hasil setahun tidak lebih baik).",
     "1.1": "2026-11-19: saringan harian semua saham BEI likuid (rebound/breakout/momentum), tanpa batas jumlah; kandidat rebound lama ditampilkan semua (kandidat_maks_tampil 0 = tanpa batas). Alasan: dari 90 saham likuid yang naik >=5% pada 3-18 Nov 2026, 64 di luar LQ45 dan aturan lama hanya menangkap 2."
   }
 }

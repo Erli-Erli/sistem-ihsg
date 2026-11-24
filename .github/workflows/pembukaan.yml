@@ -1,8 +1,16 @@
 name: Pembukaan — laporan 09.15 dan saham baru 10.00
 # Otomatis penuh (tanpa Claude, tanpa database): status daftar pagi menurut cara dibuka,
 # dan pemindaian saham baru yang bergerak. Hasil disimpan di pembukaan/ untuk rekap sore.
-# Jadwal 09.13 dan 09.57 WIB; bila GitHub terlambat di luar jendela (pengaturan.json), dilewati.
+#
+# Pemicu utama: tugas terjadwal Claude (09.12 dan 09.56 WIB) mendorong commit kecil ke branch
+# `pemicu` dengan pesan "pemicu 0915" / "pemicu 1000". Push tidak tertunda seperti jadwal GitHub
+# (di repositori ini jadwal GitHub terlambat 6-9 jam). Jadwal GitHub di bawah hanya cadangan.
+# Bila terpicu di luar jendela waktu (pengaturan.json -> pembukaan.jendela), laporan dilewati.
+# Bila laporan jam itu sudah ada hari ini, tidak dikirim ulang (kecuali Run workflow dengan "paksa").
 on:
+  push:
+    branches-ignore: [main]
+    paths: ["pemicu/**"]
   schedule:
     - cron: "13 2 * * 1-5"
     - cron: "57 2 * * 1-5"
@@ -14,6 +22,11 @@ on:
         default: "0915"
         type: choice
         options: ["0915", "1000"]
+      paksa:
+        description: "Kirim walaupun laporan jam itu sudah ada hari ini"
+        required: false
+        default: false
+        type: boolean
 permissions:
   contents: write
 concurrency:
@@ -29,16 +42,26 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
       - name: Tentukan jam
+        env:
+          INPUT_JAM: ${{ inputs.jam }}
+          PESAN: ${{ github.event.head_commit.message }}
+          JADWAL: ${{ github.event.schedule }}
         run: |
-          if [ -n "${{ inputs.jam }}" ]; then echo "JAM=${{ inputs.jam }}" >> "$GITHUB_ENV"
-          elif [ "${{ github.event.schedule }}" = "13 2 * * 1-5" ]; then echo "JAM=0915" >> "$GITHUB_ENV"
-          else echo "JAM=1000" >> "$GITHUB_ENV"; fi
-      - run: python -m ihsg.pembukaan --jam "$JAM"
+          if [ -n "$INPUT_JAM" ]; then JAM="$INPUT_JAM"
+          elif [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            case "$PESAN" in *1000*) JAM=1000 ;; *) JAM=0915 ;; esac
+          elif [ "$JADWAL" = "13 2 * * 1-5" ]; then JAM=0915
+          else JAM=1000; fi
+          echo "JAM=$JAM" >> "$GITHUB_ENV"
+          echo "jam: $JAM (pemicu: $GITHUB_EVENT_NAME)"
+      - run: python -m ihsg.pembukaan --jam "$JAM" ${{ inputs.paksa && '--paksa' || '' }}
       - name: Simpan hasil ke repositori
         run: bash alat/commit_folder.sh pembukaan "pembukaan $(date +%F) $JAM"

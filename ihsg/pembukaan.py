@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import os
 from datetime import date, time, timedelta
 
 import pandas as pd
@@ -203,6 +204,7 @@ def susun_teks(jam: str, tgl: date, data_sampai: str, ihsg: pd.DataFrame | None,
             t.append(f"   {st}")
         t += _baru_html(baru, "Saham baru bergerak",
                         "Belum ada di daftar pagi. Sinyal awal sesi: risiko lebih tinggi, SL di bawah low pagi.")
+        t += ["", "<i>Pesan 10.00 hanya dikirim bila ada saham baru yang lolos pola 10.00.</i>"]
     else:
         t += _baru_html(baru, "Saham baru (pola 10.00)",
                         "Naik 3–7% dengan volume ramai dan masih dekat harga tertinggi pagi.")
@@ -267,16 +269,21 @@ def utama() -> None:
     ap.add_argument("--sampai", help="HH:MM, hanya pakai bar sebelum jam ini (uji ulang)")
     ap.add_argument("--tanpa-kirim", action="store_true")
     ap.add_argument("--tanpa-simpan", action="store_true")
+    ap.add_argument("--paksa", action="store_true", help="kirim walaupun laporan jam ini sudah ada hari ini")
     a = ap.parse_args()
     png = pengaturan()
     tgl = date.fromisoformat(a.tanggal) if a.tanggal else hari_ini()
     if not hari_bursa(tgl):
         print(f"{tgl} bukan hari bursa")
         return
-    from .umum import dari_jadwal_otomatis
+    # Pemicu otomatis: jadwal GitHub, atau push ke branch pemicu dari tugas terjadwal Claude.
+    otomatis = os.environ.get("GITHUB_EVENT_NAME") in ("schedule", "push")
     awal, akhir = png["pembukaan"][a.jam]["jendela"]
-    if dari_jadwal_otomatis() and not (awal <= sekarang().strftime("%H:%M") <= akhir):
-        print(f"jadwal otomatis terlambat: sekarang {sekarang():%H:%M} WIB di luar jendela {awal}-{akhir}; dilewati")
+    if otomatis and not (awal <= sekarang().strftime("%H:%M") <= akhir):
+        print(f"pemicu otomatis terlambat: sekarang {sekarang():%H:%M} WIB di luar jendela {awal}-{akhir}; dilewati")
+        return
+    if not a.paksa and not a.tanggal and (AKAR / "pembukaan" / f"{tgl}-{a.jam}.json").exists():
+        print(f"laporan {a.jam} hari ini sudah ada; tidak dikirim ulang (pakai --paksa untuk mengirim lagi)")
         return
     sampai = time.fromisoformat(a.sampai) if a.sampai else None
     jalankan(a.jam, tgl, sampai, not a.tanpa_kirim, not a.tanpa_simpan)

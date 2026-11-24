@@ -155,7 +155,7 @@ def _saringan(snap: dict, m: dict, png: dict) -> list[dict]:
     top = {a["kode"] for a in m.get("asing", []) if a["kode"] != "TOTAL" and a["net"] > 0
            and batas <= _d(a["tanggal"]) <= acuan}
     s = png["saringan"]
-    hasil = []
+    hasil, pantauan = [], []
     for x in snap.get("saringan", []):
         x = dict(x)
         if x["kode"] in top and not x.get("asing"):
@@ -164,6 +164,9 @@ def _saringan(snap: dict, m: dict, png: dict) -> list[dict]:
             x["alasan"] = "; ".join(filter(None, [x.get("alasan"), "masuk top beli asing"]))
         if x["skor"] >= s["skor_min"]:
             hasil.append(x)
+        elif x["skor"] == s["skor_min"] - 1:
+            pantauan.append(x["kode"])
+    snap["_saringan_pantauan"] = sorted(pantauan)
     hasil = aturan.urutkan_saringan(hasil)
     if s.get("maks_tampil"):
         hasil = hasil[:s["maks_tampil"]]
@@ -177,9 +180,11 @@ def _saringan_html(daftar: list[dict], judul: str, info: dict) -> list[str]:
     if info.get("saham_likuid_dinilai"):
         kondisi = {True: "IHSG di atas MA20", False: "IHSG di bawah MA20", None: "MA20 IHSG belum ada"}
         t.append(f"<i>Dari {info['saham_likuid_dinilai']} saham likuid · {kondisi[info.get('ihsg_atas_ma20')]}</i>")
+    pantau = info.get("pantauan") or []
+    baris_pantau = [f"<i>Pantauan (skor di bawah ambang, belum layak masuk): {', '.join(pantau)}</i>"] if pantau else []
     if not daftar:
         t.append("Tidak ada saham yang lolos saringan.")
-        return t
+        return t + baris_pantau
     t.append("<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>")
     for x in daftar:
         setup = "+".join(aturan.SETUP_NAMA[s] for s in x["setup"])
@@ -192,7 +197,7 @@ def _saringan_html(daftar: list[dict], judul: str, info: dict) -> list[str]:
               + (f"{x['lot_contoh']} lot" if x["lot_contoh"] else "modal contoh < 1 lot")]
         if x.get("alasan"):
             t.append(f"   <i>{_e(x['alasan'])}</i>")
-    return t
+    return t + ([""] + baris_pantau if baris_pantau else [])
 
 
 def _jeda_html(snap: dict) -> list[str]:
@@ -288,6 +293,7 @@ def susun(snap: dict, m: dict, waktu: datetime | None = None) -> dict:
         lap["kandidat"] = _kandidat(snap, m)
     if sesi in ("pagi", "sore"):
         lap["saringan"] = _saringan(snap, m, png)
+        lap["saringan_pantauan"] = snap.pop("_saringan_pantauan", [])
 
     lap["teks"] = teks_laporan(snap, lap, skor, ket, pr, cat)
     return lap
@@ -431,7 +437,8 @@ def teks_laporan(snap, lap, skor, ket, pr, cat) -> str:
             t += [""] + _kandidat_html(k)
         if len(tampil) > maks:
             t += ["", f"<i>+{len(tampil) - maks} kandidat lain tercatat</i>"]
-        t += _saringan_html(lap["saringan"], "Saringan hari ini", snap.get("saringan_info", {}))
+        t += _saringan_html(lap["saringan"], "Saringan hari ini",
+                            {**snap.get("saringan_info", {}), "pantauan": lap.get("saringan_pantauan")})
         t += _jeda_html(snap)
         t += ["", f"<i>Lot contoh: modal {rp_singkat(png['modal_contoh'])}, risiko "
                   f"{round(png['risiko_per_posisi'] * 100)}%. Bukan sinyal beli.</i>"]
@@ -439,7 +446,7 @@ def teks_laporan(snap, lap, skor, ket, pr, cat) -> str:
         t += _rekap_html(snap)
         lap["rekap"] = snap.get("rekap")
         t += _saringan_html(lap["saringan"], f"Saringan untuk {tgl_pendek(_d(snap['tanggal_target']))}",
-                            snap.get("saringan_info", {}))
+                            {**snap.get("saringan_info", {}), "pantauan": lap.get("saringan_pantauan")})
         t += _jeda_html(snap)
         t += ["", "<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"]
     return "\n".join(t)

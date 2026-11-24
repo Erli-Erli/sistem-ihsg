@@ -113,4 +113,6 @@ Buka **Actions → Pratinjau saringan → Run workflow**. Workflow menghitung sa
 - **10.00**: saham baru yang naik 3–7% dari kemarin dengan volume ≥30% rata-rata harian dan dekat harga tertinggi pagi. Tidak ada pesan bila tidak ada saham.
 - Saham yang kena SL tidak direkomendasikan lagi selama 5 hari bursa (`jeda_setelah_sl_hari`).
 - Laporan sore memuat rekap 5 hari bursa: berapa yang dikirim, kena target, kena SL, masih berjalan.
-- Kirim ulang manual: **Actions → Pembukaan → Run workflow**, pilih 0915 atau 1000. Bila jadwal GitHub terlambat melewati jendela waktunya (lihat `pembukaan.jendela` di pengaturan), laporan otomatis dilewati agar tidak mengirim data basi.
+- Pemicu: dua tugas terjadwal Claude (09.12 dan 09.56 WIB, Senin–Jumat) mendorong commit kecil ke branch `pemicu`. Jadwal GitHub di repositori ini terlambat 6–9 jam, sedangkan push langsung diproses. Jangan menghapus branch `pemicu`; isinya memang hanya file waktu.
+- Saham dengan skor tepat di bawah ambang ditampilkan satu baris sebagai "Pantauan" (bukan rekomendasi; uji setahun menunjukkan skor 2 lebih buruk dari rata-rata).
+- Kirim ulang manual: **Actions → Pembukaan → Run workflow**, pilih 0915 atau 1000 (centang "paksa" bila laporan jam itu sudah terkirim). Bila jadwal GitHub terlambat melewati jendela waktunya (lihat `pembukaan.jendela` di pengaturan), laporan otomatis dilewati agar tidak mengirim data basi.

@@ -1,0 +1,270 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-24",
+ "sesi": "sore",
+ "waktu_run": "2026-11-24T16:45:32.650736+07:00",
+ "versi_aturan": "1.2",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-11-24T16:44:47.116227+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +5,0%, Nasdaq +6,5%, S&P +4,7%, yield AS 4,92% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 24 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.151, di bawah MA50 5.617; LQ45 naik 24/turun 17"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,04 dari 45 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.5,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.5,
+   "peluang_naik": 0.525,
+   "arah": "naik",
+   "rentang_bawah": 5140.33,
+   "rentang_atas": 5342.85,
+   "harga_acuan": 5241.59,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-25"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 8714,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "arus modal masuk RI susut tinggal Rp122,2 T akibat isu MSCI dan bunga global tinggi"
+  },
+  {
+   "artikel_id": 8703,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan harga penutupan; peluang Fed naik Desember 96% sudah diperkirakan (sebelumnya 89%)"
+  },
+  {
+   "artikel_id": 8712,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "suspensi ADHI karena tunda bunga obligasi; khusus emiten"
+  },
+  {
+   "artikel_id": 8821,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 8712"
+  },
+  {
+   "artikel_id": 8704,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rights issue BRIS berpotensi tekan laba per saham; khusus emiten"
+  },
+  {
+   "artikel_id": 8824,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba BSI kuartal III sudah diberitakan pagi"
+  },
+  {
+   "artikel_id": 8716,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kinerja Danantara di bawah target; dampak langsung ke IHSG kecil"
+  },
+  {
+   "artikel_id": 8718,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 8716"
+  },
+  {
+   "artikel_id": 8705,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi laba Danantara Investment 2027; tidak langsung"
+  },
+  {
+   "artikel_id": 8697,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi PDB proyek Danantara jangka panjang"
+  },
+  {
+   "artikel_id": 8717,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana investasi Danantara, belum konkret"
+  },
+  {
+   "artikel_id": 8713,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "strategi diversifikasi Danantara; tidak relevan jangka pendek"
+  },
+  {
+   "artikel_id": 8715,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana IPO Pegadaian, belum ada jadwal"
+  },
+  {
+   "artikel_id": 8818,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup sedikit melemah ke Rp18.230; perubahan kecil"
+  },
+  {
+   "artikel_id": 8709,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 8818"
+  },
+  {
+   "artikel_id": 8702,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "LPS bayar klaim bank likuidasi; rutin"
+  },
+  {
+   "artikel_id": 8796,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penegakan hukum OJK; sudah diberitakan"
+  },
+  {
+   "artikel_id": 8795,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan emas digital Bappebti; tidak relevan untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [
+  {
+   "kode": "ADHI",
+   "jenis": "suspensi",
+   "tanggal_umum": "2026-11-24",
+   "tanggal_selesai": null,
+   "detail": "BEI kembali menghentikan sementara perdagangan saham ADHI karena belum membayar bunga obligasi",
+   "url": "https://www.cnbcindonesia.com/market/20261124141502-17-787977/belum-bayar-bunga-obligasi-bei-gembok-lagi-saham-adhi-karya--adhi-"
+  }
+ ],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Angka net asing hari ini belum ditemukan di sumber berita",
+  "berita": "Arus modal masuk susut; ADHI disuspensi lagi",
+  "portofolio": "BBCA +2,2% ke 5.800; BRIS akui rights issue bisa tekan laba per saham",
+  "penutup": "IHSG naik 0,49% ke 5.241,59 setelah sempat turun ke 5.198 dan memangkas gap up pagi; penguatan sempit (lebih banyak saham turun daripada naik) dan isu MSCI masih membayangi."
+ },
+ "saringan": [
+  {
+   "kode": "PWON",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +8%, RSI 68; IHSG di atas MA20; volume 2,5x rata-rata",
+   "harga_acuan": 302.0,
+   "chg_pct": 3.42,
+   "vol_x": 2.49,
+   "rsi14": 67.9,
+   "atr": 9.75,
+   "nilai20": 10948692640,
+   "masuk_bawah": 296,
+   "masuk_atas": 302,
+   "stop_loss": 286,
+   "tp1": 310,
+   "tp2": 320,
+   "lot_contoh": 62,
+   "asing": false,
+   "buka_masuk": 298,
+   "buka_lewati": 306,
+   "nama": "Pakuwon Jati Tbk.",
+   "peringkat": 1
+  }
+ ],
+ "saringan_pantauan": [
+  "BRPT",
+  "MMIX"
+ ],
+ "rekap": {
+  "mulai": "2026-11-18",
+  "sampai": "2026-11-24",
+  "jenis": {
+   "Saringan pagi": {
+    "dikirim": 9,
+    "tidak_masuk": 0,
+    "target": 6,
+    "tp2": 1,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 3,
+    "rata_selesai_pct": 18.55,
+    "rata_berjalan_pct": 4.52
+   },
+   "Rebound LQ45": {
+    "dikirim": 24,
+    "tidak_masuk": 7,
+    "target": 1,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 15,
+    "rata_selesai_pct": -3.64,
+    "rata_berjalan_pct": 1.85
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSelasa, 24 Nov 2026 · 16.45 WIB\n\n<b>Tutup:</b> 5.241,59 (+0,49%)\n<b>Prediksi pagi:</b> naik 50% → ❌ SALAH\n     Dalam rentang: ✅ ya · Brier 0,26\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Rabu, 25 Nov 2026</b>\n\n<b>Peluang naik:</b> 52% ⚖️ netral\n<b>Rentang:</b> 5.140 – 5.343\n<b>Support:</b> 5.062 / 4.824\n\n💬 <i>IHSG naik 0,49% ke 5.241,59 setelah sempat turun ke 5.198 dan memangkas gap up pagi; penguatan sempit (lebih banyak saham turun daripada naik) dan isu MSCI masih membayangi.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,50)\n🟢 <b>Global +1</b>\n     EIDO +5,0%, Nasdaq +6,5%, S&amp;P +4,7%, yield AS 4,92% naik\n⚪ <b>Asing 0</b>\n     Angka net asing hari ini belum ditemukan di sumber berita\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.151, di bawah MA50 5.617; LQ45 naik 24/turun 17\n⚪ <b>Berita 0</b>\n     Arus modal masuk susut; ADHI disuspensi lagi\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n💼 <b>Portofolio</b>\nBBCA +2,2% ke 5.800; BRIS akui rights issue bisa tekan laba per saham\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/6 benar (perlu ≥20 hari)\n• Pagi: 6/10 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (18 Nov–24 Nov)\n• <b>Saringan pagi</b>: 9 dikirim\n   ✅ 6 target (1 TP2) · 🛑 0 SL · ⏳ 3 berjalan\n   rata selesai +18,6% · rata berjalan +4,5%\n• <b>Rebound LQ45</b>: 24 dikirim\n   ✅ 1 target · 🛑 1 SL · ⏳ 15 berjalan · ⛔ 7 tak masuk zona\n   rata selesai -3,6% · rata berjalan +1,9%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 25 Nov</b> · 1 saham\n<i>Dari 161 saham likuid · IHSG di atas MA20</i>\n<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>\n\n<b>1. PWON</b> · ★4 · Breakout\n   302 (+3,4%) · vol 2,5x\n   Masuk 296–302 · SL 286\n   Buka ≤298 masuk awal · ≥306 lewati\n   TP1 310 · TP2 320 · 62 lot\n   <i>5 hari +8%, RSI 68; IHSG di atas MA20; volume 2,5x rata-rata</i>\n\n<i>Pantauan (skor di bawah ambang, belum layak masuk): BRPT, MMIX</i>\n\n<i>Dijeda setelah kena SL: ADRO (SL 18/11), ASII (SL 19/11), BBRI (SL 19/11), PTBA (SL 18/11)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

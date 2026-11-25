@@ -1,0 +1,72 @@
+{
+ "tanggal": "2026-11-25",
+ "jam": "1000",
+ "dibuat_at": "2026-11-25T09:57:11.727739+07:00",
+ "data_sampai": "09.50",
+ "sumber_daftar": "laporan pagi",
+ "saham_dipindai": 88,
+ "versi_aturan": "1.2",
+ "daftar": [
+  {
+   "kode": "PWON",
+   "buka": 302.0,
+   "kini": 302.0,
+   "status": "🟢 dibuka datar, bertahan di atas harga buka"
+  },
+  {
+   "kode": "BMRI",
+   "buka": 3990.0,
+   "kini": 3990.0,
+   "status": "✅ zona tersentuh"
+  },
+  {
+   "kode": "CPIN",
+   "buka": 2370.0,
+   "kini": 2350.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "ICBP",
+   "buka": 7150.0,
+   "kini": 7150.0,
+   "status": "✅ zona tersentuh"
+  },
+  {
+   "kode": "ISAT",
+   "buka": 1505.0,
+   "kini": 1480.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "JPFA",
+   "buka": 1450.0,
+   "kini": 1460.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "UNVR",
+   "buka": 1555.0,
+   "kini": 1620.0,
+   "status": "⏳ zona belum tersentuh"
+  }
+ ],
+ "baru": [
+  {
+   "kode": "PKPK",
+   "harga_acuan": 7025.0,
+   "harga_buka": 7025.0,
+   "harga_masuk": 7275.0,
+   "chg_pct": 3.56,
+   "dari_buka_pct": 3.56,
+   "vol_x": 0.42,
+   "posisi": 0.85,
+   "masuk_bawah": 7150,
+   "masuk_atas": 7275,
+   "stop_loss": 6975,
+   "tp1": 7725,
+   "tp2": 8175,
+   "atr": 462.13,
+   "lot_contoh": 3
+  }
+ ]
+}

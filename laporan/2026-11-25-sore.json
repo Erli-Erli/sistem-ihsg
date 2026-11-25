@@ -1,0 +1,426 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-25",
+ "sesi": "sore",
+ "waktu_run": "2026-11-25T16:45:17.742488+07:00",
+ "versi_aturan": "1.2",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-11-25T16:44:14.600805+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,1%, Nasdaq -1,5%, S&P -0,5%, yield AS 4,90% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 25 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.147, di bawah MA50 5.592; LQ45 naik 13/turun 28"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,03 dari 66 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5099.24,
+   "rentang_atas": 5295.98,
+   "harga_acuan": 5197.61,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-26"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 9496,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "ancaman downgrade MSCI ke standalone market masih jadi sorotan pemerintah; risiko arus keluar asing belum reda"
+  },
+  {
+   "artikel_id": 9494,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah ditutup di level terlemah sepanjang masa (Rp18.310-18.332), menekan minat aset rupiah"
+  },
+  {
+   "artikel_id": 9719,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: pelemahan rupiah, sudah dinilai lewat 9494"
+  },
+  {
+   "artikel_id": 9610,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: pelemahan rupiah"
+  },
+  {
+   "artikel_id": 9500,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: pelemahan rupiah intraday"
+  },
+  {
+   "artikel_id": 9493,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: MSCI dan rupiah, sudah dinilai"
+  },
+  {
+   "artikel_id": 9720,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan BEI soal MSCI, kejadian sama dengan 9496"
+  },
+  {
+   "artikel_id": 9508,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: isu MSCI standalone market"
+  },
+  {
+   "artikel_id": 9495,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 9620,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 9740,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "daftar top gainer, reaksi harga"
+  },
+  {
+   "artikel_id": 9503,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba Danantara 2025 dan opini WTP; transparansi membaik tetapi dampak IHSG terbatas"
+  },
+  {
+   "artikel_id": 9501,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: laba Danantara"
+  },
+  {
+   "artikel_id": 9502,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: lapkeu Danantara"
+  },
+  {
+   "artikel_id": 9498,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: lapkeu Danantara"
+  },
+  {
+   "artikel_id": 9497,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aset Danantara, informasi, dampak kecil"
+  },
+  {
+   "artikel_id": 9499,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana investasi Danantara, jangka panjang"
+  },
+  {
+   "artikel_id": 9489,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target merger BUMN 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 9491,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target dividen Danantara 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 9739,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "setoran dividen BUMN ke kas negara, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 9616,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "setoran pajak BUMN 2025, data lama"
+  },
+  {
+   "artikel_id": 9505,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing sesi I, sudah tercermin di sesi siang"
+  },
+  {
+   "artikel_id": 9507,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "daftar beli asing sesi I, sudah tercermin"
+  },
+  {
+   "artikel_id": 9506,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi rupiah 2027 dari BI, jangka panjang"
+  },
+  {
+   "artikel_id": 9509,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "surplus anggaran BI, tidak relevan langsung"
+  },
+  {
+   "artikel_id": 9492,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi anggaran BI 2027, tidak relevan langsung"
+  },
+  {
+   "artikel_id": 9619,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BNGA bantah delisting, khusus emiten"
+  },
+  {
+   "artikel_id": 9504,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "TLKM lapkeu dan rencana aksi korporasi, khusus emiten"
+  },
+  {
+   "artikel_id": 9614,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kerja sama TLKM-BRIN, dampak kecil"
+  },
+  {
+   "artikel_id": 9490,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba BSI 9M-2026 sudah diketahui"
+  },
+  {
+   "artikel_id": 9613,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pertemuan Prabowo dengan Danantara dan GIAA, isi belum jelas"
+  },
+  {
+   "artikel_id": 9617,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penghargaan MTEL, tidak relevan"
+  },
+  {
+   "artikel_id": 9741,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "klarifikasi LPS, tidak relevan"
+  },
+  {
+   "artikel_id": 9742,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "politik, tidak relevan langsung untuk IHSG"
+  },
+  {
+   "artikel_id": 9611,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "CPNS, tidak relevan"
+  },
+  {
+   "artikel_id": 9609,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "CPNS, tidak relevan"
+  },
+  {
+   "artikel_id": 9612,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kerja sama media, tidak relevan"
+  },
+  {
+   "artikel_id": 9615,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "program sosial, tidak relevan"
+  },
+  {
+   "artikel_id": 9618,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Hari Guru, tidak relevan"
+  },
+  {
+   "artikel_id": 9743,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penertiban bangunan, tidak relevan"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Angka net asing harian belum ditemukan di sumber berita; sesi I jual bersih Rp265 M",
+  "berita": "Isu downgrade MSCI; rupiah terlemah sepanjang masa",
+  "portofolio": "BBCA +0,43% ke 5.825; BRIS -2,5% ke 1.170; BBRI -0,97%",
+  "penutup": "IHSG turun 0,84% ke 5.197,61 dengan tekanan meluas (453 saham turun vs 194 naik); rupiah ke rekor terlemah dan isu MSCI masih membayangi."
+ },
+ "saringan": [
+  {
+   "kode": "UNVR",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +4%, RSI 65; IHSG di atas MA20",
+   "harga_acuan": 1615.0,
+   "chg_pct": 3.86,
+   "vol_x": 1.65,
+   "rsi14": 65.3,
+   "atr": 46.45,
+   "nilai20": 35595942675,
+   "masuk_bawah": 1590,
+   "masuk_atas": 1615,
+   "stop_loss": 1540,
+   "tp1": 1660,
+   "tp2": 1705,
+   "lot_contoh": 13,
+   "asing": false,
+   "buka_masuk": 1595,
+   "buka_lewati": 1635,
+   "nama": "Unilever Indonesia",
+   "peringkat": 1
+  }
+ ],
+ "saringan_pantauan": [
+  "BRPT",
+  "MMIX"
+ ],
+ "rekap": {
+  "mulai": "2026-11-19",
+  "sampai": "2026-11-25",
+  "jenis": {
+   "Saringan pagi": {
+    "dikirim": 10,
+    "tidak_masuk": 0,
+    "target": 6,
+    "tp2": 1,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 4,
+    "rata_selesai_pct": 7.9,
+    "rata_berjalan_pct": -0.24
+   },
+   "Saham baru 10.00": {
+    "dikirim": 1,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 1,
+    "rata_selesai_pct": null,
+    "rata_berjalan_pct": -3.09
+   },
+   "Rebound LQ45": {
+    "dikirim": 29,
+    "tidak_masuk": 8,
+    "target": 3,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 2,
+    "berjalan": 15,
+    "rata_selesai_pct": -0.72,
+    "rata_berjalan_pct": 0.87
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nRabu, 25 Nov 2026 · 16.45 WIB\n\n<b>Tutup:</b> 5.197,61 (-0,84%)\n<b>Prediksi pagi:</b> naik 50% → ⚖️ netral (tidak dinilai)\n     Dalam rentang: ✅ ya · Brier 0,25\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Kamis, 26 Nov 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.099 – 5.296\n<b>Support:</b> 5.062 / 4.824\n\n💬 <i>IHSG turun 0,84% ke 5.197,61 dengan tekanan meluas (453 saham turun vs 194 naik); rupiah ke rekor terlemah dan isu MSCI masih membayangi.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO -0,1%, Nasdaq -1,5%, S&amp;P -0,5%, yield AS 4,90% turun\n⚪ <b>Asing 0</b>\n     Angka net asing harian belum ditemukan di sumber berita; sesi I jual bersih Rp265 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.147, di bawah MA50 5.592; LQ45 naik 13/turun 28\n⚪ <b>Berita 0</b>\n     Isu downgrade MSCI; rupiah terlemah sepanjang masa\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n💼 <b>Portofolio</b>\nBBCA +0,43% ke 5.825; BRIS -2,5% ke 1.170; BBRI -0,97%\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/7 benar (perlu ≥20 hari)\n• Pagi: 6/10 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (19 Nov–25 Nov)\n• <b>Saringan pagi</b>: 10 dikirim\n   ✅ 6 target (1 TP2) · 🛑 0 SL · ⏳ 4 berjalan\n   rata selesai +7,9% · rata berjalan -0,2%\n• <b>Saham baru 10.00</b>: 1 dikirim\n   ✅ 0 target · 🛑 0 SL · ⏳ 1 berjalan\n   rata berjalan -3,1%\n• <b>Rebound LQ45</b>: 29 dikirim\n   ✅ 3 target · 🛑 1 SL · ⌛ 2 habis waktu · ⏳ 15 berjalan · ⛔ 8 tak masuk zona\n   rata selesai -0,7% · rata berjalan +0,9%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 26 Nov</b> · 1 saham\n<i>Dari 158 saham likuid · IHSG di atas MA20</i>\n<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>\n\n<b>1. UNVR</b> · ★3 · Breakout\n   1.615 (+3,9%) · vol 1,6x\n   Masuk 1.590–1.615 · SL 1.540\n   Buka ≤1.595 masuk awal · ≥1.635 lewati\n   TP1 1.660 · TP2 1.705 · 13 lot\n   <i>5 hari +4%, RSI 65; IHSG di atas MA20</i>\n\n<i>Pantauan (skor di bawah ambang, belum layak masuk): BRPT, MMIX</i>\n\n<i>Dijeda setelah kena SL: ASII (SL 19/11), BBRI (SL 19/11)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

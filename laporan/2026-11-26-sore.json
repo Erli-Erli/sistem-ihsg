@@ -1,0 +1,530 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-26",
+ "sesi": "sore",
+ "waktu_run": "2026-11-26T16:45:47.444408+07:00",
+ "versi_aturan": "1.2",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-11-26T16:44:34.535054+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -1,0%, Nasdaq -0,6%, S&P -0,2%, yield AS 4,85% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 26 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.154, di bawah MA50 5.567; LQ45 naik 28/turun 11"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,01 dari 72 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5145.48,
+   "rentang_atas": 5338.86,
+   "harga_acuan": 5242.17,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-27"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 10418,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah melemah ke dekat Rp18.400/US$, tekanan kurs berlanjut membebani aset rupiah"
+  },
+  {
+   "artikel_id": 10407,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: penutupan rupiah, sudah dinilai lewat 10418"
+  },
+  {
+   "artikel_id": 10290,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: penutupan rupiah"
+  },
+  {
+   "artikel_id": 10420,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: penjelasan BI soal rupiah"
+  },
+  {
+   "artikel_id": 10300,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: BI soal rupiah"
+  },
+  {
+   "artikel_id": 10287,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: rupiah tertekan"
+  },
+  {
+   "artikel_id": 10304,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: dolar di bank"
+  },
+  {
+   "artikel_id": 10155,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: dolar di bank"
+  },
+  {
+   "artikel_id": 10414,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi ekonomi dan rupiah 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 10419,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asumsi kurs APBN 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 10413,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rencana tarif baru AS ke banyak mitra dagang memicu ketegangan dagang dan ekspektasi Fed lebih ketat"
+  },
+  {
+   "artikel_id": 10278,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: tarif AS dan Fed, sudah dinilai lewat 10413"
+  },
+  {
+   "artikel_id": 10164,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: tarif AS, bursa Asia tetap menguat"
+  },
+  {
+   "artikel_id": 10301,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "komunikasi langsung Presiden dengan MSCI, sinyal upaya meredam risiko downgrade"
+  },
+  {
+   "artikel_id": 10154,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: isu MSCI"
+  },
+  {
+   "artikel_id": 10282,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: risiko outflow MSCI sektor telko"
+  },
+  {
+   "artikel_id": 10386,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan OJK reformasi pasar modal, normatif"
+  },
+  {
+   "artikel_id": 10539,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aksesi OECD, jangka panjang"
+  },
+  {
+   "artikel_id": 10409,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ISAT turun karena isu pengiriman server AI, khusus emiten"
+  },
+  {
+   "artikel_id": 10157,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rights issue BRIS 6,8 miliar saham, khusus emiten (portofolio); potensi dilusi"
+  },
+  {
+   "artikel_id": 10158,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba BUMI Q3 naik, khusus emiten"
+  },
+  {
+   "artikel_id": 10410,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "produksi BUMI naik, khusus emiten"
+  },
+  {
+   "artikel_id": 10146,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "wacana pemerintah bidik 70% hasil tambang, masih wacana; risiko sektor tambang"
+  },
+  {
+   "artikel_id": 10297,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target laba Danantara 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 10298,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi laba Danantara 2026, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 10291,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana rombak BUMN 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 10292,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyek strategis Danantara 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 10293,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "evaluasi BUMN oleh Danantara, informasi"
+  },
+  {
+   "artikel_id": 10286,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pembebasan pajak restrukturisasi BUMN, dampak terbatas"
+  },
+  {
+   "artikel_id": 10289,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "utang Whoosh, tidak langsung"
+  },
+  {
+   "artikel_id": 10417,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "fokus bisnis inti BUMN, jangka panjang"
+  },
+  {
+   "artikel_id": 10416,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "klarifikasi Danantara lahan RAPP, tidak relevan langsung"
+  },
+  {
+   "artikel_id": 10296,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK cabut izin bank kecil, dampak terbatas"
+  },
+  {
+   "artikel_id": 10295,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "UNVR batalkan saham treasuri, khusus emiten"
+  },
+  {
+   "artikel_id": 10299,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana delisting BTPN, khusus emiten"
+  },
+  {
+   "artikel_id": 10406,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IPO ANDA, khusus emiten"
+  },
+  {
+   "artikel_id": 10411,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "CPO menguat, dampak sektoral kecil"
+  },
+  {
+   "artikel_id": 10144,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "harga minyak naik, dampak campuran"
+  },
+  {
+   "artikel_id": 10145,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "inflasi AS dan ekspektasi Fed, sudah dinilai lewat 10413"
+  },
+  {
+   "artikel_id": 10421,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 10153,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan sesi I, reaksi harga"
+  },
+  {
+   "artikel_id": 10537,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "daftar top gainer, reaksi harga"
+  },
+  {
+   "artikel_id": 10288,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan reli IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 10254,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 10019,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing kemarin, sudah tercermin"
+  },
+  {
+   "artikel_id": 10020,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing kemarin, sudah tercermin"
+  },
+  {
+   "artikel_id": 10017,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "daftar HSC bank, sudah diketahui"
+  },
+  {
+   "artikel_id": 10408,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "peringatan OJK soal risiko AI, normatif"
+  },
+  {
+   "artikel_id": 10415,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kerja sama Ajaib-SMBC, tidak relevan"
+  },
+  {
+   "artikel_id": 10412,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penjelasan DJP, tidak relevan"
+  },
+  {
+   "artikel_id": 10538,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "politik, tidak relevan langsung"
+  },
+  {
+   "artikel_id": 10540,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "hukum, tidak relevan"
+  },
+  {
+   "artikel_id": 10541,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "khusus emiten kecil, tidak relevan"
+  },
+  {
+   "artikel_id": 10536,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyek WSBP, tidak relevan"
+  },
+  {
+   "artikel_id": 10387,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "biomassa PLN, tidak relevan"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net asing harian belum terbit; sesi I beli bersih Rp221,8 M (BBCA Rp270 M)",
+  "berita": "Rupiah dekati Rp18.400; tarif baru AS; Prabowo telepon MSCI",
+  "portofolio": "BBCA +1,29% ke 5.900; BBRI +0,33% ke 3.080; BRIS umumkan rights issue",
+  "penutup": "IHSG naik 0,86% ke 5.242,17 dipimpin energi, tetapi rupiah terus melemah dan isu tarif AS menjadi risiko untuk besok."
+ },
+ "saringan": [
+  {
+   "kode": "GULA",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +5%, RSI 58; IHSG di atas MA20",
+   "harga_acuan": 770.0,
+   "chg_pct": 4.76,
+   "vol_x": 1.87,
+   "rsi14": 58.0,
+   "atr": 27.03,
+   "nilai20": 10702212125,
+   "masuk_bawah": 755,
+   "masuk_atas": 770,
+   "stop_loss": 725,
+   "tp1": 795,
+   "tp2": 820,
+   "lot_contoh": 22,
+   "asing": false,
+   "buka_masuk": 760,
+   "buka_lewati": 780,
+   "nama": "Aman Agrindo Tbk.",
+   "peringkat": 1
+  }
+ ],
+ "saringan_pantauan": [
+  "BRPT"
+ ],
+ "rekap": {
+  "mulai": "2026-11-20",
+  "sampai": "2026-11-26",
+  "jenis": {
+   "Saringan pagi": {
+    "dikirim": 11,
+    "tidak_masuk": 0,
+    "target": 7,
+    "tp2": 1,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 3,
+    "rata_selesai_pct": 2.03,
+    "rata_berjalan_pct": 8.39
+   },
+   "Saham baru 10.00": {
+    "dikirim": 1,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": -4.12,
+    "rata_berjalan_pct": null
+   },
+   "Rebound LQ45": {
+    "dikirim": 30,
+    "tidak_masuk": 10,
+    "target": 4,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 3,
+    "berjalan": 13,
+    "rata_selesai_pct": 4.16,
+    "rata_berjalan_pct": 1.12
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nKamis, 26 Nov 2026 · 16.45 WIB\n\n<b>Tutup:</b> 5.242,17 (+0,86%)\n<b>Prediksi pagi:</b> naik 48% → ❌ SALAH\n     Dalam rentang: ✅ ya · Brier 0,27\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Jumat, 27 Nov 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.145 – 5.339\n<b>Support:</b> 5.062 / 4.824\n\n💬 <i>IHSG naik 0,86% ke 5.242,17 dipimpin energi, tetapi rupiah terus melemah dan isu tarif AS menjadi risiko untuk besok.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO -1,0%, Nasdaq -0,6%, S&amp;P -0,2%, yield AS 4,85% turun\n⚪ <b>Asing 0</b>\n     Net asing harian belum terbit; sesi I beli bersih Rp221,8 M (BBCA Rp270 M)\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.154, di bawah MA50 5.567; LQ45 naik 28/turun 11\n⚪ <b>Berita 0</b>\n     Rupiah dekati Rp18.400; tarif baru AS; Prabowo telepon MSCI\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n💼 <b>Portofolio</b>\nBBCA +1,29% ke 5.900; BBRI +0,33% ke 3.080; BRIS umumkan rights issue\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/7 benar (perlu ≥20 hari)\n• Pagi: 6/11 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (20 Nov–26 Nov)\n• <b>Saringan pagi</b>: 11 dikirim\n   ✅ 7 target (1 TP2) · 🛑 1 SL · ⏳ 3 berjalan\n   rata selesai +2,0% · rata berjalan +8,4%\n• <b>Saham baru 10.00</b>: 1 dikirim\n   ✅ 0 target · 🛑 1 SL · ⏳ 0 berjalan\n   rata selesai -4,1%\n• <b>Rebound LQ45</b>: 30 dikirim\n   ✅ 4 target · 🛑 0 SL · ⌛ 3 habis waktu · ⏳ 13 berjalan · ⛔ 10 tak masuk zona\n   rata selesai +4,2% · rata berjalan +1,1%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 27 Nov</b> · 1 saham\n<i>Dari 152 saham likuid · IHSG di atas MA20</i>\n<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>\n\n<b>1. GULA</b> · ★3 · Breakout\n   770 (+4,8%) · vol 1,9x\n   Masuk 755–770 · SL 725\n   Buka ≤760 masuk awal · ≥780 lewati\n   TP1 795 · TP2 820 · 22 lot\n   <i>5 hari +5%, RSI 58; IHSG di atas MA20</i>\n\n<i>Pantauan (skor di bawah ambang, belum layak masuk): BRPT</i>\n\n<i>Dijeda setelah kena SL: MMIX (SL 26/11), PKPK (SL 26/11)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

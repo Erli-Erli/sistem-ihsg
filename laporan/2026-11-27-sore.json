@@ -1,0 +1,444 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-27",
+ "sesi": "sore",
+ "waktu_run": "2026-11-27T16:47:04.101717+07:00",
+ "versi_aturan": "1.2",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-11-27T16:45:28.828004+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -1,0%, Nasdaq -0,6%, S&P -0,2%, yield AS 4,85% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 27 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.168, di bawah MA50 5.545; LQ45 naik 37/turun 6"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,03 dari 78 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5243.42,
+   "rentang_atas": 5433.5,
+   "harga_acuan": 5338.46,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-11-30"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 11082,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "tanda tarif AS lebih ringan dari perkiraan (USTR 20-40%) memicu reli luas bursa Asia dan IHSG"
+  },
+  {
+   "artikel_id": 11208,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "Bareskrim tetapkan tersangka penggorengan saham DSSA, kerugian Rp16 T; risiko sentimen konglomerasi"
+  },
+  {
+   "artikel_id": 11086,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: DSSA, sudah dinilai lewat 11208"
+  },
+  {
+   "artikel_id": 11081,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "rupiah berbalik menguat dari rekor terlemah, meredakan tekanan kurs"
+  },
+  {
+   "artikel_id": 11330,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: penutupan rupiah, sudah dinilai lewat 11081"
+  },
+  {
+   "artikel_id": 11083,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tanggapan BI soal rupiah, sudah tercermin"
+  },
+  {
+   "artikel_id": 11084,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "asumsi kurs 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 11087,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OECD: pasar modal dangkal, struktural"
+  },
+  {
+   "artikel_id": 11088,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penguatan pengawasan BEI, normatif"
+  },
+  {
+   "artikel_id": 11090,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing sesi I, sudah tercermin"
+  },
+  {
+   "artikel_id": 11089,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing sesi I, sudah tercermin"
+  },
+  {
+   "artikel_id": 11209,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 11079,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "suksesi ECB, dampak tidak langsung"
+  },
+  {
+   "artikel_id": 11078,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "KUR BMRI, khusus emiten"
+  },
+  {
+   "artikel_id": 11201,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: KUR BMRI"
+  },
+  {
+   "artikel_id": 11204,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kontrak WTON, khusus emiten"
+  },
+  {
+   "artikel_id": 11328,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ZATA jual aset, khusus emiten kecil"
+  },
+  {
+   "artikel_id": 11085,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "daftar aset bank, informasi"
+  },
+  {
+   "artikel_id": 11091,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bank kecil tutup, dampak terbatas"
+  },
+  {
+   "artikel_id": 11199,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penjualan Toyota global turun, dampak tidak langsung ke ASII"
+  },
+  {
+   "artikel_id": 11200,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tarif layanan ekspor SDA masih dievaluasi"
+  },
+  {
+   "artikel_id": 11080,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kerja sama Ajaib-SMBC, tidak relevan"
+  },
+  {
+   "artikel_id": 11198,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "produk Krom Bank, tidak relevan"
+  },
+  {
+   "artikel_id": 11205,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Argentina resesi, tidak relevan"
+  },
+  {
+   "artikel_id": 10816,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "komite audit BYAN, khusus emiten"
+  },
+  {
+   "artikel_id": 10966,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: BYAN"
+  },
+  {
+   "artikel_id": 10815,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "utang Whoosh, tidak langsung"
+  },
+  {
+   "artikel_id": 10802,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "klarifikasi Danantara, tidak relevan langsung"
+  },
+  {
+   "artikel_id": 10805,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "wacana dana pesangon, belum berdampak"
+  },
+  {
+   "artikel_id": 10932,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "beras Bulog, tidak relevan"
+  },
+  {
+   "artikel_id": 11329,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 11331,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 11202,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 11203,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 11206,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 11207,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 10933,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 10934,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 10936,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 10939,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 10940,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 10803,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 10804,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net asing harian belum terbit; sesi I beli bersih Rp246,4 M",
+  "berita": "Tarif AS lebih ringan; rupiah pulih; kasus saham DSSA",
+  "portofolio": "BBCA +1,69% ke 6.000; BBRI +0,65% ke 3.100; BRIS +2,58% ke 1.195",
+  "penutup": "IHSG melonjak 1,84% ke 5.338 dipimpin barang baku dan energi, didukung meredanya kekhawatiran tarif AS dan pulihnya rupiah."
+ },
+ "saringan": [
+  {
+   "kode": "CSMI",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 3,
+   "alasan": "RSI 18, 20 hari -58%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 4,8x rata-rata",
+   "harga_acuan": 216.0,
+   "chg_pct": -6.9,
+   "vol_x": 4.8,
+   "rsi14": 17.9,
+   "atr": 25.24,
+   "nilai20": 10802557175,
+   "masuk_bawah": 202,
+   "masuk_atas": 216,
+   "stop_loss": 176,
+   "tp1": 240,
+   "tp2": 266,
+   "lot_contoh": 25,
+   "asing": false,
+   "buka_masuk": 212,
+   "buka_lewati": 220,
+   "nama": "Cipta Selera Murni Tbk.",
+   "peringkat": 1
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-11-23",
+  "sampai": "2026-11-27",
+  "jenis": {
+   "Saringan pagi": {
+    "dikirim": 13,
+    "tidak_masuk": 0,
+    "target": 10,
+    "tp2": 3,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": 7.31,
+    "rata_berjalan_pct": 3.54
+   },
+   "Saham baru 10.00": {
+    "dikirim": 1,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": -4.12,
+    "rata_berjalan_pct": null
+   },
+   "Rebound LQ45": {
+    "dikirim": 29,
+    "tidak_masuk": 10,
+    "target": 5,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 2,
+    "berjalan": 12,
+    "rata_selesai_pct": 6.84,
+    "rata_berjalan_pct": 1.09
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nJumat, 27 Nov 2026 · 16.47 WIB\n\n<b>Tutup:</b> 5.338,46 (+1,84%)\n<b>Prediksi pagi:</b> naik 50% → ⚖️ netral (tidak dinilai)\n     Dalam rentang: ✅ ya · Brier 0,25\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Senin, 30 Nov 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.243 – 5.434\n<b>Support:</b> 5.062 / 4.824\n\n💬 <i>IHSG melonjak 1,84% ke 5.338 dipimpin barang baku dan energi, didukung meredanya kekhawatiran tarif AS dan pulihnya rupiah.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO -1,0%, Nasdaq -0,6%, S&amp;P -0,2%, yield AS 4,85% turun\n⚪ <b>Asing 0</b>\n     Net asing harian belum terbit; sesi I beli bersih Rp246,4 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.168, di bawah MA50 5.545; LQ45 naik 37/turun 6\n⚪ <b>Berita 0</b>\n     Tarif AS lebih ringan; rupiah pulih; kasus saham DSSA\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n💼 <b>Portofolio</b>\nBBCA +1,69% ke 6.000; BBRI +0,65% ke 3.100; BRIS +2,58% ke 1.195\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/7 benar (perlu ≥20 hari)\n• Pagi: 6/11 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (23 Nov–27 Nov)\n• <b>Saringan pagi</b>: 13 dikirim\n   ✅ 10 target (3 TP2) · 🛑 1 SL · ⏳ 2 berjalan\n   rata selesai +7,3% · rata berjalan +3,5%\n• <b>Saham baru 10.00</b>: 1 dikirim\n   ✅ 0 target · 🛑 1 SL · ⏳ 0 berjalan\n   rata selesai -4,1%\n• <b>Rebound LQ45</b>: 29 dikirim\n   ✅ 5 target · 🛑 0 SL · ⌛ 2 habis waktu · ⏳ 12 berjalan · ⛔ 10 tak masuk zona\n   rata selesai +6,8% · rata berjalan +1,1%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 30 Nov</b> · 1 saham\n<i>Dari 152 saham likuid · IHSG di atas MA20</i>\n<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>\n\n<b>1. CSMI</b> · ★3 · Rebound\n   216 (-6,9%) · vol 4,8x\n   Masuk 202–216 · SL 176\n   Buka ≤212 masuk awal · ≥220 lewati\n   TP1 240 · TP2 266 · 25 lot\n   <i>RSI 18, 20 hari -58%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 4,8x rata-rata</i>\n\n<i>Dijeda setelah kena SL: MMIX (SL 26/11), PKPK (SL 26/11)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

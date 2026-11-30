@@ -1,0 +1,457 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-30",
+ "sesi": "sore",
+ "waktu_run": "2026-11-30T17:37:28.892056+07:00",
+ "versi_aturan": "1.2",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-11-30T17:36:27.744806+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +2,7%, Nasdaq +2,3%, S&P +1,6%, yield AS 4,94% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 30 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.183, di bawah MA50 5.526; LQ45 naik 26/turun 14"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,06 dari 53 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Rebalancing MSCI efektif (penutupan)"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.5,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.5,
+   "peluang_naik": 0.5125,
+   "arah": "naik",
+   "rentang_bawah": 5256.26,
+   "rentang_atas": 5532.34,
+   "harga_acuan": 5394.3,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-01"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 11742,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "LPS naikkan bunga penjaminan ke 4,25% mengikuti BI Rate 6%, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 11743,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: bunga penjaminan LPS, sudah dinilai lewat 11742"
+  },
+  {
+   "artikel_id": 11741,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: bunga penjaminan LPS"
+  },
+  {
+   "artikel_id": 11740,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: bunga penjaminan LPS"
+  },
+  {
+   "artikel_id": 11738,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup Rp18.385, pelemahan sudah dinilai sesi siang"
+  },
+  {
+   "artikel_id": 11751,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI tanyakan aksi korporasi CDIA; tema grup Prajogo sudah dinilai lewat 11603"
+  },
+  {
+   "artikel_id": 11869,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 11964,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 11868,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan OJK izin tambang tidak bisa dijaminkan, dampak terbatas"
+  },
+  {
+   "artikel_id": 11867,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data simpanan bank, tidak langsung"
+  },
+  {
+   "artikel_id": 11865,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rincian bunga penjaminan valas, tidak material"
+  },
+  {
+   "artikel_id": 11739,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "persaingan bunga antarbank, struktural"
+  },
+  {
+   "artikel_id": 11734,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "imbauan LPS, tidak material"
+  },
+  {
+   "artikel_id": 11736,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi simpanan 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 11746,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing sesi I, sudah tercermin"
+  },
+  {
+   "artikel_id": 11747,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing sesi I, sudah tercermin"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Data asing sehari penuh belum terbit; sesi I net buy Rp243 M (BBCA, BMRI dibeli; BBRI dijual Rp152 M)",
+  "berita": "Eksekusi rebalancing MSCI; LPS naikkan bunga penjaminan ke 4,25%; rupiah Rp18.385",
+  "penutup": "IHSG menutup November dengan menguat 1,05% ke 5.394 di hari eksekusi MSCI; besok perhatikan data inflasi November dan reaksi pasca-rebalancing."
+ },
+ "saringan": [
+  {
+   "kode": "PWON",
+   "setup": [
+    "breakout",
+    "momentum"
+   ],
+   "skor": 5,
+   "alasan": "5 hari +16%, RSI 79; IHSG di atas MA20; volume 3,3x rata-rata",
+   "harga_acuan": 338.0,
+   "chg_pct": 8.33,
+   "vol_x": 3.31,
+   "rsi14": 78.9,
+   "atr": 11.03,
+   "nilai20": 12498670700,
+   "masuk_bawah": 332,
+   "masuk_atas": 338,
+   "stop_loss": 320,
+   "tp1": 348,
+   "tp2": 360,
+   "lot_contoh": 55,
+   "asing": false,
+   "buka_masuk": 334,
+   "buka_lewati": 342,
+   "nama": "Pakuwon Jati Tbk.",
+   "peringkat": 1
+  },
+  {
+   "kode": "BRPT",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 41, 20 hari -31%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 6,0x rata-rata; masuk top beli asing",
+   "harga_acuan": 770.0,
+   "chg_pct": -2.53,
+   "vol_x": 5.98,
+   "rsi14": 41.5,
+   "atr": 79.98,
+   "nilai20": 314092150975,
+   "masuk_bawah": 730,
+   "masuk_atas": 770,
+   "stop_loss": 650,
+   "tp1": 845,
+   "tp2": 925,
+   "lot_contoh": 8,
+   "asing": true,
+   "buka_masuk": 760,
+   "buka_lewati": 780,
+   "nama": "Barito Pacific",
+   "peringkat": 2
+  },
+  {
+   "kode": "GGRM",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +8%, RSI 61; IHSG di atas MA20; volume 4,0x rata-rata",
+   "harga_acuan": 17100.0,
+   "chg_pct": 6.21,
+   "vol_x": 4.02,
+   "rsi14": 61.4,
+   "atr": 568.88,
+   "nilai20": 14771759125,
+   "masuk_bawah": 16800,
+   "masuk_atas": 17100,
+   "stop_loss": 16225,
+   "tp1": 17650,
+   "tp2": 18225,
+   "lot_contoh": 1,
+   "asing": false,
+   "buka_masuk": 16925,
+   "buka_lewati": 17275,
+   "nama": "Gudang Garam Tbk",
+   "peringkat": 3
+  },
+  {
+   "kode": "ENRG",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +29%, RSI 56; IHSG di atas MA20; volume 4,0x rata-rata",
+   "harga_acuan": 715.0,
+   "chg_pct": 22.22,
+   "vol_x": 3.98,
+   "rsi14": 56.5,
+   "atr": 59.8,
+   "nilai20": 83157990000,
+   "masuk_bawah": 685,
+   "masuk_atas": 715,
+   "stop_loss": 625,
+   "tp1": 770,
+   "tp2": 830,
+   "lot_contoh": 11,
+   "asing": false,
+   "buka_masuk": 705,
+   "buka_lewati": 725,
+   "nama": "Energi Mega Persada Tbk",
+   "peringkat": 4
+  },
+  {
+   "kode": "MAPA",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +9%, RSI 68; IHSG di atas MA20; volume 3,7x rata-rata",
+   "harga_acuan": 670.0,
+   "chg_pct": 4.69,
+   "vol_x": 3.71,
+   "rsi14": 68.0,
+   "atr": 26.85,
+   "nilai20": 12385363675,
+   "masuk_bawah": 655,
+   "masuk_atas": 670,
+   "stop_loss": 625,
+   "tp1": 695,
+   "tp2": 720,
+   "lot_contoh": 22,
+   "asing": false,
+   "buka_masuk": 660,
+   "buka_lewati": 680,
+   "nama": "Map Aktif Adiperkasa Tbk.",
+   "peringkat": 5
+  },
+  {
+   "kode": "MTEL",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 3,
+   "alasan": "RSI 24, 20 hari -34%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 18,1x rata-rata",
+   "harga_acuan": 254.0,
+   "chg_pct": -3.05,
+   "vol_x": 18.06,
+   "rsi14": 23.6,
+   "atr": 17.09,
+   "nilai20": 11502402620,
+   "masuk_bawah": 244,
+   "masuk_atas": 254,
+   "stop_loss": 226,
+   "tp1": 270,
+   "tp2": 288,
+   "lot_contoh": 35,
+   "asing": false,
+   "buka_masuk": 250,
+   "buka_lewati": 258,
+   "nama": "Dayamitra Telekomunikasi Tbk.",
+   "peringkat": 6
+  },
+  {
+   "kode": "EXCL",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +8%, RSI 60; IHSG di atas MA20",
+   "harga_acuan": 1855.0,
+   "chg_pct": 6.92,
+   "vol_x": 1.56,
+   "rsi14": 59.7,
+   "atr": 93.94,
+   "nilai20": 44299066050,
+   "masuk_bawah": 1805,
+   "masuk_atas": 1855,
+   "stop_loss": 1710,
+   "tp1": 1945,
+   "tp2": 2040,
+   "lot_contoh": 6,
+   "asing": false,
+   "buka_masuk": 1835,
+   "buka_lewati": 1875,
+   "nama": "XLSmart Telecom Sejahtera",
+   "peringkat": 7
+  },
+  {
+   "kode": "AYAM",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +3%, RSI 66; IHSG di atas MA20",
+   "harga_acuan": 535.0,
+   "chg_pct": 3.88,
+   "vol_x": 1.56,
+   "rsi14": 66.4,
+   "atr": 18.6,
+   "nilai20": 17532449670,
+   "masuk_bawah": 525,
+   "masuk_atas": 535,
+   "stop_loss": 505,
+   "tp1": 550,
+   "tp2": 570,
+   "lot_contoh": 33,
+   "asing": false,
+   "buka_masuk": 525,
+   "buka_lewati": 545,
+   "nama": "Janu Putra Sejahtera Tbk.",
+   "peringkat": 8
+  },
+  {
+   "kode": "BREN",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +8%, RSI 61; IHSG di atas MA20",
+   "harga_acuan": 2570.0,
+   "chg_pct": 18.43,
+   "vol_x": 1.52,
+   "rsi14": 61.0,
+   "atr": 195.21,
+   "nilai20": 80035248300,
+   "masuk_bawah": 2470,
+   "masuk_atas": 2570,
+   "stop_loss": 2270,
+   "tp1": 2760,
+   "tp2": 2960,
+   "lot_contoh": 3,
+   "asing": false,
+   "buka_masuk": 2540,
+   "buka_lewati": 2600,
+   "nama": "Barito Renewables Energy Tbk.",
+   "peringkat": 9
+  }
+ ],
+ "saringan_pantauan": [
+  "CSMI"
+ ],
+ "rekap": {
+  "mulai": "2026-11-24",
+  "sampai": "2026-11-30",
+  "jenis": {
+   "Saringan pagi": {
+    "dikirim": 4,
+    "tidak_masuk": 0,
+    "target": 2,
+    "tp2": 2,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": 4.24,
+    "rata_berjalan_pct": 3.39
+   },
+   "Saham baru 10.00": {
+    "dikirim": 1,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": -4.12,
+    "rata_berjalan_pct": null
+   },
+   "Rebound LQ45": {
+    "dikirim": 23,
+    "tidak_masuk": 10,
+    "target": 6,
+    "tp2": 1,
+    "sl": 0,
+    "waktu": 3,
+    "berjalan": 4,
+    "rata_selesai_pct": 3.69,
+    "rata_berjalan_pct": 2.42
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSenin, 30 Nov 2026 · 17.37 WIB\n\n<b>Tutup:</b> 5.394,30 (+1,05%)\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Selasa, 1 Des 2026</b>\n\n<b>Peluang naik:</b> 51% ⚖️ netral\n<b>Rentang:</b> 5.256 – 5.532\n<b>Support:</b> 5.062 / 4.824\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>IHSG menutup November dengan menguat 1,05% ke 5.394 di hari eksekusi MSCI; besok perhatikan data inflasi November dan reaksi pasca-rebalancing.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,50)\n🟢 <b>Global +1</b>\n     EIDO +2,7%, Nasdaq +2,3%, S&amp;P +1,6%, yield AS 4,94% naik\n⚪ <b>Asing 0</b>\n     Data asing sehari penuh belum terbit; sesi I net buy Rp243 M (BBCA, BMRI dibeli; BBRI dijual Rp152 M)\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.183, di bawah MA50 5.526; LQ45 naik 26/turun 14\n⚪ <b>Berita 0</b>\n     Eksekusi rebalancing MSCI; LPS naikkan bunga penjaminan ke 4,25%; rupiah Rp18.385\n📅 <b>Kalender:</b> ⚠️ Rebalancing MSCI efektif (penutupan), 30 Nov 16:00 WIB\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 1/7 benar (perlu ≥20 hari)\n• Pagi: 6/11 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (24 Nov–30 Nov)\n• <b>Saringan pagi</b>: 4 dikirim\n   ✅ 2 target (2 TP2) · 🛑 0 SL · ⏳ 2 berjalan\n   rata selesai +4,2% · rata berjalan +3,4%\n• <b>Saham baru 10.00</b>: 1 dikirim\n   ✅ 0 target · 🛑 1 SL · ⏳ 0 berjalan\n   rata selesai -4,1%\n• <b>Rebound LQ45</b>: 23 dikirim\n   ✅ 6 target (1 TP2) · 🛑 0 SL · ⌛ 3 habis waktu · ⏳ 4 berjalan · ⛔ 10 tak masuk zona\n   rata selesai +3,7% · rata berjalan +2,4%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 1 Des</b> · 9 saham\n<i>Dari 151 saham likuid · IHSG di atas MA20</i>\n<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>\n\n<b>1. PWON</b> · ★5 · Breakout+Momentum\n   338 (+8,3%) · vol 3,3x\n   Masuk 332–338 · SL 320\n   Buka ≤334 masuk awal · ≥342 lewati\n   TP1 348 · TP2 360 · 55 lot\n   <i>5 hari +16%, RSI 79; IHSG di atas MA20; volume 3,3x rata-rata</i>\n\n<b>2. BRPT</b> · ★4 · Rebound\n   770 (-2,5%) · vol 6,0x\n   Masuk 730–770 · SL 650\n   Buka ≤760 masuk awal · ≥780 lewati\n   TP1 845 · TP2 925 · 8 lot\n   <i>RSI 41, 20 hari -31%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 6,0x rata-rata; masuk top beli asing</i>\n\n<b>3. GGRM</b> · ★4 · Breakout\n   17.100 (+6,2%) · vol 4,0x\n   Masuk 16.800–17.100 · SL 16.225\n   Buka ≤16.925 masuk awal · ≥17.275 lewati\n   TP1 17.650 · TP2 18.225 · 1 lot\n   <i>5 hari +8%, RSI 61; IHSG di atas MA20; volume 4,0x rata-rata</i>\n\n<b>4. ENRG</b> · ★4 · Breakout\n   715 (+22,2%) · vol 4,0x\n   Masuk 685–715 · SL 625\n   Buka ≤705 masuk awal · ≥725 lewati\n   TP1 770 · TP2 830 · 11 lot\n   <i>5 hari +29%, RSI 56; IHSG di atas MA20; volume 4,0x rata-rata</i>\n\n<b>5. MAPA</b> · ★4 · Breakout\n   670 (+4,7%) · vol 3,7x\n   Masuk 655–670 · SL 625\n   Buka ≤660 masuk awal · ≥680 lewati\n   TP1 695 · TP2 720 · 22 lot\n   <i>5 hari +9%, RSI 68; IHSG di atas MA20; volume 3,7x rata-rata</i>\n\n<b>6. MTEL</b> · ★3 · Rebound\n   254 (-3,0%) · vol 18,1x\n   Masuk 244–254 · SL 226\n   Buka ≤250 masuk awal · ≥258 lewati\n   TP1 270 · TP2 288 · 35 lot\n   <i>RSI 24, 20 hari -34%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 18,1x rata-rata</i>\n\n<b>7. EXCL</b> · ★3 · Breakout\n   1.855 (+6,9%) · vol 1,6x\n   Masuk 1.805–1.855 · SL 1.710\n   Buka ≤1.835 masuk awal · ≥1.875 lewati\n   TP1 1.945 · TP2 2.040 · 6 lot\n   <i>5 hari +8%, RSI 60; IHSG di atas MA20</i>\n\n<b>8. AYAM</b> · ★3 · Breakout\n   535 (+3,9%) · vol 1,6x\n   Masuk 525–535 · SL 505\n   Buka ≤525 masuk awal · ≥545 lewati\n   TP1 550 · TP2 570 · 33 lot\n   <i>5 hari +3%, RSI 66; IHSG di atas MA20</i>\n\n<b>9. BREN</b> · ★3 · Breakout\n   2.570 (+18,4%) · vol 1,5x\n   Masuk 2.470–2.570 · SL 2.270\n   Buka ≤2.540 masuk awal · ≥2.600 lewati\n   TP1 2.760 · TP2 2.960 · 3 lot\n   <i>5 hari +8%, RSI 61; IHSG di atas MA20</i>\n\n<i>Pantauan (skor di bawah ambang, belum layak masuk): CSMI</i>\n\n<i>Dijeda setelah kena SL: MMIX (SL 26/11), PKPK (SL 26/11)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

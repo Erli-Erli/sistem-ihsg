@@ -1,0 +1,365 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-11-30",
+ "sesi": "siang",
+ "waktu_run": "2026-11-30T12:23:42.749291+07:00",
+ "versi_aturan": "1.2",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-11-30T12:22:11.793054+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +2,7%, Nasdaq +2,3%, S&P +1,6%, yield AS 4,93% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 27 Nov belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.168, di bawah MA50 5.545; LQ45 naik 37/turun 6"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,07 dari 44 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Rebalancing MSCI efektif (penutupan)"
+  }
+ ],
+ "prediksi": [],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 11613,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "risiko status standalone: asing berpotensi tarik Rp110 T dari pasar saham RI"
+  },
+  {
+   "artikel_id": 11603,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "sinyal Bareskrim periksa BREN dan CUAN usai DSSA; tekanan saham kapitalisasi besar grup Prajogo"
+  },
+  {
+   "artikel_id": 11610,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah melemah mendekati Rp18.400/US$, dekat rekor terlemah"
+  },
+  {
+   "artikel_id": 11605,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian rupiah melemah sama, sudah dinilai lewat 11610"
+  },
+  {
+   "artikel_id": 11604,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI minta penjelasan CDIA, khusus emiten"
+  },
+  {
+   "artikel_id": 11607,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "minyak anjlok namun batu bara tembus USD150/ton; dampak campuran"
+  },
+  {
+   "artikel_id": 11724,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isyarat kenaikan bunga BoJ Desember, dampak tidak langsung"
+  },
+  {
+   "artikel_id": 11621,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "harga pangan turun, inflasi November diperkirakan mereda; sudah diperkirakan"
+  },
+  {
+   "artikel_id": 11726,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian harga pangan turun sama, sudah dinilai lewat 11621"
+  },
+  {
+   "artikel_id": 11633,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rebalancing MSCI efektif 1 Desember sudah diumumkan sebelumnya"
+  },
+  {
+   "artikel_id": 11625,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rebalancing MSCI global, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 11630,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing masuk akhir pekan sudah tercermin di blok asing"
+  },
+  {
+   "artikel_id": 11629,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian arus asing sama, dinilai sekali lewat 11630"
+  },
+  {
+   "artikel_id": 11617,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "klaim pertumbuhan Presiden, tanpa kebijakan baru"
+  },
+  {
+   "artikel_id": 11616,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "peringatan umum ekonomi global"
+  },
+  {
+   "artikel_id": 11608,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "fenomena simpanan dolar, dampak kecil"
+  },
+  {
+   "artikel_id": 11631,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK soal bunga kredit, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 11632,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "lelang sukuk rutin"
+  },
+  {
+   "artikel_id": 11615,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "konsolidasi BUMN penjaminan, tidak berdampak langsung"
+  },
+  {
+   "artikel_id": 11618,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penggabungan asuransi BUMN, tidak berdampak langsung"
+  },
+  {
+   "artikel_id": 11725,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jadwal pelantikan wapres, sudah diketahui"
+  },
+  {
+   "artikel_id": 11729,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isu politik/hukum eks Kapolri, dampak pasar belum jelas"
+  },
+  {
+   "artikel_id": 11723,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sidang etik, kejadian sama dengan 11729"
+  },
+  {
+   "artikel_id": 11730,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sidang etik, kejadian sama dengan 11729"
+  },
+  {
+   "artikel_id": 11606,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pergantian komisaris BYAN, khusus emiten"
+  },
+  {
+   "artikel_id": 11612,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pengunduran diri petinggi BNBA, khusus emiten"
+  },
+  {
+   "artikel_id": 11611,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kinerja operasional EXCL, khusus emiten"
+  },
+  {
+   "artikel_id": 11727,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "program UMKM BBRI, tidak material"
+  },
+  {
+   "artikel_id": 11722,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyek PLTS, tidak relevan jangka dekat"
+  },
+  {
+   "artikel_id": 11728,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penghargaan ESG, tidak relevan"
+  },
+  {
+   "artikel_id": 11609,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bursa karbon, tidak relevan"
+  },
+  {
+   "artikel_id": 11628,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "portal data emiten OJK-SRO, tidak berdampak langsung"
+  },
+  {
+   "artikel_id": 11626,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jadwal cum date dividen rutin"
+  },
+  {
+   "artikel_id": 11627,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bursa Asia menguat, reaksi harga"
+  },
+  {
+   "artikel_id": 11602,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan sesi I, reaksi harga"
+  },
+  {
+   "artikel_id": 11619,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 11614,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 11622,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pembukaan, reaksi harga"
+  },
+  {
+   "artikel_id": 11703,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pembukaan, reaksi harga"
+  },
+  {
+   "artikel_id": 11620,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pembukaan rupiah, reaksi harga"
+  },
+  {
+   "artikel_id": 11702,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi analis harian"
+  },
+  {
+   "artikel_id": 11624,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekomendasi analis harian"
+  },
+  {
+   "artikel_id": 11623,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekrutmen CPNS, tidak relevan"
+  },
+  {
+   "artikel_id": 11731,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "layanan haji, tidak relevan"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Risiko standalone & pemeriksaan BREN/CUAN; rupiah lemah",
+  "asing_sesi1": "Angka net asing sesi I belum ditemukan di sumber berita",
+  "sesi2": "IHSG naik 0,97% ke 5.390,36 di akhir sesi I (transaksi Rp6,14 T, 418 naik/217 turun), dipimpin sektor infrastruktur dan energi; sesi II menanti eksekusi rebalancing MSCI yang efektif 1 Desember, di tengah rupiah lemah dekat Rp18.400 dan jelang rilis inflasi November besok"
+ },
+ "saringan": [],
+ "teks": "🕛 <b>IHSG SIANG</b>\nSenin, 30 Nov 2026 · 12.23 WIB\n\n<b>Sesi I:</b> 5.390,36 (+0,97%)\n<b>Gerak sesi I:</b> 5.349 – 5.409\n\n🌏 <b>Asing sesi I</b>\nAngka net asing sesi I belum ditemukan di sumber berita\n\n🔭 <b>Sesi II</b>\nIHSG naik 0,97% ke 5.390,36 di akhir sesi I (transaksi Rp6,14 T, 418 naik/217 turun), dipimpin sektor infrastruktur dan energi; sesi II menanti eksekusi rebalancing MSCI yang efektif 1 Desember, di tengah rupiah lemah dekat Rp18.400 dan jelang rilis inflasi November besok"
+}

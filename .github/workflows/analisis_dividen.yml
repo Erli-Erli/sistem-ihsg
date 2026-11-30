@@ -1,0 +1,26 @@
+name: Analisis dividen BBRI (branch riset)
+# Hanya berjalan di branch analisis/pola-30menit; tidak menyentuh main, database, atau Telegram.
+on:
+  push:
+    branches: [analisis/pola-30menit]
+    paths: ["alat/dividen_bbri.py", ".github/workflows/analisis_dividen.yml"]
+permissions:
+  contents: write
+jobs:
+  jalan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q yfinance pandas numpy
+      - run: python alat/dividen_bbri.py
+      - name: simpan hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add hasil_dividen
+          git commit -q -m "hasil analisis dividen BBRI" || echo "tidak ada perubahan"
+          git pull -q --rebase && git push

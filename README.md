@@ -108,7 +108,8 @@ Buka **Actions → Pratinjau saringan → Run workflow**. Workflow menghitung sa
 
 ## Laporan pembukaan (sejak aturan 1.2)
 
-- **08.30**: setiap saham saringan punya rencana menurut harga pembukaan. Dibuka turun lebih dari 1% = masuk awal; dibuka naik lebih dari 1% = lewati; di antaranya = tunggu laporan 09.15.
+- **Sejak 1.3** saringan dibagi dua. **Rebound** = rencana beli pagi (urut skor). **Breakout/momentum** = tidak dikejar pagi, hanya SL/TP bagi yang sudah memegang (urut RSI), karena kenaikan lanjutannya biasanya sudah terjadi saat pembukaan. Rekap sore dan jeda SL hanya menghitung rebound.
+- **08.30**: setiap saham saringan rebound punya rencana menurut harga pembukaan. Dibuka turun lebih dari 1% = masuk awal; dibuka naik lebih dari 1% = lewati; di antaranya = tunggu laporan 09.15.
 - **09.15**: status setiap saham daftar pagi, plus saham baru yang naik ≥2% dari harga buka dengan volume ramai dan masih dekat harga tertinggi pagi.
 - **10.00**: saham baru yang naik 3–7% dari kemarin dengan volume ≥30% rata-rata harian dan dekat harga tertinggi pagi. Tidak ada pesan bila tidak ada saham.
 - Saham yang kena SL tidak direkomendasikan lagi selama 5 hari bursa (`jeda_setelah_sl_hari`).

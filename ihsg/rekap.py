@@ -15,7 +15,7 @@ import pandas as pd
 from . import aturan
 from .umum import AKAR
 
-JENIS_URUT = ["Saringan pagi", "Saham baru 09.15", "Saham baru 10.00", "Rebound LQ45"]
+JENIS_URUT = ["Saringan rebound", "Saham baru 09.15", "Saham baru 10.00", "Rebound LQ45"]
 
 
 def muat_rekomendasi(mulai: date, sampai: date) -> list[dict]:
@@ -33,7 +33,9 @@ def muat_rekomendasi(mulai: date, sampai: date) -> list[dict]:
         if lap.get("versi_aturan") == "1.0":
             kd = kd[:3]
         out += [{"tanggal": t, "jenis": "Rebound LQ45", **{c: k[c] for c in kolom}} for k in kd]
-        out += [{"tanggal": t, "jenis": "Saringan pagi", **{c: x[c] for c in kolom}} for x in lap.get("saringan") or []]
+        # sejak 1.3 breakout/momentum tidak disarankan dibeli pagi, jadi tidak disimulasikan sebagai posisi
+        out += [{"tanggal": t, "jenis": "Saringan rebound", **{c: x[c] for c in kolom}}
+                for x in lap.get("saringan") or [] if "rebound" in (x.get("setup") or [])]
     folder = AKAR / "pembukaan"
     if folder.exists():
         for p in sorted(folder.glob("*.json")):

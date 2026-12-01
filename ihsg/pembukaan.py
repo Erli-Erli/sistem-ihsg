@@ -119,6 +119,14 @@ def status_daftar(x: dict, b: pd.DataFrame, png: dict) -> str:
         return "✅ zona tersentuh" if sentuh else "⏳ zona belum tersentuh"
     rb = aturan.rencana_buka(float(x["harga_acuan"]), png)
     bm, bl = x.get("buka_masuk") or rb["buka_masuk"], x.get("buka_lewati") or rb["buka_lewati"]
+    if "rebound" not in (x.get("setup") or []):          # breakout/momentum: tidak dikejar pagi
+        if hi >= float(x["tp1"]):
+            return "🎯 TP1 tersentuh (bagi yang memegang)"
+        if op >= bl:
+            return "📈 breakout dibuka naik: bagi yang memegang, momen ambil untung"
+        if op <= bm:
+            return "📉 breakout dibuka turun: waspada, jaga SL"
+        return "➖ breakout dibuka datar: pantau, tidak dikejar"
     arah = "di atas" if kini >= op else "di bawah"
     if op >= bl:
         return "⛔ dibuka naik: lewati, jangan dikejar"

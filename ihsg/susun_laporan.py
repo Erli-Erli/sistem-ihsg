@@ -167,12 +167,21 @@ def _saringan(snap: dict, m: dict, png: dict) -> list[dict]:
         elif x["skor"] == s["skor_min"] - 1:
             pantauan.append(x["kode"])
     snap["_saringan_pantauan"] = sorted(pantauan)
-    hasil = aturan.urutkan_saringan(hasil)
+    # 1.3: rebound (rencana beli pagi) diurutkan menurut skor; breakout/momentum (tidak dikejar pagi)
+    # diurutkan menurut RSI. Uji setahun: di antara breakout, skor 4 tidak lebih baik dari skor 3,
+    # sedangkan RSI tinggi berkaitan dengan kenaikan esok hari yang lebih besar.
+    reb = aturan.urutkan_saringan([x for x in hasil if _rebound(x)])
+    brk = sorted([x for x in hasil if not _rebound(x)], key=lambda x: (-(x.get("rsi14") or 0), -x["vol_x"], x["kode"]))
+    hasil = reb + brk
     if s.get("maks_tampil"):
         hasil = hasil[:s["maks_tampil"]]
     for i, x in enumerate(hasil, 1):
-        x["peringkat"] = i
+        x["peringkat"] = i       # urutan simpan; tidak ditampilkan sebagai peringkat peluang
     return hasil
+
+
+def _rebound(x: dict) -> bool:
+    return "rebound" in (x.get("setup") or [])
 
 
 def _saringan_html(daftar: list[dict], judul: str, info: dict) -> list[str]:
@@ -185,18 +194,32 @@ def _saringan_html(daftar: list[dict], judul: str, info: dict) -> list[str]:
     if not daftar:
         t.append("Tidak ada saham yang lolos saringan.")
         return t + baris_pantau
-    t.append("<i>Rencana: dibuka turun = masuk awal · dibuka naik = lewati · di antaranya: tunggu laporan 09.15.</i>")
-    for x in daftar:
-        setup = "+".join(aturan.SETUP_NAMA[s] for s in x["setup"])
-        t += ["", f"<b>{x['peringkat']}. {x['kode']}</b> · ★{x['skor']} · {setup}",
-              f"   {rp(x['harga_acuan'])} ({pct(x['chg_pct'], 1)}) · vol {rp(x['vol_x'], 1)}x",
-              f"   Masuk {rp(x['masuk_bawah'])}–{rp(x['masuk_atas'])} · SL {rp(x['stop_loss'])}",
-              *([f"   Buka ≤{rp(x['buka_masuk'])} masuk awal · ≥{rp(x['buka_lewati'])} lewati"]
-                if x.get("buka_masuk") else []),
-              f"   TP1 {rp(x['tp1'])} · TP2 {rp(x['tp2'])} · "
-              + (f"{x['lot_contoh']} lot" if x["lot_contoh"] else "modal contoh < 1 lot")]
-        if x.get("alasan"):
-            t.append(f"   <i>{_e(x['alasan'])}</i>")
+    reb = [x for x in daftar if _rebound(x)]
+    brk = [x for x in daftar if not _rebound(x)]
+    if reb:
+        t += ["", f"🟢 <b>Rebound — rencana beli pagi</b> · {len(reb)}",
+              "<i>Dibuka turun = masuk awal · dibuka naik = lewati · datar = tunggu laporan 09.15.</i>"]
+        for x in reb:
+            t += ["", f"<b>{x['kode']}</b> · ★{x['skor']} · {rp(x['harga_acuan'])} ({pct(x['chg_pct'], 1)}) · "
+                      f"vol {rp(x['vol_x'], 1)}x",
+                  f"   Masuk {rp(x['masuk_bawah'])}–{rp(x['masuk_atas'])} · SL {rp(x['stop_loss'])}",
+                  *([f"   Buka ≤{rp(x['buka_masuk'])} masuk awal · ≥{rp(x['buka_lewati'])} lewati"]
+                    if x.get("buka_masuk") else []),
+                  f"   TP1 {rp(x['tp1'])} · TP2 {rp(x['tp2'])} · "
+                  + (f"{x['lot_contoh']} lot" if x["lot_contoh"] else "modal contoh < 1 lot")]
+            if x.get("alasan"):
+                t.append(f"   <i>{_e(x['alasan'])}</i>")
+    if brk:
+        t += ["", f"🚀 <b>Breakout / momentum — jangan dikejar pagi</b> · {len(brk)}",
+              "<i>Kenaikan lanjutan biasanya sudah terjadi saat pembukaan. Sudah memegang: dibuka naik = "
+              "momen ambil untung. Belum memegang: tidak disarankan beli pagi.</i>"]
+        for x in brk:
+            setup = "+".join(aturan.SETUP_NAMA[s] for s in x["setup"])
+            t += ["", f"<b>{x['kode']}</b> · {setup} · RSI {rp(x.get('rsi14') or 0, 0)} · "
+                      f"{rp(x['harga_acuan'])} ({pct(x['chg_pct'], 1)}) · vol {rp(x['vol_x'], 1)}x",
+                  f"   Bagi yang memegang: SL {rp(x['stop_loss'])} · TP1 {rp(x['tp1'])} · TP2 {rp(x['tp2'])}"]
+            if x.get("alasan"):
+                t.append(f"   <i>{_e(x['alasan'])}</i>")
     return t + ([""] + baris_pantau if baris_pantau else [])
 
 

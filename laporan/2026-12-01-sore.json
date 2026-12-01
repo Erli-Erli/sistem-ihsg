@@ -1,0 +1,449 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-01",
+ "sesi": "sore",
+ "waktu_run": "2026-12-01T16:41:38.683130+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-01T16:24:41.445509+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +0,6%, Nasdaq +1,4%, S&P +0,7%, yield AS 4,92% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 1 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.212, di bawah MA50 5.510; LQ45 naik 35/turun 7"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,03 dari 58 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.5,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.5,
+   "peluang_naik": 0.525,
+   "arah": "naik",
+   "rentang_bawah": 5385.45,
+   "rentang_atas": 5566.91,
+   "harga_acuan": 5476.18,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-02"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 12495,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "Pandu Sjahrir mundur dari Danantara; menambah ketidakpastian tata kelola dana investasi negara"
+  },
+  {
+   "artikel_id": 12485,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: mundurnya Pandu Sjahrir, sudah dinilai lewat 12495"
+  },
+  {
+   "artikel_id": 12487,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: spekulasi penyebab mundurnya Pandu Sjahrir"
+  },
+  {
+   "artikel_id": 12488,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: pernyataan Danantara"
+  },
+  {
+   "artikel_id": 12489,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Rosan menggantikan Pandu, mengisi kekosongan dengan cepat; bagian dari kejadian 12495"
+  },
+  {
+   "artikel_id": 12491,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: profil Pandu Sjahrir"
+  },
+  {
+   "artikel_id": 12493,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: alasan mundurnya Pandu Sjahrir"
+  },
+  {
+   "artikel_id": 12484,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG +1,52%, reaksi harga"
+  },
+  {
+   "artikel_id": 12496,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 12501,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video IHK dan neraca dagang, data inflasi sudah dinilai sesi siang"
+  },
+  {
+   "artikel_id": 12608,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah ditutup menguat tipis ke Rp18.370, masih dekat level lemah"
+  },
+  {
+   "artikel_id": 12486,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: penutupan rupiah"
+  },
+  {
+   "artikel_id": 12497,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BI jelaskan pelemahan rupiah karena faktor global, sudah dikenal"
+  },
+  {
+   "artikel_id": 12494,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan BI soal peluang rupiah lemah bagi industri, opini"
+  },
+  {
+   "artikel_id": 12610,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "BNGA umumkan dividen interim Rp1,35 T"
+  },
+  {
+   "artikel_id": 12613,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "PPGL ARB berturut-turut, emiten kecil"
+  },
+  {
+   "artikel_id": 12611,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "imbauan bisnis AS di China, ketegangan geopolitik dampak tidak langsung"
+  },
+  {
+   "artikel_id": 12498,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bank-bank HSC siapkan rights issue dan konsolidasi, dampak per emiten"
+  },
+  {
+   "artikel_id": 12500,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dana asing masuk Rp18,73 M sesi I, kecil"
+  },
+  {
+   "artikel_id": 12499,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: asing sesi I"
+  },
+  {
+   "artikel_id": 12359,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BI beri likuiditas ke SMI dan SMF, teknis"
+  },
+  {
+   "artikel_id": 12584,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "transaksi pasar modal Bengkulu, tidak relevan"
+  },
+  {
+   "artikel_id": 12490,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK dorong nilai ekonomi karbon, tidak relevan jangka pendek"
+  },
+  {
+   "artikel_id": 12492,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "prospek emas 2027, opini"
+  },
+  {
+   "artikel_id": 12607,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target proyek PSEL hingga 2028, jangka panjang"
+  },
+  {
+   "artikel_id": 12609,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "usulan WFH libur Nataru, tidak relevan"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Angka net asing penuh hari ini belum ditemukan di berita",
+  "berita": "Inflasi rendah dorong IHSG; Pandu Sjahrir mundur dari Danantara, digantikan Rosan; dividen interim BNGA",
+  "penutup": "IHSG ditutup di level tertinggi harian 5.476 (+1,52%) ditopang data inflasi rendah, sementara mundurnya Pandu Sjahrir menambah sedikit ketidakpastian"
+ },
+ "saringan": [
+  {
+   "kode": "ADRO",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +11%, RSI 67; IHSG di atas MA20; volume 2,7x rata-rata",
+   "harga_acuan": 2600.0,
+   "chg_pct": 5.26,
+   "vol_x": 2.73,
+   "rsi14": 66.5,
+   "atr": 78.59,
+   "nilai20": 78875860950,
+   "masuk_bawah": 2560,
+   "masuk_atas": 2600,
+   "stop_loss": 2480,
+   "tp1": 2670,
+   "tp2": 2750,
+   "lot_contoh": 8,
+   "asing": false,
+   "buka_masuk": 2570,
+   "buka_lewati": 2630,
+   "nama": "AlamTri Resources Indonesia",
+   "peringkat": 1
+  },
+  {
+   "kode": "GULA",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +9%, RSI 66; IHSG di atas MA20",
+   "harga_acuan": 810.0,
+   "chg_pct": 3.85,
+   "vol_x": 1.61,
+   "rsi14": 66.2,
+   "atr": 26.68,
+   "nilai20": 11307088700,
+   "masuk_bawah": 795,
+   "masuk_atas": 810,
+   "stop_loss": 765,
+   "tp1": 835,
+   "tp2": 860,
+   "lot_contoh": 22,
+   "asing": false,
+   "buka_masuk": 800,
+   "buka_lewati": 820,
+   "nama": "Aman Agrindo Tbk.",
+   "peringkat": 2
+  },
+  {
+   "kode": "MBMA",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +14%, RSI 61; IHSG di atas MA20",
+   "harga_acuan": 396.0,
+   "chg_pct": 8.2,
+   "vol_x": 1.97,
+   "rsi14": 61.3,
+   "atr": 26.31,
+   "nilai20": 61904150350,
+   "masuk_bawah": 382,
+   "masuk_atas": 396,
+   "stop_loss": 354,
+   "tp1": 422,
+   "tp2": 448,
+   "lot_contoh": 23,
+   "asing": false,
+   "buka_masuk": 392,
+   "buka_lewati": 400,
+   "nama": "Merdeka Battery Materials",
+   "peringkat": 3
+  },
+  {
+   "kode": "INCO",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +15%, RSI 61; IHSG di atas MA20",
+   "harga_acuan": 3900.0,
+   "chg_pct": 5.41,
+   "vol_x": 1.7,
+   "rsi14": 61.1,
+   "atr": 207.24,
+   "nilai20": 54973307000,
+   "masuk_bawah": 3790,
+   "masuk_atas": 3900,
+   "stop_loss": 3580,
+   "tp1": 4100,
+   "tp2": 4310,
+   "lot_contoh": 3,
+   "asing": false,
+   "buka_masuk": 3860,
+   "buka_lewati": 3940,
+   "nama": "Vale Indonesia",
+   "peringkat": 4
+  },
+  {
+   "kode": "TEBE",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +13%, RSI 56; IHSG di atas MA20",
+   "harga_acuan": 1750.0,
+   "chg_pct": 10.41,
+   "vol_x": 1.62,
+   "rsi14": 56.1,
+   "atr": 154.46,
+   "nilai20": 14519036250,
+   "masuk_bawah": 1670,
+   "masuk_atas": 1750,
+   "stop_loss": 1515,
+   "tp1": 1900,
+   "tp2": 2050,
+   "lot_contoh": 4,
+   "asing": false,
+   "buka_masuk": 1730,
+   "buka_lewati": 1770,
+   "nama": "Dana Brata Luhur Tbk.",
+   "peringkat": 5
+  },
+  {
+   "kode": "BULL",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +14%, RSI 55; IHSG di atas MA20; volume 2,6x rata-rata",
+   "harga_acuan": 266.0,
+   "chg_pct": 6.4,
+   "vol_x": 2.62,
+   "rsi14": 55.1,
+   "atr": 19.77,
+   "nilai20": 61099006420,
+   "masuk_bawah": 256,
+   "masuk_atas": 266,
+   "stop_loss": 236,
+   "tp1": 284,
+   "tp2": 304,
+   "lot_contoh": 33,
+   "asing": false,
+   "buka_masuk": 262,
+   "buka_lewati": 270,
+   "nama": "Buana Lintas Lautan Tbk.",
+   "peringkat": 6
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-11-25",
+  "sampai": "2026-12-01",
+  "jenis": {
+   "Saringan rebound": {
+    "dikirim": 3,
+    "tidak_masuk": 1,
+    "target": 0,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": null,
+    "rata_berjalan_pct": 3.41
+   },
+   "Saham baru 10.00": {
+    "dikirim": 2,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 1,
+    "rata_selesai_pct": -4.12,
+    "rata_berjalan_pct": 1.41
+   },
+   "Rebound LQ45": {
+    "dikirim": 17,
+    "tidak_masuk": 8,
+    "target": 4,
+    "tp2": 1,
+    "sl": 0,
+    "waktu": 2,
+    "berjalan": 3,
+    "rata_selesai_pct": 3.4,
+    "rata_berjalan_pct": 1.7
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSelasa, 1 Des 2026 · 16.41 WIB\n\n<b>Tutup:</b> 5.476,18 (+1,52%)\n<b>Prediksi pagi:</b> naik 52% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,23\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Rabu, 2 Des 2026</b>\n\n<b>Peluang naik:</b> 52% ⚖️ netral\n<b>Rentang:</b> 5.385 – 5.567\n<b>Support:</b> 5.062 / 4.824\n\n💬 <i>IHSG ditutup di level tertinggi harian 5.476 (+1,52%) ditopang data inflasi rendah, sementara mundurnya Pandu Sjahrir menambah sedikit ketidakpastian</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,50)\n🟢 <b>Global +1</b>\n     EIDO +0,6%, Nasdaq +1,4%, S&amp;P +0,7%, yield AS 4,92% turun\n⚪ <b>Asing 0</b>\n     Angka net asing penuh hari ini belum ditemukan di berita\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.212, di bawah MA50 5.510; LQ45 naik 35/turun 7\n⚪ <b>Berita 0</b>\n     Inflasi rendah dorong IHSG; Pandu Sjahrir mundur dari Danantara, digantikan Rosan; dividen interim BNGA\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 2/8 benar (perlu ≥20 hari)\n• Pagi: 7/12 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (25 Nov–1 Des)\n• <b>Saringan rebound</b>: 3 dikirim\n   ✅ 0 target · 🛑 0 SL · ⏳ 2 berjalan · ⛔ 1 tak masuk zona\n   rata berjalan +3,4%\n• <b>Saham baru 10.00</b>: 2 dikirim\n   ✅ 0 target · 🛑 1 SL · ⏳ 1 berjalan\n   rata selesai -4,1% · rata berjalan +1,4%\n• <b>Rebound LQ45</b>: 17 dikirim\n   ✅ 4 target (1 TP2) · 🛑 0 SL · ⌛ 2 habis waktu · ⏳ 3 berjalan · ⛔ 8 tak masuk zona\n   rata selesai +3,4% · rata berjalan +1,7%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 2 Des</b> · 6 saham\n<i>Dari 152 saham likuid · IHSG di atas MA20</i>\n\n⭐ <b>TOP BUY:</b> tidak ada hari ini (tidak ada rebound yang lolos; breakout tidak dikejar pagi).\n\n🚀 <b>Breakout / momentum — jangan dikejar pagi</b> · 6\n<i>Kenaikan lanjutan biasanya sudah terjadi saat pembukaan. Sudah memegang: dibuka naik = momen ambil untung. Belum memegang: tidak disarankan beli pagi.</i>\n\n<b>ADRO</b> · Breakout · RSI 66 · 2.600 (+5,3%) · vol 2,7x\n   Bagi yang memegang: SL 2.480 · TP1 2.670 · TP2 2.750\n   <i>5 hari +11%, RSI 67; IHSG di atas MA20; volume 2,7x rata-rata</i>\n\n<b>GULA</b> · Breakout · RSI 66 · 810 (+3,9%) · vol 1,6x\n   Bagi yang memegang: SL 765 · TP1 835 · TP2 860\n   <i>5 hari +9%, RSI 66; IHSG di atas MA20</i>\n\n<b>MBMA</b> · Breakout · RSI 61 · 396 (+8,2%) · vol 2,0x\n   Bagi yang memegang: SL 354 · TP1 422 · TP2 448\n   <i>5 hari +14%, RSI 61; IHSG di atas MA20</i>\n\n<b>INCO</b> · Breakout · RSI 61 · 3.900 (+5,4%) · vol 1,7x\n   Bagi yang memegang: SL 3.580 · TP1 4.100 · TP2 4.310\n   <i>5 hari +15%, RSI 61; IHSG di atas MA20</i>\n\n<b>TEBE</b> · Breakout · RSI 56 · 1.750 (+10,4%) · vol 1,6x\n   Bagi yang memegang: SL 1.515 · TP1 1.900 · TP2 2.050\n   <i>5 hari +13%, RSI 56; IHSG di atas MA20</i>\n\n<b>BULL</b> · Breakout · RSI 55 · 266 (+6,4%) · vol 2,6x\n   Bagi yang memegang: SL 236 · TP1 284 · TP2 304\n   <i>5 hari +14%, RSI 55; IHSG di atas MA20; volume 2,6x rata-rata</i>\n\n<i>Dijeda setelah kena SL: MMIX (SL 26/11), PKPK (SL 26/11)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

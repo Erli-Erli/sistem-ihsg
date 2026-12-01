@@ -1,0 +1,96 @@
+{
+ "tanggal": "2026-12-01",
+ "jam": "1000",
+ "dibuat_at": "2026-12-01T09:57:30.995537+07:00",
+ "data_sampai": "09.50",
+ "sumber_daftar": "laporan pagi",
+ "saham_dipindai": 93,
+ "versi_aturan": "1.2",
+ "daftar": [
+  {
+   "kode": "PWON",
+   "buka": 326.0,
+   "kini": 330.0,
+   "status": "✅ dibuka turun: rencana masuk awal · kini di atas harga buka"
+  },
+  {
+   "kode": "BRPT",
+   "buka": 775.0,
+   "kini": 770.0,
+   "status": "🟡 dibuka datar, di bawah harga buka: tunggu"
+  },
+  {
+   "kode": "GGRM",
+   "buka": 17100.0,
+   "kini": 16600.0,
+   "status": "🟡 dibuka datar, di bawah harga buka: tunggu"
+  },
+  {
+   "kode": "ENRG",
+   "buka": 715.0,
+   "kini": 690.0,
+   "status": "🟡 dibuka datar, di bawah harga buka: tunggu"
+  },
+  {
+   "kode": "MAPA",
+   "buka": 670.0,
+   "kini": 665.0,
+   "status": "🟡 dibuka datar, di bawah harga buka: tunggu"
+  },
+  {
+   "kode": "BREN",
+   "buka": 2610.0,
+   "kini": 2640.0,
+   "status": "⛔ dibuka naik: lewati, jangan dikejar"
+  },
+  {
+   "kode": "MTEL",
+   "buka": 260.0,
+   "kini": 266.0,
+   "status": "⛔ dibuka naik: lewati, jangan dikejar"
+  },
+  {
+   "kode": "EXCL",
+   "buka": 1855.0,
+   "kini": 1880.0,
+   "status": "🟢 dibuka datar, bertahan di atas harga buka"
+  },
+  {
+   "kode": "AYAM",
+   "buka": 535.0,
+   "kini": 530.0,
+   "status": "🟡 dibuka datar, di bawah harga buka: tunggu"
+  },
+  {
+   "kode": "ADRO",
+   "buka": 2530.0,
+   "kini": 2560.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "ITMG",
+   "buka": 25325.0,
+   "kini": 25425.0,
+   "status": "✅ zona tersentuh"
+  }
+ ],
+ "baru": [
+  {
+   "kode": "EMTK",
+   "harga_acuan": 268.0,
+   "harga_buka": 270.0,
+   "harga_masuk": 284.0,
+   "chg_pct": 5.97,
+   "dari_buka_pct": 5.19,
+   "vol_x": 0.61,
+   "posisi": 0.88,
+   "masuk_bawah": 278,
+   "masuk_atas": 284,
+   "stop_loss": 268,
+   "tp1": 300,
+   "tp2": 318,
+   "atr": 17.11,
+   "lot_contoh": 62
+  }
+ ]
+}

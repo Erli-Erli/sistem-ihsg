@@ -207,7 +207,7 @@ def susun_teks(jam: str, tgl: date, data_sampai: str, ihsg: pd.DataFrame | None,
                 continue
             op, kini, st = s
             a = float(x["harga_acuan"])
-            t.append(f"• <b>{x['kode']}</b> buka {rp(op)} ({pct((op / a - 1) * 100, 1)}) · kini {rp(kini)} "
+            t.append(f"• {'⭐ ' if x.get('top_buy') else ''}<b>{x['kode']}</b> buka {rp(op)} ({pct((op / a - 1) * 100, 1)}) · kini {rp(kini)} "
                      f"({pct((kini / a - 1) * 100, 1)})")
             t.append(f"   {st}")
         t += _baru_html(baru, "Saham baru bergerak",

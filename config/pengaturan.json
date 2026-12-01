@@ -1,5 +1,5 @@
 {
-  "versi_aturan": "1.3",
+  "versi_aturan": "1.4",
   "versi_instruksi": "1.2",
   "modal_contoh": 10000000,
   "risiko_per_posisi": 0.01,
@@ -43,6 +43,7 @@
     "tp2_atr": 2.0
   },
   "catatan_versi": {
+    "1.4": "2026-12-01: Top Buy = rebound dengan skor tertinggi (lalu volume), atas permintaan pemilik. Uji setahun per hari: setara dengan membeli semua rebound (UJI -4,37% vs -4,44%; latih +0,35% vs -0,78%), jadi bukan keunggulan terbukti; dicatat terpisah di rekap untuk dinilai.",
     "1.3": "2026-12-01: saringan dipisah: rebound (rencana beli pagi, urut skor) dan breakout/momentum (tidak dikejar pagi, urut RSI). Uji setahun: breakout naik rata-rata +0,5 s.d. +1,5% semalam tetapi -0,5 s.d. -0,8% dari harga buka ke tutup (hanya 1/3 naik); rebound kebalikannya. Skor 4 tidak lebih baik dari skor 3 di antara breakout. Rekap dan jeda SL hanya menghitung rebound.",
     "1.2": "2026-11-23: saham yang kena SL dijeda 5 hari bursa (uji setahun: saringan membaik di kedua periode); rencana masuk menurut harga pembukaan; laporan otomatis 09.15 dan 10.00 (pemindaian intraday, uji data 5 menit Sep-Nov 2026); rekap 5 hari di laporan sore. Batas waktu 3 hari dan zona rebound dekat penutupan diuji tetapi TIDAK dipakai (hasil setahun tidak lebih baik).",
     "1.1": "2026-11-19: saringan harian semua saham BEI likuid (rebound/breakout/momentum), tanpa batas jumlah; kandidat rebound lama ditampilkan semua (kandidat_maks_tampil 0 = tanpa batas). Alasan: dari 90 saham likuid yang naik >=5% pada 3-18 Nov 2026, 64 di luar LQ45 dan aturan lama hanya menangkap 2."

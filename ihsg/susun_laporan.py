@@ -175,6 +175,10 @@ def _saringan(snap: dict, m: dict, png: dict) -> list[dict]:
     hasil = reb + brk
     if s.get("maks_tampil"):
         hasil = hasil[:s["maks_tampil"]]
+    # 1.4: Top Buy = rebound teratas (skor, lalu volume). Uji setahun: per hari hasilnya setara dengan
+    # membeli semua rebound (tidak lebih buruk), jadi dipakai sebagai pilihan fokus dan dicatat terpisah.
+    if reb and hasil and _rebound(hasil[0]):
+        hasil[0]["top_buy"] = True
     for i, x in enumerate(hasil, 1):
         x["peringkat"] = i       # urutan simpan; tidak ditampilkan sebagai peringkat peluang
     return hasil
@@ -194,10 +198,27 @@ def _saringan_html(daftar: list[dict], judul: str, info: dict) -> list[str]:
     if not daftar:
         t.append("Tidak ada saham yang lolos saringan.")
         return t + baris_pantau
-    reb = [x for x in daftar if _rebound(x)]
+    top = [x for x in daftar if x.get("top_buy")]
+    reb = [x for x in daftar if _rebound(x) and not x.get("top_buy")]
     brk = [x for x in daftar if not _rebound(x)]
+    if top:
+        x = top[0]
+        t += ["", f"⭐ <b>TOP BUY: {x['kode']}</b> · Rebound ★{x['skor']}",
+              f"   {rp(x['harga_acuan'])} ({pct(x['chg_pct'], 1)}) · vol {rp(x['vol_x'], 1)}x",
+              f"   Masuk {rp(x['masuk_bawah'])}–{rp(x['masuk_atas'])} · SL {rp(x['stop_loss'])}",
+              *([f"   Buka ≤{rp(x['buka_masuk'])} masuk awal · ≥{rp(x['buka_lewati'])} lewati"]
+                if x.get("buka_masuk") else []),
+              f"   TP1 {rp(x['tp1'])} · TP2 {rp(x['tp2'])} · "
+              + (f"{x['lot_contoh']} lot" if x["lot_contoh"] else "modal contoh < 1 lot")]
+        if x.get("alasan"):
+            t.append(f"   <i>{_e(x['alasan'])}</i>")
+        t.append("   <i>Rebound dengan skor tertinggi. Belum terbukti lebih unggul dari rebound lain; "
+                 "hasilnya dicatat terpisah di rekap sore.</i>")
+    else:
+        t += ["", "⭐ <b>TOP BUY:</b> tidak ada hari ini (tidak ada rebound yang lolos; breakout tidak dikejar pagi)."]
     if reb:
-        t += ["", f"🟢 <b>Rebound — rencana beli pagi</b> · {len(reb)}",
+        t += ["", f"🟢 <b>Rebound lain — rencana beli pagi</b> · {len(reb)}" if top else
+              f"🟢 <b>Rebound — rencana beli pagi</b> · {len(reb)}",
               "<i>Dibuka turun = masuk awal · dibuka naik = lewati · datar = tunggu laporan 09.15.</i>"]
         for x in reb:
             t += ["", f"<b>{x['kode']}</b> · ★{x['skor']} · {rp(x['harga_acuan'])} ({pct(x['chg_pct'], 1)}) · "

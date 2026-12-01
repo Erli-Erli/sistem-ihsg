@@ -15,7 +15,7 @@ import pandas as pd
 from . import aturan
 from .umum import AKAR
 
-JENIS_URUT = ["Saringan rebound", "Saham baru 09.15", "Saham baru 10.00", "Rebound LQ45"]
+JENIS_URUT = ["Top Buy", "Saringan rebound", "Saham baru 09.15", "Saham baru 10.00", "Rebound LQ45"]
 
 
 def muat_rekomendasi(mulai: date, sampai: date) -> list[dict]:
@@ -36,6 +36,9 @@ def muat_rekomendasi(mulai: date, sampai: date) -> list[dict]:
         # sejak 1.3 breakout/momentum tidak disarankan dibeli pagi, jadi tidak disimulasikan sebagai posisi
         out += [{"tanggal": t, "jenis": "Saringan rebound", **{c: x[c] for c in kolom}}
                 for x in lap.get("saringan") or [] if "rebound" in (x.get("setup") or [])]
+        # Top Buy dicatat juga sebagai jenis sendiri (sudah termasuk di "Saringan rebound")
+        out += [{"tanggal": t, "jenis": "Top Buy", **{c: x[c] for c in kolom}}
+                for x in lap.get("saringan") or [] if x.get("top_buy")]
     folder = AKAR / "pembukaan"
     if folder.exists():
         for p in sorted(folder.glob("*.json")):
@@ -74,6 +77,8 @@ def kode_jeda(hasil: list[dict], sejak: date) -> dict[str, str]:
     """Saham yang kena SL pada atau setelah `sejak` -> keterangan, untuk dikeluarkan dari daftar."""
     out: dict[str, date] = {}
     for h in hasil:
+        if h["jenis"] == "Top Buy":      # sudah dihitung lewat "Saringan rebound"
+            continue
         t = h.get("tanggal_sl")
         if t and t >= sejak and (h["kode"] not in out or t > out[h["kode"]]):
             out[h["kode"]] = t

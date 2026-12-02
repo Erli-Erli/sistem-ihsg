@@ -12,12 +12,13 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: tulis-repo
-  cancel-in-progress: false
 jobs:
   jalan:
     if: github.event_name != 'push' || contains(github.event.head_commit.message, 'pemicu pagi')
+    # Antrian di tingkat job: run yang dilewati (if=false) tidak ikut antre dan tidak membatalkan run lain.
+    concurrency:
+      group: tulis-repo
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:

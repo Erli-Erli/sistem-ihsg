@@ -1,6 +1,12 @@
 name: Siang — berita, harga sesi I, snapshot
 # 12.02 WIB (05.02 UTC). Claude membaca snapshot pukul 12.20.
+# Pemicu utama: tugas terjadwal Claude (12.03 WIB) mendorong commit kecil ke branch `pemicu`
+# dengan pesan "pemicu siang" (jadwal GitHub di repo ini sering terlambat berjam-jam).
+# Jadwal GitHub di bawah hanya cadangan.
 on:
+  push:
+    branches-ignore: [main]
+    paths: ["pemicu/**"]
   schedule:
     - cron: "2 5 * * 1-5"
   workflow_dispatch:
@@ -11,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   jalan:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, 'pemicu siang')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -19,6 +26,8 @@ jobs:
       DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

@@ -1,6 +1,12 @@
 name: Pagi — data, berita, snapshot
 # 07.35 WIB (00.35 UTC), Senin–Jumat. Claude membaca snapshot pukul 08.30.
+# Pemicu utama: tugas terjadwal Claude (07.55 WIB) mendorong commit kecil ke branch `pemicu`
+# dengan pesan "pemicu pagi" (jadwal GitHub di repo ini sering terlambat berjam-jam).
+# Jadwal GitHub di bawah hanya cadangan.
 on:
+  push:
+    branches-ignore: [main]
+    paths: ["pemicu/**"]
   schedule:
     - cron: "35 0 * * 1-5"
   workflow_dispatch:
@@ -11,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   jalan:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, 'pemicu pagi')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
@@ -19,6 +26,8 @@ jobs:
       DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

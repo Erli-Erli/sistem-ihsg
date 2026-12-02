@@ -1,7 +1,13 @@
 name: Sore — harga penutupan, evaluasi, snapshot
 # 16.15 WIB (09.15 UTC). Menunggu s.d. 10 menit sampai bar IHSG hari ini muncul.
 # Claude membaca snapshot pukul 16.40.
+# Pemicu utama: tugas terjadwal Claude (16.20 WIB) mendorong commit kecil ke branch `pemicu`
+# dengan pesan "pemicu sore" (jadwal GitHub di repo ini sering terlambat berjam-jam).
+# Jadwal GitHub di bawah hanya cadangan.
 on:
+  push:
+    branches-ignore: [main]
+    paths: ["pemicu/**"]
   schedule:
     - cron: "15 9 * * 1-5"
   workflow_dispatch:
@@ -12,6 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   jalan:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, 'pemicu sore')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -20,6 +27,8 @@ jobs:
       DATABASE_URL_ANALIS: ${{ secrets.DATABASE_URL_ANALIS }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

@@ -34,6 +34,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   jalan:
+    # Pemicu pagi/siang/sore juga lewat branch `pemicu`; hanya pesan 0915/1000 yang untuk workflow ini.
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '0915') || contains(github.event.head_commit.message, '1000')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:

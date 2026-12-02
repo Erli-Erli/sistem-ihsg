@@ -1,0 +1,456 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-02",
+ "sesi": "sore",
+ "waktu_run": "2026-12-02T20:11:18.905456+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-02T20:08:42.916839+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +1,6%, Nasdaq +1,3%, S&P +0,8%, yield AS 5,05% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 2 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.237, di bawah MA50 5.491; LQ45 naik 16/turun 24"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,02 dari 44 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.5,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.5,
+   "peluang_naik": 0.525,
+   "arah": "naik",
+   "rentang_bawah": 5345.37,
+   "rentang_atas": 5523.79,
+   "harga_acuan": 5434.58,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-03"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 13244,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah melemah ke ±Rp18.400 karena eskalasi konflik AS-Iran"
+  },
+  {
+   "artikel_id": 13151,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: rupiah tembus Rp18.400, dinilai lewat 13244"
+  },
+  {
+   "artikel_id": 13022,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: rupiah tembus Rp18.400"
+  },
+  {
+   "artikel_id": 13018,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: dolar di bank di atas Rp18.500"
+  },
+  {
+   "artikel_id": 13154,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: rupiah ditutup Rp18.390"
+  },
+  {
+   "artikel_id": 13024,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: rupiah dibuka Rp18.385"
+  },
+  {
+   "artikel_id": 13016,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama: Hormuz memanas, minyak naik; dinilai lewat 13244"
+  },
+  {
+   "artikel_id": 13023,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "ADHI digugat PKPU"
+  },
+  {
+   "artikel_id": 13138,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "produksi migas MEDC naik ke 170,4 ribu BOEPD"
+  },
+  {
+   "artikel_id": 13243,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target KUR 2026 naik ke Rp325 T, dampak bertahap"
+  },
+  {
+   "artikel_id": 13028,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Prabowo tidak toleransi goreng saham, pernyataan umum"
+  },
+  {
+   "artikel_id": 13020,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI suspensi MORA, khusus emiten"
+  },
+  {
+   "artikel_id": 13112,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "evaluasi S&P DJI soal saham HSC, menunggu keputusan"
+  },
+  {
+   "artikel_id": 13143,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ASBI jual aset usai dugaan penggelapan, emiten kecil"
+  },
+  {
+   "artikel_id": 13141,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen interim BLES kecil"
+  },
+  {
+   "artikel_id": 13027,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Warren Buffett wafat, tidak berdampak langsung"
+  },
+  {
+   "artikel_id": 13012,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "LPS bayar klaim 15 bank tutup, BPR kecil"
+  },
+  {
+   "artikel_id": 13137,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "politik Israel, tidak langsung"
+  },
+  {
+   "artikel_id": 13140,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bantahan Nvidia soal ekspor chip"
+  },
+  {
+   "artikel_id": 13015,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing sesi I, sudah tercermin"
+  },
+  {
+   "artikel_id": 13014,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing sesi I, sudah tercermin"
+  },
+  {
+   "artikel_id": 13017,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan akhir sesi I, reaksi harga"
+  },
+  {
+   "artikel_id": 13150,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 13245,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 13153,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan IHSG turun 1% intraday, reaksi harga"
+  },
+  {
+   "artikel_id": 13113,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pembukaan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 13025,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pembukaan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 13026,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekomendasi saham harian, opini"
+  },
+  {
+   "artikel_id": 13156,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "SMBC Indonesia delisting, sudah dinilai sebelumnya"
+  },
+  {
+   "artikel_id": 13019,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "SMBC Indonesia delisting, sudah dinilai sebelumnya"
+  },
+  {
+   "artikel_id": 13148,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "portofolio Danantara era Pandu, sudah dinilai"
+  },
+  {
+   "artikel_id": 12870,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "Pandu Sjahrir mundur, sudah dinilai"
+  },
+  {
+   "artikel_id": 12881,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jejak investasi Danantara, sudah dinilai"
+  },
+  {
+   "artikel_id": 13003,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi laba emiten komoditas 2027, jangka panjang"
+  },
+  {
+   "artikel_id": 12880,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data asing kemarin, sudah tercermin"
+  },
+  {
+   "artikel_id": 13029,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bursa Asia dibuka menguat, sudah tercermin"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": -525230000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong"
+  },
+  {
+   "kode": "BBCA",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": 353710000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 1
+  },
+  {
+   "kode": "POLA",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": 102960000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 2
+  },
+  {
+   "kode": "BBRI",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": 85950000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 3
+  },
+  {
+   "kode": "ASII",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": 29280000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 4
+  },
+  {
+   "kode": "ICBP",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": 26630000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 5
+  },
+  {
+   "kode": "BMRI",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": -272360000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 1
+  },
+  {
+   "kode": "BRPT",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": -203640000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 2
+  },
+  {
+   "kode": "BRMS",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": -150260000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 3
+  },
+  {
+   "kode": "TLKM",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": -77490000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 4
+  },
+  {
+   "kode": "AADI",
+   "tanggal": "2026-12-02",
+   "jenis_pasar": "semua",
+   "net": -55920000000,
+   "sumber": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+   "peringkat": 5
+  }
+ ],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Asing jual bersih Rp525 M (semua pasar); BBCA dan BBRI tetap dibeli, BMRI dan BRPT dilepas",
+  "berita": "Rupiah ke ±Rp18.400 akibat eskalasi AS-Iran; ADHI digugat PKPU; produksi MEDC naik",
+  "penutup": "IHSG terkoreksi 0,76% ke 5.434 setelah reli empat hari, tertekan rupiah dan aksi jual asing di BMRI dan BRPT; laporan sore ini terlambat karena data penutupan baru tersedia malam."
+ },
+ "saringan": [],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-11-26",
+  "sampai": "2026-12-02",
+  "jenis": {
+   "Saringan rebound": {
+    "dikirim": 3,
+    "tidak_masuk": 1,
+    "target": 0,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": null,
+    "rata_berjalan_pct": -0.6
+   },
+   "Saham baru 10.00": {
+    "dikirim": 2,
+    "tidak_masuk": 0,
+    "target": 1,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 1,
+    "rata_selesai_pct": null,
+    "rata_berjalan_pct": 2.33
+   },
+   "Rebound LQ45": {
+    "dikirim": 16,
+    "tidak_masuk": 9,
+    "target": 2,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 1,
+    "berjalan": 3,
+    "rata_selesai_pct": 0.92,
+    "rata_berjalan_pct": 1.31
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nRabu, 2 Des 2026 · 20.11 WIB\n\n<b>Tutup:</b> 5.434,58 (-0,76%)\n<b>Prediksi pagi:</b> naik 54% → ❌ SALAH\n     Dalam rentang: ✅ ya · Brier 0,29\n\n🌏 <b>Asing hari ini</b>\n• Semua: -Rp525 M\n• Top beli: BBCA, POLA, BBRI, ASII, ICBP\n• Top jual: BMRI, BRPT, BRMS, TLKM, AADI\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Kamis, 3 Des 2026</b>\n\n<b>Peluang naik:</b> 52% ⚖️ netral\n<b>Rentang:</b> 5.345 – 5.524\n<b>Support:</b> 5.062 / 4.925\n\n💬 <i>IHSG terkoreksi 0,76% ke 5.434 setelah reli empat hari, tertekan rupiah dan aksi jual asing di BMRI dan BRPT; laporan sore ini terlambat karena data penutupan baru tersedia malam.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,50)\n🟢 <b>Global +1</b>\n     EIDO +1,6%, Nasdaq +1,3%, S&amp;P +0,8%, yield AS 5,05% naik\n⚪ <b>Asing 0</b>\n     Asing jual bersih Rp525 M (semua pasar); BBCA dan BBRI tetap dibeli, BMRI dan BRPT dilepas\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.237, di bawah MA50 5.491; LQ45 naik 16/turun 24\n⚪ <b>Berita 0</b>\n     Rupiah ke ±Rp18.400 akibat eskalasi AS-Iran; ADHI digugat PKPU; produksi MEDC naik\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 2/9 benar (perlu ≥20 hari)\n• Pagi: 7/13 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (26 Nov–2 Des)\n• <b>Saringan rebound</b>: 3 dikirim\n   ✅ 0 target · 🛑 0 SL · ⏳ 2 berjalan · ⛔ 1 tak masuk zona\n   rata berjalan -0,6%\n• <b>Saham baru 10.00</b>: 2 dikirim\n   ✅ 1 target · 🛑 0 SL · ⏳ 1 berjalan\n   rata berjalan +2,3%\n• <b>Rebound LQ45</b>: 16 dikirim\n   ✅ 2 target · 🛑 1 SL · ⌛ 1 habis waktu · ⏳ 3 berjalan · ⛔ 9 tak masuk zona\n   rata selesai +0,9% · rata berjalan +1,3%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 3 Des</b> · 0 saham\n<i>Dari 152 saham likuid · IHSG di atas MA20</i>\nTidak ada saham yang lolos saringan.\n\n<i>Dijeda setelah kena SL: MMIX (SL 26/11), PKPK (SL 26/11), TLKM (SL 2/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

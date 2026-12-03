@@ -1,0 +1,241 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-03",
+ "sesi": "sore",
+ "waktu_run": "2026-12-03T16:42:10.839336+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-03T16:24:03.977849+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,6%, Nasdaq -0,5%, S&P -0,0%, yield AS 5,08% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 3 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.256, di bawah MA50 5.473; LQ45 naik 17/turun 22"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,15 dari 34 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5326.56,
+   "rentang_atas": 5499.72,
+   "harga_acuan": 5413.14,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-04"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 13814,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "asing jual bersih Rp211,10 M di sesi I, saham bank besar dilepas"
+  },
+  {
+   "artikel_id": 13808,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah sentuh level terlemah sepanjang masa Rp18.430/US$"
+  },
+  {
+   "artikel_id": 13812,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "risiko perang kerek minyak; positif energi, negatif inflasi, netral bersih"
+  },
+  {
+   "artikel_id": 13894,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ancaman delisting emiten soal free float, menyangkut emiten kecil"
+  },
+  {
+   "artikel_id": 13795,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kasus manipulasi DSSA berlanjut, penegakan hukum sudah diketahui pasar"
+  },
+  {
+   "artikel_id": 13797,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "suspensi WIKA berlanjut, dampak emiten saja"
+  },
+  {
+   "artikel_id": 13799,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana go private SMBC Indonesia, dampak emiten saja"
+  },
+  {
+   "artikel_id": 13895,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan demutualisasi BEI, dampak jangka panjang"
+  },
+  {
+   "artikel_id": 13810,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan Bakom soal pertemuan Prabowo-bos MSCI, belum ada keputusan"
+  },
+  {
+   "artikel_id": 13817,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penutupan 250 BUMN, restrukturisasi bertahap tanpa dampak langsung indeks"
+  },
+  {
+   "artikel_id": 13816,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penggabungan Garuda-Pelita Air, dampak emiten GIAA saja"
+  },
+  {
+   "artikel_id": 13805,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "due diligence Danantara masuk BEI, masih proses"
+  },
+  {
+   "artikel_id": 13807,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "insentif pajak rumah tangga, sudah dianggarkan"
+  },
+  {
+   "artikel_id": 13896,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "OJK soroti influencer saham, regulasi bertahap"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Angka net asing sehari penuh belum terbit saat analisis; sesi I jual bersih Rp211,10 M",
+  "berita": "Rupiah rekor terlemah Rp18.430; asing lepas bank besar; risiko AS-Iran",
+  "portofolio": "BBCA -3,64% jadi pemberat utama LQ45 hari ini",
+  "penutup": "IHSG melemah 0,39% ke 5.413 tertekan bank besar dan rupiah terlemah, sementara barang baku dan energi menahan penurunan."
+ },
+ "saringan": [
+  {
+   "kode": "AYAM",
+   "setup": [
+    "momentum"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +14%, RSI 80; IHSG di atas MA20",
+   "harga_acuan": 595.0,
+   "chg_pct": 5.31,
+   "vol_x": 1.14,
+   "rsi14": 80.3,
+   "atr": 21.4,
+   "nilai20": 18357828705,
+   "masuk_bawah": 580,
+   "masuk_atas": 595,
+   "stop_loss": 555,
+   "tp1": 615,
+   "tp2": 635,
+   "lot_contoh": 25,
+   "asing": false,
+   "buka_masuk": 585,
+   "buka_lewati": 605,
+   "nama": "Janu Putra Sejahtera Tbk.",
+   "peringkat": 1
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-11-27",
+  "sampai": "2026-12-03",
+  "jenis": {
+   "Saringan rebound": {
+    "dikirim": 3,
+    "tidak_masuk": 1,
+    "target": 0,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 1,
+    "berjalan": 1,
+    "rata_selesai_pct": 4.11,
+    "rata_berjalan_pct": -1.29
+   },
+   "Saham baru 10.00": {
+    "dikirim": 3,
+    "tidak_masuk": 0,
+    "target": 1,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": 2.82,
+    "rata_berjalan_pct": -2.35
+   },
+   "Rebound LQ45": {
+    "dikirim": 15,
+    "tidak_masuk": 8,
+    "target": 1,
+    "tp2": 1,
+    "sl": 1,
+    "waktu": 1,
+    "berjalan": 4,
+    "rata_selesai_pct": 1.47,
+    "rata_berjalan_pct": 0.78
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nKamis, 3 Des 2026 · 16.42 WIB\n\n<b>Tutup:</b> 5.413,14 (-0,39%)\n<b>Prediksi pagi:</b> naik 48% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,24\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Jumat, 4 Des 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.327 – 5.500\n<b>Support:</b> 5.062 / 4.925\n\n💬 <i>IHSG melemah 0,39% ke 5.413 tertekan bank besar dan rupiah terlemah, sementara barang baku dan energi menahan penurunan.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO -0,6%, Nasdaq -0,5%, S&amp;P -0,0%, yield AS 5,08% naik\n⚪ <b>Asing 0</b>\n     Angka net asing sehari penuh belum terbit saat analisis; sesi I jual bersih Rp211,10 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.256, di bawah MA50 5.473; LQ45 naik 17/turun 22\n⚪ <b>Berita 0</b>\n     Rupiah rekor terlemah Rp18.430; asing lepas bank besar; risiko AS-Iran\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n💼 <b>Portofolio</b>\nBBCA -3,64% jadi pemberat utama LQ45 hari ini\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 2/10 benar (perlu ≥20 hari)\n• Pagi: 8/14 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (27 Nov–3 Des)\n• <b>Saringan rebound</b>: 3 dikirim\n   ✅ 0 target · 🛑 0 SL · ⌛ 1 habis waktu · ⏳ 1 berjalan · ⛔ 1 tak masuk zona\n   rata selesai +4,1% · rata berjalan -1,3%\n• <b>Saham baru 10.00</b>: 3 dikirim\n   ✅ 1 target · 🛑 0 SL · ⏳ 2 berjalan\n   rata selesai +2,8% · rata berjalan -2,4%\n• <b>Rebound LQ45</b>: 15 dikirim\n   ✅ 1 target (1 TP2) · 🛑 1 SL · ⌛ 1 habis waktu · ⏳ 4 berjalan · ⛔ 8 tak masuk zona\n   rata selesai +1,5% · rata berjalan +0,8%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 4 Des</b> · 1 saham\n<i>Dari 155 saham likuid · IHSG di atas MA20</i>\n\n⭐ <b>TOP BUY:</b> tidak ada hari ini (tidak ada rebound yang lolos; breakout tidak dikejar pagi).\n\n🚀 <b>Breakout / momentum — jangan dikejar pagi</b> · 1\n<i>Kenaikan lanjutan biasanya sudah terjadi saat pembukaan. Sudah memegang: dibuka naik = momen ambil untung. Belum memegang: tidak disarankan beli pagi.</i>\n\n<b>AYAM</b> · Momentum · RSI 80 · 595 (+5,3%) · vol 1,1x\n   Bagi yang memegang: SL 555 · TP1 615 · TP2 635\n   <i>5 hari +14%, RSI 80; IHSG di atas MA20</i>\n\n<i>Dijeda setelah kena SL: TLKM (SL 2/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

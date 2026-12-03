@@ -1,0 +1,48 @@
+{
+ "tanggal": "2026-12-03",
+ "jam": "1000",
+ "dibuat_at": "2026-12-03T09:57:41.600166+07:00",
+ "data_sampai": "09.50",
+ "sumber_daftar": "laporan pagi",
+ "saham_dipindai": 89,
+ "versi_aturan": "1.4",
+ "daftar": [
+  {
+   "kode": "PTBA",
+   "buka": 3160.0,
+   "kini": 3170.0,
+   "status": "✅ zona tersentuh"
+  },
+  {
+   "kode": "ICBP",
+   "buka": 7200.0,
+   "kini": 7225.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "UNTR",
+   "buka": 24725.0,
+   "kini": 24775.0,
+   "status": "✅ zona tersentuh"
+  }
+ ],
+ "baru": [
+  {
+   "kode": "INDY",
+   "harga_acuan": 1675.0,
+   "harga_buka": 1675.0,
+   "harga_masuk": 1745.0,
+   "chg_pct": 4.18,
+   "dari_buka_pct": 4.18,
+   "vol_x": 0.35,
+   "posisi": 0.88,
+   "masuk_bawah": 1715,
+   "masuk_atas": 1745,
+   "stop_loss": 1670,
+   "tp1": 1850,
+   "tp2": 1960,
+   "atr": 109.21,
+   "lot_contoh": 13
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "tanggal": "2026-12-04",
+ "jam": "1000",
+ "dibuat_at": "2026-12-04T09:57:11.895997+07:00",
+ "data_sampai": "09.50",
+ "sumber_daftar": "laporan pagi",
+ "saham_dipindai": 90,
+ "versi_aturan": "1.4",
+ "daftar": [
+  {
+   "kode": "AYAM",
+   "buka": 595.0,
+   "kini": 595.0,
+   "status": "➖ breakout dibuka datar: pantau, tidak dikejar"
+  },
+  {
+   "kode": "PTBA",
+   "buka": 3210.0,
+   "kini": 3180.0,
+   "status": "✅ zona tersentuh"
+  },
+  {
+   "kode": "ICBP",
+   "buka": 7250.0,
+   "kini": 7225.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "UNTR",
+   "buka": 25025.0,
+   "kini": 24500.0,
+   "status": "✅ zona tersentuh"
+  }
+ ],
+ "baru": [
+  {
+   "kode": "GGRM",
+   "harga_acuan": 17400.0,
+   "harga_buka": 17300.0,
+   "harga_masuk": 18000.0,
+   "chg_pct": 3.45,
+   "dari_buka_pct": 4.05,
+   "vol_x": 0.63,
+   "posisi": 0.94,
+   "masuk_bawah": 17850,
+   "masuk_atas": 18000,
+   "stop_loss": 17400,
+   "tp1": 18575,
+   "tp2": 19175,
+   "atr": 591.17,
+   "lot_contoh": 1
+  }
+ ]
+}

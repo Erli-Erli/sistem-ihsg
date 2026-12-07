@@ -1,0 +1,195 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-07",
+ "sesi": "sore",
+ "waktu_run": "2026-12-07T16:41:36.751150+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-07T16:23:14.027486+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO +0,8%, Nasdaq -2,4%, S&P -1,5%, yield AS 5,02% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 7 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.289, di bawah MA50 5.441; LQ45 naik 8/turun 32"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,04 dari 28 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5275.96,
+   "rentang_atas": 5440.04,
+   "harga_acuan": 5358.0,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-08"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 15216,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG turun 0,97%, reaksi harga yang sudah terjadi"
+  },
+  {
+   "artikel_id": 15215,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "minat asing pada sukuk dan panda bond, dampak ke saham tidak langsung"
+  },
+  {
+   "artikel_id": 15335,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat tipis, belum mengubah tren pelemahan"
+  },
+  {
+   "artikel_id": 15085,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "8 asuransi masuk pengawasan khusus, dampak terbatas pada sektor asuransi"
+  },
+  {
+   "artikel_id": 15084,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kesepakatan batas penjaminan polis, berlaku 2028, belum berdampak ke IHSG"
+  },
+  {
+   "artikel_id": 15209,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "harga CPO turun tiga hari, dampak hanya ke emiten sawit"
+  },
+  {
+   "artikel_id": 15101,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jual bersih asing sesi I Rp112,9 M, nilainya kecil"
+  },
+  {
+   "artikel_id": 15217,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pemeriksaan transaksi saham BSML, dampak emiten saja"
+  },
+  {
+   "artikel_id": 15089,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan BEI soal valuasi murah, tanpa kebijakan baru"
+  },
+  {
+   "artikel_id": 15090,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan kesiapan menghadapi gejolak global, tanpa langkah baru"
+  },
+  {
+   "artikel_id": 15214,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana penyatuan laporan keuangan Danantara, belum berdampak ke pasar"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net asing harian belum terbit di berita; sesi I jual Rp112,9 M",
+  "berita": "Semua sektor melemah jelang keputusan Fed; turun 4 hari",
+  "penutup": "IHSG melemah empat sesi berturut-turut menjelang keputusan The Fed 10 Desember, dengan tekanan merata di semua sektor dan sektor energi paling lemah."
+ },
+ "saringan": [],
+ "saringan_pantauan": [
+  "MMIX"
+ ],
+ "rekap": {
+  "mulai": "2026-12-01",
+  "sampai": "2026-12-07",
+  "jenis": {
+   "Saringan rebound": {
+    "dikirim": 2,
+    "tidak_masuk": 1,
+    "target": 0,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 1,
+    "berjalan": 0,
+    "rata_selesai_pct": -9.74,
+    "rata_berjalan_pct": null
+   },
+   "Saham baru 10.00": {
+    "dikirim": 4,
+    "tidak_masuk": 0,
+    "target": 1,
+    "tp2": 0,
+    "sl": 3,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": -1.98,
+    "rata_berjalan_pct": null
+   },
+   "Rebound LQ45": {
+    "dikirim": 18,
+    "tidak_masuk": 9,
+    "target": 0,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 1,
+    "berjalan": 7,
+    "rata_selesai_pct": -1.81,
+    "rata_berjalan_pct": -1.85
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSenin, 7 Des 2026 · 16.41 WIB\n\n<b>Tutup:</b> 5.358,00 (-0,97%)\n<b>Prediksi pagi:</b> naik 50% → ⚖️ netral (tidak dinilai)\n     Dalam rentang: ✅ ya · Brier 0,25\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Selasa, 8 Des 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.276 – 5.440\n<b>Support:</b> 5.166 / 5.062\n\n💬 <i>IHSG melemah empat sesi berturut-turut menjelang keputusan The Fed 10 Desember, dengan tekanan merata di semua sektor dan sektor energi paling lemah.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO +0,8%, Nasdaq -2,4%, S&amp;P -1,5%, yield AS 5,02% turun\n⚪ <b>Asing 0</b>\n     Net asing harian belum terbit di berita; sesi I jual Rp112,9 M\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.289, di bawah MA50 5.441; LQ45 naik 8/turun 32\n⚪ <b>Berita 0</b>\n     Semua sektor melemah jelang keputusan Fed; turun 4 hari\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 2/11 benar (perlu ≥20 hari)\n• Pagi: 8/15 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (1 Des–7 Des)\n• <b>Saringan rebound</b>: 2 dikirim\n   ✅ 0 target · 🛑 0 SL · ⌛ 1 habis waktu · ⏳ 0 berjalan · ⛔ 1 tak masuk zona\n   rata selesai -9,7%\n• <b>Saham baru 10.00</b>: 4 dikirim\n   ✅ 1 target · 🛑 3 SL · ⏳ 0 berjalan\n   rata selesai -2,0%\n• <b>Rebound LQ45</b>: 18 dikirim\n   ✅ 0 target · 🛑 1 SL · ⌛ 1 habis waktu · ⏳ 7 berjalan · ⛔ 9 tak masuk zona\n   rata selesai -1,8% · rata berjalan -1,9%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 8 Des</b> · 0 saham\n<i>Dari 155 saham likuid · IHSG di atas MA20</i>\nTidak ada saham yang lolos saringan.\n<i>Pantauan (skor di bawah ambang, belum layak masuk): MMIX</i>\n\n<i>Dijeda setelah kena SL: GGRM (SL 4/12), INDY (SL 4/12), MEDC (SL 4/12), TLKM (SL 2/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

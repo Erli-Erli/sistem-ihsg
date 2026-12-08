@@ -1,0 +1,232 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-08",
+ "sesi": "siang",
+ "waktu_run": "2026-12-08T12:21:30.063295+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-08T12:04:21.241747+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,9%, Nasdaq -1,5%, S&P -1,0%, yield AS 5,00% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 7 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.289, di bawah MA50 5.441; LQ45 naik 8/turun 32"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,06 dari 18 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 15826,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IHSG menguat terbatas, pasar wait and see jelang FOMC; laporan pergerakan, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 15825,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat karena harapan Fed tanpa sinyal kenaikan lanjutan; masih spekulasi"
+  },
+  {
+   "artikel_id": 15735,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bursa Asia dibuka merah menanti Fed, sudah tercermin skor global"
+  },
+  {
+   "artikel_id": 15851,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "harga minyak turun lagi; netral untuk IHSG secara luas, negatif terbatas untuk emiten migas"
+  },
+  {
+   "artikel_id": 15853,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "DEWA menang kontrak jasa tambang PTBA Rp4,2 T; dampak emiten saja"
+  },
+  {
+   "artikel_id": 15729,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI usut transaksi mencurigakan beberapa saham; dampak emiten saja"
+  },
+  {
+   "artikel_id": 15728,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "MNC Bank (BABP) batasi tarik tunai; masalah bank kecil, dampak emiten saja"
+  },
+  {
+   "artikel_id": 15725,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI soroti defisit BABP Rp4,78 T; dampak emiten saja"
+  },
+  {
+   "artikel_id": 15733,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "lelang rutin SUN target Rp30 T, sudah dijadwalkan"
+  },
+  {
+   "artikel_id": 15727,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kerja sama Danantara-SOFAZ, belum ada nilai investasi konkret"
+  },
+  {
+   "artikel_id": 15848,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kabar ExxonMobil lepas hak Blok Cepu, belum pasti"
+  },
+  {
+   "artikel_id": 15846,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pengesahan UU Kadin, tidak relevan langsung untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -71240000000,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "AADI",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -122370000000,
+   "peringkat": 1,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "BBCA",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -55550000000,
+   "peringkat": 2,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "BREN",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -43210000000,
+   "peringkat": 3,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "BMRI",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -35410000000,
+   "peringkat": 4,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "ADRO",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -28580000000,
+   "peringkat": 5,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "TPIA",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -26500000000,
+   "peringkat": 6,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "BRMS",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -25420000000,
+   "peringkat": 7,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "EMAS",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -25040000000,
+   "peringkat": 8,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "BBRI",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -23100000000,
+   "peringkat": 9,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  },
+  {
+   "kode": "EXCL",
+   "tanggal": "2026-12-07",
+   "jenis_pasar": "semua",
+   "net": -12910000000,
+   "peringkat": 10,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712"
+  }
+ ],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Wait and see jelang FOMC; rupiah menguat",
+  "asing": "7 Des net sell Rp71,24 M semua pasar (Kontan); reguler belum ada",
+  "asing_sesi1": "Angka net asing sesi I belum terkonfirmasi sumber utama; Kontan tidak mencantumkannya",
+  "sesi2": "IHSG sesi I naik 0,23% ke 5.370,15 (Kontan), range 5.359-5.395, nilai Rp2,84 T. Sesi II perhatikan area 5.350-5.360 sebagai penahan menjelang keputusan FOMC 10 Des 02.00 WIB.",
+  "portofolio": "BBCA dan BBRI masuk 10 jual bersih asing 7 Des",
+  "penutup": "IHSG bergerak tipis menguat di sesi I dalam pola menunggu keputusan The Fed, dengan rupiah yang menguat sebagai penopang."
+ },
+ "saringan": [],
+ "teks": "🕛 <b>IHSG SIANG</b>\nSelasa, 8 Des 2026 · 12.21 WIB\n\n<b>Sesi I:</b> 5.369,69 (+0,22%)\n<b>Gerak sesi I:</b> 5.359 – 5.395\n<b>Prediksi pagi:</b> naik 50%, rentang 5.276–5.440\n     ✅ masih di dalam rentang\n\n🌏 <b>Asing sesi I</b>\nAngka net asing sesi I belum terkonfirmasi sumber utama; Kontan tidak mencantumkannya\n\n🔭 <b>Sesi II</b>\nIHSG sesi I naik 0,23% ke 5.370,15 (Kontan), range 5.359-5.395, nilai Rp2,84 T. Sesi II perhatikan area 5.350-5.360 sebagai penahan menjelang keputusan FOMC 10 Des 02.00 WIB.\n\n💬 <i>IHSG bergerak tipis menguat di sesi I dalam pola menunggu keputusan The Fed, dengan rupiah yang menguat sebagai penopang.</i>"
+}

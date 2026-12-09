@@ -1,0 +1,177 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-09",
+ "sesi": "siang",
+ "waktu_run": "2026-12-09T12:21:40.284692+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-09T12:04:44.841420+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +0,2%, Nasdaq +0,8%, S&P +0,5%, yield AS 5,00%"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 8 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.300, di bawah MA50 5.425; LQ45 naik 18/turun 21"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,11 dari 28 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Keputusan FOMC The Fed (8-9 Des waktu AS)"
+  }
+ ],
+ "prediksi": [],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 16611,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "pasar mengantisipasi kenaikan bunga Fed 10 Des (konsensus naik 25 bp), menekan aset berisiko"
+  },
+  {
+   "artikel_id": 16515,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan antisipasi Fed, sudah dinilai sekali"
+  },
+  {
+   "artikel_id": 16632,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pergerakan harga, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 16517,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tekanan rupiah sudah dinilai di sesi pagi"
+  },
+  {
+   "artikel_id": 16629,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "defisit dagang AS berpotensi menekan dolar, dampak ke IHSG belum jelas"
+  },
+  {
+   "artikel_id": 16509,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penegakan hukum kasus ARTI, dampak terbatas pada emiten itu"
+  },
+  {
+   "artikel_id": 16609,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan kasus ARTI, sudah dinilai sekali"
+  },
+  {
+   "artikel_id": 16631,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan kasus ARTI, sudah dinilai sekali"
+  },
+  {
+   "artikel_id": 16516,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan kasus ARTI, sudah dinilai sekali"
+  },
+  {
+   "artikel_id": 16638,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan risiko status standalone MSCI, bukan keputusan baru"
+  },
+  {
+   "artikel_id": 16513,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi BI soal ekonomi dunia, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 16514,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kenaikan transaksi LCT, dampak jangka panjang"
+  },
+  {
+   "artikel_id": 16510,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kebijakan seleksi IPO, tidak relevan untuk arah IHSG harian"
+  },
+  {
+   "artikel_id": 16633,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IPO BUAT, dampak emiten saja"
+  },
+  {
+   "artikel_id": 16511,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kabar merger asuransi BUMN, belum ada keputusan baru"
+  },
+  {
+   "artikel_id": 16634,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "divestasi anak usaha Telkomsigma, dampak kecil"
+  },
+  {
+   "artikel_id": 16636,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan pengawasan PVML, tidak langsung ke IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Pasar antisipasi kenaikan bunga Fed; rupiah lemah",
+  "asing_sesi1": "Angka net asing sesi I belum ditemukan di sumber utama (Kontan, CNBC tidak mencantumkannya)",
+  "sesi2": "IHSG sesi I turun 1,35% ke 5.280,25 (Kontan), range 5.273,80-5.352,22, nilai Rp2,97 T, 44 naik vs 334 turun; semua sektor merah, energi -2,97% terlemah. Sesi II perhatikan area low 5.274 menjelang FOMC 10 Des 02.00 WIB.",
+  "penutup": "Tekanan jual meluas di sesi I menjelang keputusan The Fed yang diperkirakan menaikkan bunga, dengan IHSG memperpanjang pelemahan."
+ },
+ "saringan": [],
+ "teks": "🕛 <b>IHSG SIANG</b>\nRabu, 9 Des 2026 · 12.21 WIB\n\n<b>Sesi I:</b> 5.280,26 (-1,35%)\n<b>Gerak sesi I:</b> 5.274 – 5.352\n<b>Prediksi pagi:</b> naik 51%, rentang 5.233–5.472\n     ✅ masih di dalam rentang\n\n🌏 <b>Asing sesi I</b>\nAngka net asing sesi I belum ditemukan di sumber utama (Kontan, CNBC tidak mencantumkannya)\n\n🔭 <b>Sesi II</b>\nIHSG sesi I turun 1,35% ke 5.280,25 (Kontan), range 5.273,80-5.352,22, nilai Rp2,97 T, 44 naik vs 334 turun; semua sektor merah, energi -2,97% terlemah. Sesi II perhatikan area low 5.274 menjelang FOMC 10 Des 02.00 WIB.\n\n🎯 <b>Kandidat pagi</b>\n• <b>ASII</b> 5.550 — ⏳ zona belum tersentuh\n• <b>BRPT</b> 660 — ✅ zona tersentuh, aman dari SL\n• <b>DEWA</b> 272 — ✅ zona tersentuh, aman dari SL\n• <b>ICBP</b> 7.175 — ⏳ zona belum tersentuh\n• <b>INDF</b> 7.425 — ⏳ zona belum tersentuh\n\n💬 <i>Tekanan jual meluas di sesi I menjelang keputusan The Fed yang diperkirakan menaikkan bunga, dengan IHSG memperpanjang pelemahan.</i>"
+}

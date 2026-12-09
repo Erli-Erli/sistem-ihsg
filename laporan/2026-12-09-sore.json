@@ -1,0 +1,249 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-09",
+ "sesi": "sore",
+ "waktu_run": "2026-12-09T16:41:27.358121+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-09T16:23:59.753452+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +0,2%, Nasdaq +0,8%, S&P +0,5%, yield AS 5,00%"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 9 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.307, di bawah MA50 5.409; LQ45 naik 3/turun 39"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,13 dari 39 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Keputusan FOMC The Fed (8-9 Des waktu AS)"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.25,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.25,
+   "peluang_naik": 0.4938,
+   "arah": "turun",
+   "rentang_bawah": 5143.41,
+   "rentang_atas": 5381.79,
+   "harga_acuan": 5262.6,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-10"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 16644,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "proyeksi BI rate naik lagi 2027 menambah tekanan valuasi dan likuiditas"
+  },
+  {
+   "artikel_id": 16645,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "32 aksi korporasi Rp40,75 T tertunda, sinyal minat pendanaan pasar lemah"
+  },
+  {
+   "artikel_id": 16651,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "net jual asing sesi I Rp150 M, sudah tercermin; angka harian belum terbit"
+  },
+  {
+   "artikel_id": 16650,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan arus asing sesi I, sudah dinilai sekali"
+  },
+  {
+   "artikel_id": 16642,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan harga, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 16646,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat tipis, perubahan kecil"
+  },
+  {
+   "artikel_id": 16761,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "IEU-CEPA bidik investasi, dampak jangka panjang"
+  },
+  {
+   "artikel_id": 16762,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "komentar politik Trump soal Fed, bukan keputusan"
+  },
+  {
+   "artikel_id": 16649,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sanksi OJK ke emiten, dampak terbatas"
+  },
+  {
+   "artikel_id": 16769,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana go private SMCB, dampak emiten saja"
+  },
+  {
+   "artikel_id": 16764,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kerja sama digital BNI, dampak kecil"
+  },
+  {
+   "artikel_id": 16641,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "anggaran OJK, tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 16770,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan umum Presiden soal ekonomi, tidak ada kebijakan baru"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Angka net asing 9 Des belum terbit di sumber utama saat analisis; sesi I net jual Rp150,24 M (CNBC)",
+  "berita": "Antisipasi kenaikan bunga Fed; BI rate diramal naik 2027",
+  "teknikal": "IHSG -1,68% ke 5.262,6; 329 turun vs 50 naik, nilai Rp5,84 T (Kontan); energi -3,23% terlemah",
+  "penutup": "IHSG melemah enam hari beruntun dengan tekanan meluas di semua sektor menjelang keputusan FOMC dini hari besok."
+ },
+ "saringan": [
+  {
+   "kode": "PANI",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 5,
+   "alasan": "RSI 22, 20 hari -26%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 2,0x rata-rata",
+   "harga_acuan": 2740.0,
+   "chg_pct": -6.8,
+   "vol_x": 2.02,
+   "rsi14": 22.3,
+   "atr": 174.13,
+   "nilai20": 12412145700,
+   "masuk_bawah": 2650,
+   "masuk_atas": 2740,
+   "stop_loss": 2470,
+   "tp1": 2910,
+   "tp2": 3080,
+   "lot_contoh": 3,
+   "asing": false,
+   "buka_masuk": 2710,
+   "buka_lewati": 2770,
+   "nama": "Pantai Indah Kapuk Dua Tbk.",
+   "top_buy": true,
+   "peringkat": 1
+  },
+  {
+   "kode": "MMIX",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 3,
+   "alasan": "RSI 31, 20 hari -45%; IHSG lemah (rebound lebih sering berhasil)",
+   "harga_acuan": 260.0,
+   "chg_pct": 25.0,
+   "vol_x": 0.8,
+   "rsi14": 30.6,
+   "atr": 37.09,
+   "nilai20": 10632666850,
+   "masuk_bawah": 240,
+   "masuk_atas": 260,
+   "stop_loss": 202,
+   "tp1": 296,
+   "tp2": 334,
+   "lot_contoh": 17,
+   "asing": false,
+   "buka_masuk": 256,
+   "buka_lewati": 264,
+   "nama": "Multi Medika Internasional Tbk.",
+   "peringkat": 2
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-12-03",
+  "sampai": "2026-12-09",
+  "jenis": {
+   "Saham baru 10.00": {
+    "dikirim": 2,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 2,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": -3.81,
+    "rata_berjalan_pct": null
+   },
+   "Rebound LQ45": {
+    "dikirim": 16,
+    "tidak_masuk": 8,
+    "target": 0,
+    "tp2": 0,
+    "sl": 3,
+    "waktu": 1,
+    "berjalan": 4,
+    "rata_selesai_pct": -2.15,
+    "rata_berjalan_pct": -2.15
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nRabu, 9 Des 2026 · 16.41 WIB\n\n<b>Tutup:</b> 5.262,60 (-1,68%)\n<b>Prediksi pagi:</b> naik 51% → ❌ SALAH\n     Dalam rentang: ✅ ya · Brier 0,26\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Kamis, 10 Des 2026</b>\n\n<b>Peluang naik:</b> 49% ⚖️ netral\n<b>Rentang:</b> 5.143 – 5.382\n<b>Support:</b> 5.215 / 5.062\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>IHSG melemah enam hari beruntun dengan tekanan meluas di semua sektor menjelang keputusan FOMC dini hari besok.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,25)\n🟢 <b>Global +1</b>\n     EIDO +0,2%, Nasdaq +0,8%, S&amp;P +0,5%, yield AS 5,00%\n⚪ <b>Asing 0</b>\n     Angka net asing 9 Des belum terbit di sumber utama saat analisis; sesi I net jual Rp150,24 M (CNBC)\n🔴 <b>Teknikal -2</b>\n     IHSG -1,68% ke 5.262,6; 329 turun vs 50 naik, nilai Rp5,84 T (Kontan); energi -3,23% terlemah\n⚪ <b>Berita 0</b>\n     Antisipasi kenaikan bunga Fed; BI rate diramal naik 2027\n📅 <b>Kalender:</b> ⚠️ Keputusan FOMC The Fed (8-9 Des waktu AS), 10 Des 02:00 WIB\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 2/11 benar (perlu ≥20 hari)\n• Pagi: 8/16 benar (perlu ≥20 hari)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (3 Des–9 Des)\n• <b>Saham baru 10.00</b>: 2 dikirim\n   ✅ 0 target · 🛑 2 SL · ⏳ 0 berjalan\n   rata selesai -3,8%\n• <b>Rebound LQ45</b>: 16 dikirim\n   ✅ 0 target · 🛑 3 SL · ⌛ 1 habis waktu · ⏳ 4 berjalan · ⛔ 8 tak masuk zona\n   rata selesai -2,1% · rata berjalan -2,1%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 10 Des</b> · 2 saham\n<i>Dari 158 saham likuid · IHSG di bawah MA20</i>\n\n⭐ <b>TOP BUY: PANI</b> · Rebound ★5\n   2.740 (-6,8%) · vol 2,0x\n   Masuk 2.650–2.740 · SL 2.470\n   Buka ≤2.710 masuk awal · ≥2.770 lewati\n   TP1 2.910 · TP2 3.080 · 3 lot\n   <i>RSI 22, 20 hari -26%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 2,0x rata-rata</i>\n   <i>Rebound dengan skor tertinggi. Belum terbukti lebih unggul dari rebound lain; hasilnya dicatat terpisah di rekap sore.</i>\n\n🟢 <b>Rebound lain — rencana beli pagi</b> · 1\n<i>Dibuka turun = masuk awal · dibuka naik = lewati · datar = tunggu laporan 09.15.</i>\n\n<b>MMIX</b> · ★3 · 260 (+25,0%) · vol 0,8x\n   Masuk 240–260 · SL 202\n   Buka ≤256 masuk awal · ≥264 lewati\n   TP1 296 · TP2 334 · 17 lot\n   <i>RSI 31, 20 hari -45%; IHSG lemah (rebound lebih sering berhasil)</i>\n\n<i>Dijeda setelah kena SL: GGRM (SL 4/12), INDY (SL 4/12), MEDC (SL 4/12), PTBA (SL 9/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

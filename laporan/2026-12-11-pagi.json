@@ -1,0 +1,702 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-11",
+ "sesi": "pagi",
+ "waktu_run": "2026-12-11T08:34:53.024390+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-11T07:57:48.373403+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,4%, Nasdaq -3,0%, S&P -2,9%, yield AS 4,93% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 10 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "di atas MA20 5.310, di bawah MA50 5.395; LQ45 naik 31/turun 7"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,07 dari 30 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5234.19,
+   "rentang_atas": 5390.51,
+   "harga_acuan": 5312.35,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_hari_ini",
+   "tanggal_target": "2026-12-11"
+  }
+ ],
+ "kandidat": [
+  {
+   "kode": "ASII",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 5675.0,
+   "support": 5500.0,
+   "sumber_support": "low 10 Des",
+   "masuk_bawah": 5500,
+   "masuk_atas": 5575,
+   "stop_loss": 5400,
+   "tp1": 5600,
+   "tp2": 5900,
+   "atr": 183.26,
+   "lot_contoh": 5,
+   "tier": 3,
+   "poin_kriteria": 4,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBCA",
+   "kriteria": [
+    "pantulan",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 6025.0,
+   "support": 5875.0,
+   "sumber_support": "low 27 Nov",
+   "masuk_bawah": 5875,
+   "masuk_atas": 5950,
+   "stop_loss": 5775,
+   "tp1": 6200,
+   "tp2": 6225,
+   "atr": 181.87,
+   "lot_contoh": 5,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBRI",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 3010.0,
+   "support": 2971.4,
+   "sumber_support": "MA50",
+   "masuk_bawah": 2970,
+   "masuk_atas": 3010,
+   "stop_loss": 2930,
+   "tp1": 3070,
+   "tp2": 3200,
+   "atr": 79.35,
+   "lot_contoh": 12,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BRPT",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 645.0,
+   "support": 635.0,
+   "sumber_support": "low 10 Des",
+   "masuk_bawah": 635,
+   "masuk_atas": 665,
+   "stop_loss": 600,
+   "tp1": 710,
+   "tp2": 825,
+   "atr": 64.69,
+   "lot_contoh": 15,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "DEWA",
+   "kriteria": [
+    "pantulan",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 274.0,
+   "support": 266.56,
+   "sumber_support": "MA50",
+   "masuk_bawah": 266,
+   "masuk_atas": 274,
+   "stop_loss": 256,
+   "tp1": 300,
+   "tp2": 302,
+   "atr": 18.81,
+   "lot_contoh": 55,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "EMTK",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 258.0,
+   "support": 250.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 250,
+   "masuk_atas": 256,
+   "stop_loss": 242,
+   "tp1": 276,
+   "tp2": 290,
+   "atr": 15.85,
+   "lot_contoh": 71,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ICBP",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 7275.0,
+   "support": 7025.0,
+   "sumber_support": "low 27 Nov",
+   "masuk_bawah": 7025,
+   "masuk_atas": 7100,
+   "stop_loss": 6925,
+   "tp1": 7350,
+   "tp2": 7375,
+   "atr": 175.54,
+   "lot_contoh": 5,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "INDF",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 7600.0,
+   "support": 7050.0,
+   "sumber_support": "low 27 Nov",
+   "masuk_bawah": 7050,
+   "masuk_atas": 7125,
+   "stop_loss": 6950,
+   "tp1": 7225,
+   "tp2": 7550,
+   "atr": 187.77,
+   "lot_contoh": 5,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "ITMG",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 25000.0,
+   "support": 24815.12,
+   "sumber_support": "MA200",
+   "masuk_bawah": 24800,
+   "masuk_atas": 25025,
+   "stop_loss": 24575,
+   "tp1": 25700,
+   "tp2": 25725,
+   "atr": 440.14,
+   "lot_contoh": 2,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "JPFA",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 1385.0,
+   "support": 1370.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 1370,
+   "masuk_atas": 1395,
+   "stop_loss": 1340,
+   "tp1": 1450,
+   "tp2": 1530,
+   "atr": 50.57,
+   "lot_contoh": 18,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "NCKL",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 695.0,
+   "support": 685.0,
+   "sumber_support": "low 10 Des",
+   "masuk_bawah": 685,
+   "masuk_atas": 695,
+   "stop_loss": 670,
+   "tp1": 715,
+   "tp2": 755,
+   "atr": 25.69,
+   "lot_contoh": 40,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "PGEO",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 855.0,
+   "support": 835.0,
+   "sumber_support": "low 1 Des",
+   "masuk_bawah": 835,
+   "masuk_atas": 850,
+   "stop_loss": 815,
+   "tp1": 880,
+   "tp2": 930,
+   "atr": 30.28,
+   "lot_contoh": 28,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "TLKM",
+   "kriteria": [
+    "pantulan",
+    "dekat_support",
+    "asing"
+   ],
+   "harga_acuan": 2110.0,
+   "support": 2106.7,
+   "sumber_support": "MA50",
+   "masuk_bawah": 2100,
+   "masuk_atas": 2140,
+   "stop_loss": 2060,
+   "tp1": 2260,
+   "tp2": 2270,
+   "atr": 73.63,
+   "lot_contoh": 12,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "UNVR",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 1605.0,
+   "support": 1575.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 1575,
+   "masuk_atas": 1595,
+   "stop_loss": 1550,
+   "tp1": 1600,
+   "tp2": 1705,
+   "atr": 47.49,
+   "lot_contoh": 22,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AADI",
+   "kriteria": [
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 9350.0,
+   "support": 9075.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 9075,
+   "masuk_atas": 9250,
+   "stop_loss": 8875,
+   "tp1": 9800,
+   "tp2": 10175,
+   "atr": 388.78,
+   "lot_contoh": 2,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ADMR",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 1135.0,
+   "support": 1105.0,
+   "sumber_support": "low 27 Nov",
+   "masuk_bawah": 1105,
+   "masuk_atas": 1130,
+   "stop_loss": 1075,
+   "tp1": 1180,
+   "tp2": 1265,
+   "atr": 52.41,
+   "lot_contoh": 18,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AMRT",
+   "kriteria": [
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 1040.0,
+   "support": 1015.0,
+   "sumber_support": "low 7 Des",
+   "masuk_bawah": 1015,
+   "masuk_atas": 1035,
+   "stop_loss": 990,
+   "tp1": 1050,
+   "tp2": 1145,
+   "atr": 42.76,
+   "lot_contoh": 22,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBNI",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 3550.0,
+   "support": 3510.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 3510,
+   "masuk_atas": 3550,
+   "stop_loss": 3460,
+   "tp1": 3590,
+   "tp2": 3710,
+   "atr": 83.01,
+   "lot_contoh": 11,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBTN",
+   "kriteria": [
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 965.0,
+   "support": 950.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 950,
+   "masuk_atas": 965,
+   "stop_loss": 930,
+   "tp1": 1010,
+   "tp2": 1050,
+   "atr": 32.87,
+   "lot_contoh": 28,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "CPIN",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 2280.0,
+   "support": 2250.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 2250,
+   "masuk_atas": 2280,
+   "stop_loss": 2210,
+   "tp1": 2340,
+   "tp2": 2450,
+   "atr": 72.18,
+   "lot_contoh": 14,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ESSA",
+   "kriteria": [
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 500.0,
+   "support": 492.0,
+   "sumber_support": "low 10 Des",
+   "masuk_bawah": 492,
+   "masuk_atas": 500,
+   "stop_loss": 480,
+   "tp1": 515,
+   "tp2": 550,
+   "atr": 21.08,
+   "lot_contoh": 50,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "INCO",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan"
+   ],
+   "harga_acuan": 3620.0,
+   "support": 3380.0,
+   "sumber_support": "low 27 Nov",
+   "masuk_bawah": 3380,
+   "masuk_atas": 3460,
+   "stop_loss": 3290,
+   "tp1": 3530,
+   "tp2": 3880,
+   "atr": 177.04,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "INKP",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 6000.0,
+   "support": 5950.0,
+   "sumber_support": "low 9 Des",
+   "masuk_bawah": 5950,
+   "masuk_atas": 6050,
+   "stop_loss": 5825,
+   "tp1": 6350,
+   "tp2": 6600,
+   "atr": 215.02,
+   "lot_contoh": 4,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "WIFI",
+   "kriteria": [
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 825.0,
+   "support": 780.0,
+   "sumber_support": "low 10 Des",
+   "masuk_bawah": 780,
+   "masuk_atas": 810,
+   "stop_loss": 745,
+   "tp1": 845,
+   "tp2": 950,
+   "atr": 67.85,
+   "lot_contoh": 15,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  }
+ ],
+ "skor_berita": [
+  {
+   "artikel_id": null,
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "inflasi AS masih tinggi menambah risiko Fed lebih ketat; tekanan ke rupiah dan aset berisiko"
+  },
+  {
+   "artikel_id": 17822,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "net sell asing Rp179,6 M, data asing; tidak dihitung dua kali"
+  },
+  {
+   "artikel_id": 17823,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "daftar beli asing, data asing"
+  },
+  {
+   "artikel_id": 17821,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "langkah BEI soal free float, proses regulasi berjalan, dampak terbatas"
+  },
+  {
+   "artikel_id": 17941,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pemilihan wapres oleh MPR sudah terjadwal dan diperkirakan"
+  },
+  {
+   "artikel_id": 17943,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pergantian PM Israel, tidak langsung relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 17944,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen interim ADRO, dampak emiten saja"
+  },
+  {
+   "artikel_id": 17950,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen interim NCKL, dampak emiten saja"
+  },
+  {
+   "artikel_id": 17824,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "likuiditas transaksi sepi sudah diketahui, rencana BEI belum berdampak"
+  },
+  {
+   "artikel_id": 17825,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "white paper pasar modal OJK, dampak jangka panjang"
+  },
+  {
+   "artikel_id": 17946,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penegakan hukum pasar modal, netral jangka pendek"
+  },
+  {
+   "artikel_id": 17947,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "minyak naik tipis, dampak kecil"
+  },
+  {
+   "artikel_id": 17948,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi analis 2027, bukan kabar baru"
+  }
+ ],
+ "artikel_baru": [
+  {
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
+   "judul": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+   "sumber": "BNN Bloomberg (AP)",
+   "published_at": "2026-12-11T04:30:00+07:00",
+   "ringkasan": null,
+   "kode_terkait": []
+  }
+ ],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Wall Street ambruk ~3% karena inflasi AS masih tinggi",
+  "asing": "Angka net asing pasar reguler 10 Des belum ditemukan",
+  "penutup": "Tekanan global semalam berpotensi membebani pembukaan setelah IHSG naik 0,95% kemarin."
+ },
+ "saringan": [
+  {
+   "kode": "PANI",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 3,
+   "alasan": "RSI 21, 20 hari -27%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 2,8x rata-rata",
+   "harga_acuan": 2650.0,
+   "chg_pct": -3.28,
+   "vol_x": 2.79,
+   "rsi14": 20.9,
+   "atr": 174.55,
+   "nilai20": 12986335750,
+   "masuk_bawah": 2560,
+   "masuk_atas": 2650,
+   "stop_loss": 2380,
+   "tp1": 2820,
+   "tp2": 2990,
+   "lot_contoh": 3,
+   "asing": false,
+   "buka_masuk": 2620,
+   "buka_lewati": 2680,
+   "nama": "Pantai Indah Kapuk Dua Tbk.",
+   "top_buy": true,
+   "peringkat": 1
+  }
+ ],
+ "saringan_pantauan": [
+  "MMIX"
+ ],
+ "teks": "🌅 <b>IHSG PAGI</b>\nJumat, 11 Des 2026 · 08.34 WIB\n\n<b>Acuan:</b> 5.312,35 (10 Des, +0,95%)\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.234 – 5.391\n<b>Support:</b> 5.238 / 5.062\n\n💬 <i>Tekanan global semalam berpotensi membebani pembukaan setelah IHSG naik 0,95% kemarin.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🔴 <b>Global -1</b>\n     EIDO -0,4%, Nasdaq -3,0%, S&amp;P -2,9%, yield AS 4,93% turun\n⚪ <b>Asing 0</b>\n     Angka net asing pasar reguler 10 Des belum ditemukan\n🟢 <b>Teknikal +1</b>\n     di atas MA20 5.310, di bawah MA50 5.395; LQ45 naik 31/turun 7\n⚪ <b>Berita 0</b>\n     Wall Street ambruk ~3% karena inflasi AS masih tinggi\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n━━━━━━━━━━━━━━\n🎯 <b>Kandidat rebound LQ45</b>\n<i>Dibatasi: IHSG di bawah MA50</i>\n\n<b>T3 · ASII</b> <i>(pantau saja)</i>\n   Masuk 5.500–5.575 · SL 5.400\n   TP1 5.600 · TP2 5.900 · 5 lot\n   Support 5.500 (low 10 Des)\n\n<b>T3 · BBCA</b> <i>(pantau saja)</i>\n   Masuk 5.875–5.950 · SL 5.775\n   TP1 6.200 · TP2 6.225 · 5 lot\n   Support 5.875 (low 27 Nov)\n\n<b>T3 · BBRI</b> <i>(pantau saja)</i>\n   Masuk 2.970–3.010 · SL 2.930\n   TP1 3.070 · TP2 3.200 · 12 lot\n   Support 2.971 (MA50)\n\n<b>T3 · BRPT</b> <i>(pantau saja)</i>\n   Masuk 635–665 · SL 600\n   TP1 710 · TP2 825 · 15 lot\n   Support 635 (low 10 Des)\n\n<b>T3 · DEWA</b> <i>(pantau saja)</i>\n   Masuk 266–274 · SL 256\n   TP1 300 · TP2 302 · 55 lot\n   Support 267 (MA50)\n\n<b>T3 · EMTK</b> <i>(pantau saja)</i>\n   Masuk 250–256 · SL 242\n   TP1 276 · TP2 290 · 71 lot\n   Support 250 (low 9 Des)\n\n<b>T3 · ICBP</b> <i>(pantau saja; sudah telat, jangan dikejar)</i>\n   Masuk 7.025–7.100 · SL 6.925\n   TP1 7.350 · TP2 7.375 · 5 lot\n   Support 7.025 (low 27 Nov)\n\n<b>T3 · INDF</b> <i>(pantau saja; sudah telat, jangan dikejar)</i>\n   Masuk 7.050–7.125 · SL 6.950\n   TP1 7.225 · TP2 7.550 · 5 lot\n   Support 7.050 (low 27 Nov)\n\n<b>T3 · ITMG</b> <i>(pantau saja)</i>\n   Masuk 24.800–25.025 · SL 24.575\n   TP1 25.700 · TP2 25.725 · 2 lot\n   Support 24.815 (MA200)\n\n<b>T3 · JPFA</b> <i>(pantau saja)</i>\n   Masuk 1.370–1.395 · SL 1.340\n   TP1 1.450 · TP2 1.530 · 18 lot\n   Support 1.370 (low 9 Des)\n\n<b>T3 · NCKL</b> <i>(pantau saja)</i>\n   Masuk 685–695 · SL 670\n   TP1 715 · TP2 755 · 40 lot\n   Support 685 (low 10 Des)\n\n<b>T3 · PGEO</b> <i>(pantau saja)</i>\n   Masuk 835–850 · SL 815\n   TP1 880 · TP2 930 · 28 lot\n   Support 835 (low 1 Des)\n\n<b>T3 · TLKM</b> <i>(pantau saja)</i>\n   Masuk 2.100–2.140 · SL 2.060\n   TP1 2.260 · TP2 2.270 · 12 lot\n   Support 2.107 (MA50)\n\n<b>T3 · UNVR</b> <i>(pantau saja)</i>\n   Masuk 1.575–1.595 · SL 1.550\n   TP1 1.600 · TP2 1.705 · 22 lot\n   Support 1.575 (low 9 Des)\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan hari ini</b> · 1 saham\n<i>Dari 155 saham likuid · IHSG di atas MA20</i>\n\n⭐ <b>TOP BUY: PANI</b> · Rebound ★3\n   2.650 (-3,3%) · vol 2,8x\n   Masuk 2.560–2.650 · SL 2.380\n   Buka ≤2.620 masuk awal · ≥2.680 lewati\n   TP1 2.820 · TP2 2.990 · 3 lot\n   <i>RSI 21, 20 hari -27%; IHSG kuat tapi saham ini jatuh sendiri; kemarin masih turun; volume 2,8x rata-rata</i>\n   <i>Rebound dengan skor tertinggi. Belum terbukti lebih unggul dari rebound lain; hasilnya dicatat terpisah di rekap sore.</i>\n\n<i>Pantauan (skor di bawah ambang, belum layak masuk): MMIX</i>\n\n<i>Dijeda setelah kena SL: GGRM (SL 4/12), INDY (SL 4/12), MEDC (SL 4/12), PTBA (SL 9/12)</i>\n\n<i>Lot contoh: modal Rp10 jt, risiko 1%. Bukan sinyal beli.</i>"
+}

@@ -1,7 +1,7 @@
 {
  "versi_format": 1,
- "dibuat_at": "2026-12-14T07:57:51.277136+07:00",
- "sesi": "pagi",
+ "dibuat_at": "2026-12-14T12:04:35.533903+07:00",
+ "sesi": "siang",
  "tanggal": "2026-12-14",
  "versi_aturan": "1.4",
  "versi_instruksi": "1.2",
@@ -198,6 +198,10 @@
   ],
   "total_semua": [
    {
+    "tanggal": "2026-12-11",
+    "net": -2850000000000.0
+   },
+   {
     "tanggal": "2026-12-09",
     "net": -197900000000.0
    },
@@ -232,15 +236,84 @@
    {
     "tanggal": "2026-11-26",
     "net": 238900000000.0
-   },
-   {
-    "tanggal": "2026-11-25",
-    "net": -336220000000.0
    }
   ],
   "top_beli_3h": [],
-  "top_jual_3h": [],
+  "top_jual_3h": [
+   "BBNI",
+   "BBRI",
+   "BMRI",
+   "BREN",
+   "BRMS",
+   "BRPT",
+   "BYAN",
+   "GOTO",
+   "WIFI"
+  ],
   "per_saham_5h": [
+   {
+    "kode": "BRPT",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -22980000000.0,
+    "peringkat": 9
+   },
+   {
+    "kode": "WIFI",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -26880000000.0,
+    "peringkat": 8
+   },
+   {
+    "kode": "BBNI",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -29310000000.0,
+    "peringkat": 7
+   },
+   {
+    "kode": "GOTO",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -30130000000.0,
+    "peringkat": 6
+   },
+   {
+    "kode": "BYAN",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -35970000000.0,
+    "peringkat": 5
+   },
+   {
+    "kode": "BREN",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -70350000000.0,
+    "peringkat": 4
+   },
+   {
+    "kode": "BRMS",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -97230000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BBRI",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -276320000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "BMRI",
+    "tanggal": "2026-12-11",
+    "jenis_pasar": "semua",
+    "net": -302330000000.0,
+    "peringkat": 1
+   },
    {
     "kode": "BBCA",
     "tanggal": "2026-12-08",
@@ -291,18 +364,18 @@
     "peringkat": 7
    },
    {
-    "kode": "BRMS",
-    "tanggal": "2026-12-08",
-    "jenis_pasar": "semua",
-    "net": 13000000000.0,
-    "peringkat": 9
-   },
-   {
     "kode": "ICBP",
     "tanggal": "2026-12-08",
     "jenis_pasar": "semua",
     "net": 13000000000.0,
     "peringkat": 8
+   },
+   {
+    "kode": "BRMS",
+    "tanggal": "2026-12-08",
+    "jenis_pasar": "semua",
+    "net": 13000000000.0,
+    "peringkat": 9
    },
    {
     "kode": "BRPT",
@@ -455,10 +528,333 @@
  },
  "berita": [
   {
+   "id": 19001,
+   "judul": "Pemerintah Kucurkan Kompensasi Energi Lebih dari Rp100 Triliun ke PLN dan Pertamina",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/pemerintah-kucurkan-kompensasi-energi-lebih-dari-rp100-triliun-ke-pln-dan-pertamina",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19002,
+   "judul": "Pendapatan Negara Capai Rp2.919 Triliun hingga November, PNBP Lampaui Target",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/pendapatan-negara-capai-rp2919-triliun-hingga-november-pnbp-lampaui-target",
+   "published_at": "2026-12-14T04:56:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19003,
+   "judul": "Putin Ikuti KTT G20 Lewat Zoom, Ukraina Tidak Diundang",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/putin-ikuti-ktt-g20-lewat-zoom-ukraina-tidak-diundang",
+   "published_at": "2026-12-14T04:52:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19004,
+   "judul": "Program Makan Bergizi Gratis (MBG) Serap Anggaran Rp194,3 Triliun hingga November 2026",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/program-makan-bergizi-gratis-mbg-serap-anggaran-rp1943-triliun-hingga-november-2026",
+   "published_at": "2026-12-14T04:48:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19005,
+   "judul": "Badan Pengadaan Siap Dibentuk, Belanja Barang Bakal Lebih Efisien dan Murah",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/badan-pengadaan-siap-dibentuk-belanja-barang-bakal-lebih-efisien-dan-murah",
+   "published_at": "2026-12-14T04:40:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18881,
+   "judul": "Pendiri dan Eks Bos GOTO Alihkan Saham ke Andre Soelistyo, Ada Apa?",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214113453-17-793916/pendiri-dan-eks-bos-goto-alihkan-saham-ke-andre-soelistyo-ada-apa",
+   "published_at": "2026-12-14T04:37:54+00:00",
+   "kode_terkait": [
+    "GOTO"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19006,
+   "judul": "Kemenpar Pastikan Kesiapan Destinasi Wisata Bali Sambut Libur Nataru 2026/2027",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/ecotainment/kemenpar-pastikan-kesiapan-destinasi-wisata-bali-sambut-libur-nataru-20262027",
+   "published_at": "2026-12-14T04:36:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19007,
+   "judul": "Tangani Persoalan Papua, Wapres Siapkan Pendekatan Menyeluruh",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/tangani-persoalan-papua-wapres-siapkan-pendekatan-menyeluruh",
+   "published_at": "2026-12-14T04:25:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19008,
+   "judul": "Bareskrim Sita 23 Tanah-Bangunan Senilai Rp10 Miliar di Bogor Terkait Pidana Korporasi PT DSI",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/bareskrim-sita-23-tanah-bangunan-senilai-rp10-miliar-di-bogor-terkait-pidana-korporasi-pt-dsi",
+   "published_at": "2026-12-14T04:23:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18882,
+   "judul": "Modal Asing Keluar Rp104 T di Pasar Saham, Menkeu Peringatkan OJK-BEI",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214110702-17-793898/modal-asing-keluar-rp104-t-di-pasar-saham-menkeu-peringatkan-ojk-bei",
+   "published_at": "2026-12-14T04:14:48+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18883,
+   "judul": "WINR Ajukan Penghapusan Denda OJK Rp650 Juta, Ini Alasannya",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214105517-17-793899/winr-ajukan-penghapusan-denda-ojk-rp650-juta-ini-alasannya",
+   "published_at": "2026-12-14T04:13:54+00:00",
+   "kode_terkait": [
+    "WINR"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18884,
+   "judul": "Video: Yield SBN Dekati 8%-RI Punya Wapres Baru, Apa Efeknya ke Pasar?",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214100212-19-793853/video-yield-sbn-dekati-8-ri-punya-wapres-baru-apa-efeknya-ke-pasar",
+   "published_at": "2026-12-14T03:58:39+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18981,
+   "judul": "Kementerian PKP fokus mendukung pelaksanaan Program 3 Juta Rumah",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5919203/kementerian-pkp-fokus-mendukung-pelaksanaan-program-3-juta-rumah",
+   "published_at": "2026-12-14T03:54:09+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18885,
+   "judul": "Kredit Macet Pinjaman Online Batumbu 64,37%, OJK Batasi Kegiatan Usaha",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214103014-17-793875/kredit-macet-pinjaman-online-batumbu-6437-ojk-batasi-kegiatan-usaha",
+   "published_at": "2026-12-14T03:40:14+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19009,
+   "judul": "BNI Siapkan Uang Tunai Rp19,88 Triliun untuk Kebutuhan Nataru",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/banking/bni-siapkan-uang-tunai-rp1988-triliun-untuk-kebutuhan-nataru",
+   "published_at": "2026-12-14T03:40:00+00:00",
+   "kode_terkait": [
+    "BBNI"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 19010,
+   "judul": "Intip Harga BBM Awal Pekan, Pertamina hingga Vivo Tak Berubah",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/intip-harga-bbm-awal-pekan-pertamina-hingga-vivo-tak-berubah",
+   "published_at": "2026-12-14T03:38:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18886,
+   "judul": "Video: Arah IHSG dan Rupiah Saat Pasar Pantau Rilis Data APBN - BI Rate",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214100211-19-793854/video-arah-ihsg-rupiah-saat-pasar-pantau-rilis-data-apbn--bi-rate",
+   "published_at": "2026-12-14T03:27:57+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18887,
+   "judul": "Warga RI Pakai Pindar dan Pay Later Buat Nataru, Bos OJK Buka Suara",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214094046-17-793847/warga-ri-pakai-pindar-dan-pay-later-buat-nataru-bos-ojk-buka-suara",
+   "published_at": "2026-12-14T03:25:38+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18888,
+   "judul": "Diselidiki 'OJK' AS, Manajemen Telkom (TLKM) Buka Suara",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214100924-17-793862/diselidiki-ojk-as-manajemen-telkom--tlkm--buka-suara",
+   "published_at": "2026-12-14T03:12:45+00:00",
+   "kode_terkait": [
+    "TLKM"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18982,
+   "judul": "IHSG menguat di tengah \"wait and see\" RDG BI pekan ini",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5919115/ihsg-menguat-di-tengah-wait-and-see-rdg-bi-pekan-ini",
+   "published_at": "2026-12-14T03:00:07+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18889,
+   "judul": "Jasa Influencer Nagita-Raffi Ahmad Disorot, Ini Penjelasan RANS",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214094806-17-793846/jasa-influencer-nagita-raffi-ahmad-disorot-ini-penjelasan-rans",
+   "published_at": "2026-12-14T02:52:31+00:00",
+   "kode_terkait": [
+    "RANS"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18890,
+   "judul": "Warga RI Sudah Borong Surat Utang Pemerintah Rp167,33 T di 2026",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214084341-17-793813/warga-ri-sudah-borong-surat-utang-pemerintah-rp16733-t-di-2026",
+   "published_at": "2026-12-14T02:20:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18891,
+   "judul": "Sambut Awal Pekan, Rupiah Menguat ke Rp18.385 per Dolar AS",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214090532-17-793821/sambut-awal-pekan-rupiah-menguat-ke-rp18385-per-dolar-as",
+   "published_at": "2026-12-14T02:08:52+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18983,
+   "judul": "IHSG Senin dibuka menguat 11,08 poin ke posisi 5.205",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5919031/ihsg-senin-dibuka-menguat-1108-poin-ke-posisi-5205",
+   "published_at": "2026-12-14T02:06:45+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18892,
+   "judul": "Awal Pekan, IHSG Menguat 0,21% ke Level 5.205",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214085410-17-793819/awal-pekan-ihsg-menguat-021-ke-level-5205",
+   "published_at": "2026-12-14T02:02:16+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18893,
+   "judul": "Cari Cuan di Awal Pekan, Simak 5 Saham Pilihan Hari Ini",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214081520-17-793807/cari-cuan-di-awal-pekan-simak-5-saham-pilihan-hari-ini",
+   "published_at": "2026-12-14T01:50:02+00:00",
+   "kode_terkait": [
+    "ALKA",
+    "CYBR",
+    "IHSG",
+    "TRIM"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18894,
+   "judul": "Lelang SBN Terakhir di 2026: Pemerintah RI Target Raup Rp10 T",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214082640-17-793810/lelang-sbn-terakhir-di-2026-pemerintah-ri-target-raup-rp10-t",
+   "published_at": "2026-12-14T01:50:01+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18895,
+   "judul": "Indeks Global Tendang Saham RI Berjamaah, dari MSCI-MarketVector",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214075929-17-793805/indeks-global-tendang-saham-ri-berjamaah-dari-msci-marketvector",
+   "published_at": "2026-12-14T01:45:29+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 18896,
+   "judul": "Bursa Asia Hijau di Awal Pekan, Nikkei Melesat 1,54%, Kospi Nyaris 2%",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214081123-17-793806/bursa-asia-hijau-di-awal-pekan-nikkei-melesat-154-kospi-nyaris-2",
+   "published_at": "2026-12-14T01:30:23+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
    "id": 18745,
    "judul": "18 PinjolTersandung Kredit Macet Tinggi, OJK Beberkan Biang Keroknya",
    "sumber": "CNBC Indonesia Market",
    "url": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjoltersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya",
+   "published_at": "2026-12-14T00:40:31+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "kredit macet pinjol, tidak langsung ke emiten bursa"
+  },
+  {
+   "id": 18897,
+   "judul": "18 Pinjol Tersandung Kredit Macet Tinggi, OJK Beberkan Biang Keroknya",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjol-tersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya",
    "published_at": "2026-12-14T00:40:31+00:00",
    "kode_terkait": [],
    "skor": null,
@@ -473,8 +869,8 @@
    "kode_terkait": [
     "IHSG"
    ],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "kejadian sama dengan arus asing Jumat, sudah dinilai sekali"
   },
   {
    "id": 18747,
@@ -485,8 +881,8 @@
    "kode_terkait": [
     "IHSG"
    ],
-   "skor": null,
-   "alasan": null
+   "skor": -1,
+   "alasan": "asing jual bersih Rp2,8 T sehari penuh Jumat, terkonfirmasi; arus keluar besar berlanjut"
   },
   {
    "id": 18865,
@@ -497,8 +893,8 @@
    "kode_terkait": [
     "HMSP"
    ],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "rumor delisting HMSP, belum ada pengumuman resmi"
   },
   {
    "id": 18866,
@@ -507,8 +903,8 @@
    "url": "https://www.idxchannel.com/market-news/proyeksi-harga-minyak-masih-dibayangi-tekanan-pekan-ini",
    "published_at": "2026-12-13T23:48:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "proyeksi minyak, sudah tercermin di harga Brent"
   },
   {
    "id": 18867,
@@ -517,8 +913,8 @@
    "url": "https://www.idxchannel.com/news/update-banjir-hingga-minggu-malam-32-rt-dan-2-ruas-jalan-di-jaksel-masih-terendam-70-cm",
    "published_at": "2026-12-13T23:45:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "banjir lokal Jakarta, tidak relevan untuk IHSG"
   },
   {
    "id": 18868,
@@ -527,8 +923,8 @@
    "url": "https://www.idxchannel.com/market-news/harga-emas-pekan-ini-masih-dibayangi-ketidakpastian-analis-terbelah",
    "published_at": "2026-12-13T23:38:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "proyeksi emas, analis terbelah"
   },
   {
    "id": 18869,
@@ -537,8 +933,8 @@
    "url": "https://www.idxchannel.com/syariah/calon-ppih-2027-simulasi-armuzna-ini-tiga-3-amanah-petugas-haji",
    "published_at": "2026-12-13T23:37:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "tidak relevan"
   },
   {
    "id": 18748,
@@ -549,8 +945,8 @@
    "kode_terkait": [
     "RANS"
    ],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "klarifikasi RANS, dampak terbatas pada satu emiten kecil"
   },
   {
    "id": 18870,
@@ -559,8 +955,8 @@
    "url": "https://www.idxchannel.com/news/pemerintah-percepat-pemulihan-jalur-penghubung-pascabanjir-bandang-di-lampahan",
    "published_at": "2026-12-13T23:19:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "pemulihan jalan pascabanjir, tidak relevan"
   },
   {
    "id": 18749,
@@ -569,8 +965,8 @@
    "url": "https://www.cnbcindonesia.com/market/20261214052615-17-793776/ojk-bongkar-3-entitas-ilegal-ada-tawaran-cuan-35-dalam-15-hari",
    "published_at": "2026-12-13T23:00:15+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "entitas investasi ilegal, tidak relevan untuk IHSG"
   },
   {
    "id": 18871,
@@ -579,8 +975,8 @@
    "url": "https://www.idxchannel.com/market-news/label-halal-jadi-pertimbangan-utama-rumah-tangga-saat-belanja-kalahkan-harga",
    "published_at": "2026-12-13T23:00:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "tidak relevan"
   },
   {
    "id": 18872,
@@ -589,8 +985,8 @@
    "url": "https://www.idxchannel.com/ecotainment/jangan-anggap-sepele-penyakit-jantung-bisa-mengintai-usia-produktif-ini-gejalanya",
    "published_at": "2026-12-13T22:00:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "tidak relevan"
   },
   {
    "id": 18873,
@@ -599,8 +995,8 @@
    "url": "https://www.idxchannel.com/ecotainment/9-kota-di-china-jepang-dan-korea-ini-jadi-incaran-favorit-wisatawan-indonesia",
    "published_at": "2026-12-13T21:10:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "tidak relevan"
   },
   {
    "id": 18874,
@@ -609,8 +1005,8 @@
    "url": "https://www.idxchannel.com/ecotainment/ingin-liburan-tenang-akhir-tahun-tiga-kota-ini-punya-pilihan-hotel-menarik",
    "published_at": "2026-12-13T20:00:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "tidak relevan"
   },
   {
    "id": 18750,
@@ -619,8 +1015,8 @@
    "url": "https://www.cnbcindonesia.com/market/20261203144500-19-790889/video-wujudkan-tambang-berkelanjutan-lewat-optimalisasi-energi-bersih",
    "published_at": "2026-12-13T11:00:07+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "video promosi, tidak relevan"
   },
   {
    "id": 18751,
@@ -629,8 +1025,8 @@
    "url": "https://www.cnbcindonesia.com/market/20261213135950-17-793713/daftar-terbaru-10-orang-terkaya-dunia-no1-hartanya-rp16465-triliun",
    "published_at": "2026-12-13T09:45:03+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "daftar orang terkaya, tidak relevan"
   },
   {
    "id": 18752,
@@ -639,28 +1035,8 @@
    "url": "https://www.cnbcindonesia.com/market/20261213110855-17-793691/prabowo-puji-danantara-bandingkan-lapkeu-dengan-mubadala-temasek",
    "published_at": "2026-12-13T05:20:00+00:00",
    "kode_terkait": [],
-   "skor": null,
-   "alasan": null
-  },
-  {
-   "id": 18753,
-   "judul": "Bos BI dan Menkeu Blak-blakan Alasan Dolar AS Sempat Rp18.400",
-   "sumber": "CNBC Indonesia Market",
-   "url": "https://www.cnbcindonesia.com/market/20261213090324-17-793683/bos-bi-menkeu-blak-blakan-alasan-dolar-as-sempat-rp18400",
-   "published_at": "2026-12-13T03:45:00+00:00",
-   "kode_terkait": [],
-   "skor": null,
-   "alasan": null
-  },
-  {
-   "id": 18754,
-   "judul": "Daftar Perusahaan Besar yang Mulai PHK Karyawan di Akhir 2026",
-   "sumber": "CNBC Indonesia Market",
-   "url": "https://www.cnbcindonesia.com/market/20261213084150-17-793682/daftar-perusahaan-besar-yang-mulai-phk-karyawan-di-akhir-2026",
-   "published_at": "2026-12-13T02:45:00+00:00",
-   "kode_terkait": [],
-   "skor": null,
-   "alasan": null
+   "skor": 0,
+   "alasan": "pernyataan Presiden soal Danantara, tidak langsung ke IHSG"
   }
  ],
  "peristiwa_7h": [
@@ -736,7 +1112,7 @@
      "sumber": "low 11 Des"
     }
    ],
-   "asing_net_5h": -186100000000.0
+   "asing_net_5h": -462420000000.0
   },
   {
    "kode": "BRIS",
@@ -906,7 +1282,7 @@
      "sumber": "low 11 Des"
     }
    ],
-   "asing_net_5h": 12000000000.0
+   "asing_net_5h": -10980000000.0
   }
  ],
  "jeda_sl": {
@@ -917,1210 +1293,55 @@
   "PTBA": "SL 9/12",
   "TLKM": "SL 11/12"
  },
- "kandidat": [
+ "prediksi_pagi": [
   {
-   "kode": "ADMR",
-   "kriteria": [
-    "jenuh_jual",
-    "dekat_support"
-   ],
-   "harga_acuan": 1105.0,
-   "support": 1100.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 1100,
-   "masuk_atas": 1125,
-   "stop_loss": 1070,
-   "tp1": 1170,
-   "tp2": 1260,
-   "atr": 51.17,
-   "lot_contoh": 18,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "ADRO",
-   "kriteria": [
-    "jenuh_jual",
-    "dekat_support"
-   ],
-   "harga_acuan": 2360.0,
-   "support": 2330.0,
-   "sumber_support": "low 10 Des",
-   "masuk_bawah": 2330,
-   "masuk_atas": 2360,
-   "stop_loss": 2290,
-   "tp1": 2440,
-   "tp2": 2530,
-   "atr": 72.46,
-   "lot_contoh": 14,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "ASII",
-   "kriteria": [
-    "tren",
-    "dekat_support"
-   ],
-   "harga_acuan": 5525.0,
-   "support": 5500.0,
-   "sumber_support": "low 10 Des",
-   "masuk_bawah": 5500,
-   "masuk_atas": 5575,
-   "stop_loss": 5400,
-   "tp1": 5600,
-   "tp2": 5900,
-   "atr": 182.67,
-   "lot_contoh": 5,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "BMRI",
-   "kriteria": [
-    "jenuh_jual",
-    "dekat_support"
-   ],
-   "harga_acuan": 3780.0,
-   "support": 3770.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 3770,
-   "masuk_atas": 3810,
-   "stop_loss": 3720,
-   "tp1": 3940,
-   "tp2": 4030,
-   "atr": 89.17,
-   "lot_contoh": 11,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "ICBP",
-   "kriteria": [
-    "tren",
-    "dekat_support"
-   ],
-   "harga_acuan": 7200.0,
-   "support": 7050.0,
-   "sumber_support": "low 1 Des",
-   "masuk_bawah": 7050,
-   "masuk_atas": 7125,
-   "stop_loss": 6950,
-   "tp1": 7375,
-   "tp2": 7400,
-   "atr": 175.5,
-   "lot_contoh": 5,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "INKP",
-   "kriteria": [
-    "pantulan",
-    "dekat_support"
-   ],
-   "harga_acuan": 6050.0,
-   "support": 5950.0,
-   "sumber_support": "low 9 Des",
-   "masuk_bawah": 5950,
-   "masuk_atas": 6050,
-   "stop_loss": 5825,
-   "tp1": 6325,
-   "tp2": 6600,
-   "atr": 210.38,
-   "lot_contoh": 4,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "ITMG",
-   "kriteria": [
-    "tren",
-    "dekat_support"
-   ],
-   "harga_acuan": 25000.0,
-   "support": 24828.88,
-   "sumber_support": "MA200",
-   "masuk_bawah": 24825,
-   "masuk_atas": 25025,
-   "stop_loss": 24600,
-   "tp1": 25650,
-   "tp2": 25675,
-   "atr": 414.06,
-   "lot_contoh": 2,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "MDKA",
-   "kriteria": [
-    "jenuh_jual",
-    "dekat_support"
-   ],
-   "harga_acuan": 1975.0,
-   "support": 1870.0,
-   "sumber_support": "low 30 Nov",
-   "masuk_bawah": 1870,
-   "masuk_atas": 1920,
-   "stop_loss": 1815,
-   "tp1": 1925,
-   "tp2": 2180,
-   "atr": 107.6,
-   "lot_contoh": 9,
-   "tier": 4,
-   "poin_kriteria": 2,
-   "label": "pantau saja"
-  },
-  {
-   "kode": "AADI",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 9125.0,
-   "support": 9075.0,
-   "sumber_support": "low 9 Des",
-   "masuk_bawah": 9075,
-   "masuk_atas": 9250,
-   "stop_loss": 8875,
-   "tp1": 9800,
-   "tp2": 10175,
-   "atr": 378.87,
-   "lot_contoh": 2,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "AKRA",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1245.0,
-   "support": 1210.0,
-   "sumber_support": "low 9 Des",
-   "masuk_bawah": 1210,
-   "masuk_atas": 1230,
-   "stop_loss": 1185,
-   "tp1": 1260,
-   "tp2": 1330,
-   "atr": 44.79,
-   "lot_contoh": 22,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "AMRT",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1040.0,
-   "support": 1015.0,
-   "sumber_support": "low 7 Des",
-   "masuk_bawah": 1015,
-   "masuk_atas": 1035,
-   "stop_loss": 990,
-   "tp1": 1050,
-   "tp2": 1145,
-   "atr": 41.13,
-   "lot_contoh": 22,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "ANTM",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 2710.0,
-   "support": 2690.0,
-   "sumber_support": "low 1 Des",
-   "masuk_bawah": 2690,
-   "masuk_atas": 2730,
-   "stop_loss": 2640,
-   "tp1": 2860,
-   "tp2": 2870,
-   "atr": 88.77,
-   "lot_contoh": 11,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "BBCA",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 5900.0,
-   "support": 5875.0,
-   "sumber_support": "low 9 Des",
-   "masuk_bawah": 5875,
-   "masuk_atas": 5950,
-   "stop_loss": 5775,
-   "tp1": 6200,
-   "tp2": 6225,
-   "atr": 179.59,
-   "lot_contoh": 5,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "BBNI",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 3400.0,
-   "support": 3400.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 3400,
-   "masuk_atas": 3440,
-   "stop_loss": 3350,
-   "tp1": 3570,
-   "tp2": 3660,
-   "atr": 87.79,
-   "lot_contoh": 11,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "BBTN",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 945.0,
-   "support": 945.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 945,
-   "masuk_atas": 960,
-   "stop_loss": 925,
-   "tp1": 1005,
-   "tp2": 1045,
-   "atr": 31.95,
-   "lot_contoh": 28,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "CPIN",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 2240.0,
-   "support": 2240.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 2240,
-   "masuk_atas": 2270,
-   "stop_loss": 2200,
-   "tp1": 2330,
-   "tp2": 2440,
-   "atr": 70.59,
-   "lot_contoh": 14,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "DEWA",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 262.0,
-   "support": 256.0,
-   "sumber_support": "low 7 Des",
-   "masuk_bawah": 256,
-   "masuk_atas": 264,
-   "stop_loss": 246,
-   "tp1": 290,
-   "tp2": 292,
-   "atr": 18.32,
-   "lot_contoh": 55,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "ESSA",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 494.0,
-   "support": 492.0,
-   "sumber_support": "low 10 Des",
-   "masuk_bawah": 492,
-   "masuk_atas": 500,
-   "stop_loss": 480,
-   "tp1": 510,
-   "tp2": 550,
-   "atr": 20.0,
-   "lot_contoh": 50,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "EXCL",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1870.0,
-   "support": 1801.4,
-   "sumber_support": "MA50",
-   "masuk_bawah": 1800,
-   "masuk_atas": 1840,
-   "stop_loss": 1760,
-   "tp1": 1960,
-   "tp2": 1965,
-   "atr": 78.51,
-   "lot_contoh": 12,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "INCO",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 3560.0,
-   "support": 3500.0,
-   "sumber_support": "low 9 Des",
-   "masuk_bawah": 3500,
-   "masuk_atas": 3580,
-   "stop_loss": 3410,
-   "tp1": 3830,
-   "tp2": 3950,
-   "atr": 170.83,
-   "lot_contoh": 5,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "INDF",
-   "kriteria": [
-    "tren"
-   ],
-   "harga_acuan": 7550.0,
-   "support": 7075.0,
-   "sumber_support": "low 1 Des",
-   "masuk_bawah": 7075,
-   "masuk_atas": 7150,
-   "stop_loss": 6975,
-   "tp1": 7250,
-   "tp2": 7575,
-   "atr": 186.86,
-   "lot_contoh": 5,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": "sudah telat, jangan dikejar"
-  },
-  {
-   "kode": "INDY",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1515.0,
-   "support": 1495.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 1495,
-   "masuk_atas": 1540,
-   "stop_loss": 1445,
-   "tp1": 1605,
-   "tp2": 1775,
-   "atr": 98.08,
-   "lot_contoh": 10,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "ISAT",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1425.0,
-   "support": 1385.0,
-   "sumber_support": "low 30 Nov",
-   "masuk_bawah": 1385,
-   "masuk_atas": 1415,
-   "stop_loss": 1350,
-   "tp1": 1425,
-   "tp2": 1565,
-   "atr": 66.66,
-   "lot_contoh": 15,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "KLBF",
-   "kriteria": [
-    "pantulan"
-   ],
-   "harga_acuan": 790.0,
-   "support": 759.1,
-   "sumber_support": "MA50",
-   "masuk_bawah": 755,
-   "masuk_atas": 770,
-   "stop_loss": 745,
-   "tp1": 785,
-   "tp2": 830,
-   "atr": 24.27,
-   "lot_contoh": 40,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": "sudah telat, jangan dikejar"
-  },
-  {
-   "kode": "MEDC",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1185.0,
-   "support": 1170.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 1170,
-   "masuk_atas": 1195,
-   "stop_loss": 1140,
-   "tp1": 1215,
-   "tp2": 1310,
-   "atr": 53.16,
-   "lot_contoh": 18,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "NCKL",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 705.0,
-   "support": 685.0,
-   "sumber_support": "low 10 Des",
-   "masuk_bawah": 685,
-   "masuk_atas": 695,
-   "stop_loss": 670,
-   "tp1": 715,
-   "tp2": 755,
-   "atr": 25.28,
-   "lot_contoh": 40,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "PGAS",
-   "kriteria": [
-    "jenuh_jual"
-   ],
-   "harga_acuan": 1575.0,
-   "support": 1520.0,
-   "sumber_support": "low 1 Des",
-   "masuk_bawah": 1520,
-   "masuk_atas": 1540,
-   "stop_loss": 1495,
-   "tp1": 1565,
-   "tp2": 1650,
-   "atr": 44.23,
-   "lot_contoh": 22,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": "sudah telat, jangan dikejar"
-  },
-  {
-   "kode": "PGEO",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 850.0,
-   "support": 835.0,
-   "sumber_support": "low 1 Des",
-   "masuk_bawah": 835,
-   "masuk_atas": 845,
-   "stop_loss": 820,
-   "tp1": 875,
-   "tp2": 905,
-   "atr": 29.55,
-   "lot_contoh": 40,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "SMGR",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1500.0,
-   "support": 1495.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 1495,
-   "masuk_atas": 1520,
-   "stop_loss": 1465,
-   "tp1": 1575,
-   "tp2": 1655,
-   "atr": 55.15,
-   "lot_contoh": 18,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "UNTR",
-   "kriteria": [
-    "pantulan"
-   ],
-   "harga_acuan": 25625.0,
-   "support": 24376.5,
-   "sumber_support": "MA50",
-   "masuk_bawah": 24375,
-   "masuk_atas": 24675,
-   "stop_loss": 24050,
-   "tp1": 25600,
-   "tp2": 25700,
-   "atr": 621.14,
-   "lot_contoh": 1,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": "sudah telat, jangan dikejar"
-  },
-  {
-   "kode": "UNVR",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 1565.0,
-   "support": 1560.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 1560,
-   "masuk_atas": 1580,
-   "stop_loss": 1535,
-   "tp1": 1600,
-   "tp2": 1690,
-   "atr": 47.31,
-   "lot_contoh": 22,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "WIFI",
-   "kriteria": [
-    "dekat_support"
-   ],
-   "harga_acuan": 770.0,
-   "support": 770.0,
-   "sumber_support": "low 11 Des",
-   "masuk_bawah": 770,
-   "masuk_atas": 800,
-   "stop_loss": 735,
-   "tp1": 840,
-   "tp2": 950,
-   "atr": 66.93,
-   "lot_contoh": 15,
-   "tier": 5,
-   "poin_kriteria": 1,
-   "label": null
-  },
-  {
-   "kode": "AMMN",
-   "kriteria": [],
-   "harga_acuan": 3650.0,
-   "support": 3390.0,
-   "sumber_support": "low 30 Nov",
-   "masuk_bawah": 3390,
-   "masuk_atas": 3470,
-   "stop_loss": 3300,
-   "tp1": 3480,
-   "tp2": 3840,
-   "atr": 176.72,
-   "lot_contoh": 5,
-   "tier": 5,
-   "poin_kriteria": 0,
-   "label": "sudah telat, jangan dikejar"
-  },
-  {
-   "kode": "HRTA",
-   "kriteria": [],
-   "harga_acuan": 1390.0,
-   "support": 1305.0,
-   "sumber_support": "low 1 Des",
-   "masuk_bawah": 1305,
-   "masuk_atas": 1340,
-   "stop_loss": 1265,
-   "tp1": 1350,
-   "tp2": 1495,
-   "atr": 74.17,
-   "lot_contoh": 13,
-   "tier": 5,
-   "poin_kriteria": 0,
-   "label": "sudah telat, jangan dikejar"
-  },
-  {
-   "kode": "MBMA",
-   "kriteria": [],
-   "harga_acuan": 390.0,
-   "support": 366.56,
-   "sumber_support": "MA50",
-   "masuk_bawah": 366,
-   "masuk_atas": 378,
-   "stop_loss": 354,
-   "tp1": 414,
-   "tp2": 418,
-   "atr": 23.01,
-   "lot_contoh": 41,
-   "tier": 5,
-   "poin_kriteria": 0,
-   "label": "sudah telat, jangan dikejar"
+   "prediksi_id": 49,
+   "run_id": 73,
+   "target": "IHSG",
+   "horizon": "penutupan_hari_ini",
+   "tanggal_target": "2026-12-14",
+   "arah": "turun",
+   "peluang_naik": 0.4875,
+   "rentang_bawah": 5115.36,
+   "rentang_atas": 5273.62,
+   "harga_acuan": 5194.49,
+   "volatilitas_tinggi": false,
+   "harga_aktual": null,
+   "arah_benar": null,
+   "dalam_rentang": null,
+   "skor_brier": null
   }
  ],
- "kandidat_batas": {
-  "aktif": true,
-  "alasan": [
-   "IHSG di bawah MA50"
-  ]
- },
- "kandidat_ditolak_filter": {
-  "BBRI": "dijeda setelah SL 11/12",
-  "BRPT": "dijeda setelah SL 11/12",
-  "BUMI": "harga <= Rp200",
-  "ELSA": "nilai transaksi < Rp10 M",
-  "EMTK": "dijeda setelah SL 11/12",
-  "GOTO": "harga <= Rp200",
-  "JPFA": "dijeda setelah SL 11/12",
-  "MAPI": "nilai transaksi < Rp10 M",
-  "PTBA": "dijeda setelah SL 9/12",
-  "TLKM": "dijeda setelah SL 11/12"
- },
- "saringan": [
-  {
-   "kode": "PANI",
-   "setup": [
-    "rebound"
-   ],
-   "skor": 4,
-   "alasan": "RSI 19, 20 hari -33%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
-   "harga_acuan": 2530.0,
-   "chg_pct": -4.53,
-   "vol_x": 1.19,
-   "rsi14": 19.3,
-   "atr": 172.08,
-   "nilai20": 12825504750,
-   "masuk_bawah": 2440,
-   "masuk_atas": 2530,
-   "stop_loss": 2260,
-   "tp1": 2700,
-   "tp2": 2870,
-   "lot_contoh": 3,
-   "asing": false,
-   "buka_masuk": 2500,
-   "buka_lewati": 2560,
-   "nama": "Pantai Indah Kapuk Dua Tbk."
+ "kandidat_hari_ini": [],
+ "saringan_hari_ini": [],
+ "intraday": {
+  "^JKSE": {
+   "waktu": "2026-12-14T11:50:00+07:00",
+   "harga": 5193.416015625,
+   "high": 5246.22314453125,
+   "low": 5170.5859375,
+   "open": 5205.56787109375
+  },
+  "BBCA.JK": {
+   "waktu": "2026-12-14T11:50:00+07:00",
+   "harga": 5850.0,
+   "high": 5950.0,
+   "low": 5850.0,
+   "open": 5925.0
+  },
+  "BBRI.JK": {
+   "waktu": "2026-12-14T11:50:00+07:00",
+   "harga": 2940.0,
+   "high": 2960.0,
+   "low": 2900.0,
+   "open": 2920.0
+  },
+  "BRIS.JK": {
+   "waktu": "2026-12-14T11:50:00+07:00",
+   "harga": 1130.0,
+   "high": 1145.0,
+   "low": 1125.0,
+   "open": 1140.0
   }
- ],
- "likuid": [
-  {
-   "kode": "AADI",
-   "close": 9125.0,
-   "vol20": 15412415,
-   "atr14": 378.8664460721655
-  },
-  {
-   "kode": "AALI",
-   "close": 9300.0,
-   "vol20": 1469155,
-   "atr14": 254.25284040299064
-  },
-  {
-   "kode": "ADMR",
-   "close": 1105.0,
-   "vol20": 34769355,
-   "atr14": 51.16639550570794
-  },
-  {
-   "kode": "ADRO",
-   "close": 2360.0,
-   "vol20": 34540710,
-   "atr14": 72.46113209377944
-  },
-  {
-   "kode": "AKRA",
-   "close": 1245.0,
-   "vol20": 19815650,
-   "atr14": 44.78649090149669
-  },
-  {
-   "kode": "AMMN",
-   "close": 3650.0,
-   "vol20": 44168560,
-   "atr14": 176.71972318412207
-  },
-  {
-   "kode": "AMRT",
-   "close": 1040.0,
-   "vol20": 40492325,
-   "atr14": 41.1337118512633
-  },
-  {
-   "kode": "ANTM",
-   "close": 2710.0,
-   "vol20": 52949450,
-   "atr14": 88.77008364379037
-  },
-  {
-   "kode": "ARCI",
-   "close": 860.0,
-   "vol20": 40085100,
-   "atr14": 48.85688875721039
-  },
-  {
-   "kode": "ASGR",
-   "close": 2270.0,
-   "vol20": 4882615,
-   "atr14": 95.00292612331057
-  },
-  {
-   "kode": "ASII",
-   "close": 5525.0,
-   "vol20": 42608555,
-   "atr14": 182.67406724772843
-  },
-  {
-   "kode": "ASLI",
-   "close": 212.0,
-   "vol20": 66558255,
-   "atr14": 25.21933301864382
-  },
-  {
-   "kode": "AVIA",
-   "close": 328.0,
-   "vol20": 30465205,
-   "atr14": 9.090659798295393
-  },
-  {
-   "kode": "AYAM",
-   "close": 580.0,
-   "vol20": 30363360,
-   "atr14": 24.992755101648044
-  },
-  {
-   "kode": "BBCA",
-   "close": 5900.0,
-   "vol20": 172200380,
-   "atr14": 179.59351705707795
-  },
-  {
-   "kode": "BBNI",
-   "close": 3400.0,
-   "vol20": 34604625,
-   "atr14": 87.79227731799054
-  },
-  {
-   "kode": "BBTN",
-   "close": 945.0,
-   "vol20": 16122240,
-   "atr14": 31.95121305355276
-  },
-  {
-   "kode": "BMRI",
-   "close": 3780.0,
-   "vol20": 135120130,
-   "atr14": 89.1653993225483
-  },
-  {
-   "kode": "BREN",
-   "close": 2820.0,
-   "vol20": 36831675,
-   "atr14": 197.27023896788725
-  },
-  {
-   "kode": "BRIS",
-   "close": 1140.0,
-   "vol20": 54897140,
-   "atr14": 47.09716460465099
-  },
-  {
-   "kode": "BRMS",
-   "close": 268.0,
-   "vol20": 1138790650,
-   "atr14": 24.44526943757399
-  },
-  {
-   "kode": "BULL",
-   "close": 230.0,
-   "vol20": 172602725,
-   "atr14": 16.37292632426582
-  },
-  {
-   "kode": "BUVA",
-   "close": 296.0,
-   "vol20": 159512245,
-   "atr14": 23.729886234167406
-  },
-  {
-   "kode": "BYAN",
-   "close": 8950.0,
-   "vol20": 1413450,
-   "atr14": 511.546454553216
-  },
-  {
-   "kode": "CDIA",
-   "close": 350.0,
-   "vol20": 94598595,
-   "atr14": 25.017427021109214
-  },
-  {
-   "kode": "CMRY",
-   "close": 4330.0,
-   "vol20": 2512095,
-   "atr14": 116.94911060793301
-  },
-  {
-   "kode": "COIN",
-   "close": 330.0,
-   "vol20": 47512655,
-   "atr14": 31.522165076238192
-  },
-  {
-   "kode": "CPIN",
-   "close": 2240.0,
-   "vol20": 16895700,
-   "atr14": 70.59249949849789
-  },
-  {
-   "kode": "CTRA",
-   "close": 442.0,
-   "vol20": 51428830,
-   "atr14": 15.804699902161719
-  },
-  {
-   "kode": "CUAN",
-   "close": 332.0,
-   "vol20": 233818705,
-   "atr14": 30.604379687990566
-  },
-  {
-   "kode": "DEWA",
-   "close": 262.0,
-   "vol20": 642676640,
-   "atr14": 18.32099478502042
-  },
-  {
-   "kode": "DSSA",
-   "close": 545.0,
-   "vol20": 62785820,
-   "atr14": 42.44456941798755
-  },
-  {
-   "kode": "EMAS",
-   "close": 4460.0,
-   "vol20": 8639350,
-   "atr14": 289.70693944810984
-  },
-  {
-   "kode": "ENRG",
-   "close": 620.0,
-   "vol20": 130909100,
-   "atr14": 52.15703312332095
-  },
-  {
-   "kode": "ERAA",
-   "close": 488.0,
-   "vol20": 36748370,
-   "atr14": 23.33180662732866
-  },
-  {
-   "kode": "ESSA",
-   "close": 494.0,
-   "vol20": 40941400,
-   "atr14": 20.00406052587802
-  },
-  {
-   "kode": "EXCL",
-   "close": 1870.0,
-   "vol20": 25052930,
-   "atr14": 78.50693839623666
-  },
-  {
-   "kode": "GGRM",
-   "close": 17000.0,
-   "vol20": 904685,
-   "atr14": 588.6236824957479
-  },
-  {
-   "kode": "GULA",
-   "close": 795.0,
-   "vol20": 14097690,
-   "atr14": 22.39792689016921
-  },
-  {
-   "kode": "HRTA",
-   "close": 1390.0,
-   "vol20": 7458550,
-   "atr14": 74.17302989321357
-  },
-  {
-   "kode": "ICBP",
-   "close": 7200.0,
-   "vol20": 4501560,
-   "atr14": 175.4978713057233
-  },
-  {
-   "kode": "INCO",
-   "close": 3560.0,
-   "vol20": 13804085,
-   "atr14": 170.82657202960965
-  },
-  {
-   "kode": "INDF",
-   "close": 7550.0,
-   "vol20": 7447935,
-   "atr14": 186.86058778265783
-  },
-  {
-   "kode": "INDY",
-   "close": 1515.0,
-   "vol20": 24092160,
-   "atr14": 98.08333183232558
-  },
-  {
-   "kode": "INKP",
-   "close": 6050.0,
-   "vol20": 2851310,
-   "atr14": 210.376958010568
-  },
-  {
-   "kode": "IRSX",
-   "close": 250.0,
-   "vol20": 58966625,
-   "atr14": 22.535944112135567
-  },
-  {
-   "kode": "ISAT",
-   "close": 1425.0,
-   "vol20": 54822535,
-   "atr14": 66.65979125055763
-  },
-  {
-   "kode": "ITMG",
-   "close": 25000.0,
-   "vol20": 945505,
-   "atr14": 414.0589845239831
-  },
-  {
-   "kode": "JARR",
-   "close": 2490.0,
-   "vol20": 7215725,
-   "atr14": 133.00501587640176
-  },
-  {
-   "kode": "JSMR",
-   "close": 2770.0,
-   "vol20": 8716290,
-   "atr14": 91.71097539780122
-  },
-  {
-   "kode": "KLBF",
-   "close": 790.0,
-   "vol20": 31949975,
-   "atr14": 24.266115429618456
-  },
-  {
-   "kode": "MAPA",
-   "close": 630.0,
-   "vol20": 18011630,
-   "atr14": 24.060831955564094
-  },
-  {
-   "kode": "MBMA",
-   "close": 390.0,
-   "vol20": 195790120,
-   "atr14": 23.012282076051395
-  },
-  {
-   "kode": "MDKA",
-   "close": 1975.0,
-   "vol20": 41157725,
-   "atr14": 107.60111262042315
-  },
-  {
-   "kode": "MEDC",
-   "close": 1185.0,
-   "vol20": 50717835,
-   "atr14": 53.15622899597793
-  },
-  {
-   "kode": "MTEL",
-   "close": 238.0,
-   "vol20": 62551200,
-   "atr14": 13.696738530814333
-  },
-  {
-   "kode": "NCKL",
-   "close": 705.0,
-   "vol20": 37881530,
-   "atr14": 25.28281995894072
-  },
-  {
-   "kode": "PACK",
-   "close": 306.0,
-   "vol20": 166135110,
-   "atr14": 27.25769947617857
-  },
-  {
-   "kode": "PANI",
-   "close": 2530.0,
-   "vol20": 4030465,
-   "atr14": 172.0829957600625
-  },
-  {
-   "kode": "PGAS",
-   "close": 1575.0,
-   "vol20": 28604850,
-   "atr14": 44.23277667601216
-  },
-  {
-   "kode": "PGEO",
-   "close": 850.0,
-   "vol20": 13856505,
-   "atr14": 29.54525337140624
-  },
-  {
-   "kode": "PSAB",
-   "close": 382.0,
-   "vol20": 70280670,
-   "atr14": 17.115227228426654
-  },
-  {
-   "kode": "PTRO",
-   "close": 2120.0,
-   "vol20": 34715285,
-   "atr14": 178.0250656351276
-  },
-  {
-   "kode": "PWON",
-   "close": 302.0,
-   "vol20": 38802575,
-   "atr14": 10.375754593985924
-  },
-  {
-   "kode": "RAJA",
-   "close": 434.0,
-   "vol20": 124549900,
-   "atr14": 38.446121585708376
-  },
-  {
-   "kode": "RATU",
-   "close": 2050.0,
-   "vol20": 6612475,
-   "atr14": 169.64421460266914
-  },
-  {
-   "kode": "SGER",
-   "close": 600.0,
-   "vol20": 52629700,
-   "atr14": 30.57294579588856
-  },
-  {
-   "kode": "SINI",
-   "close": 8650.0,
-   "vol20": 4520730,
-   "atr14": 624.5128997398639
-  },
-  {
-   "kode": "SMGR",
-   "close": 1500.0,
-   "vol20": 9098430,
-   "atr14": 55.14828431497273
-  },
-  {
-   "kode": "SMIL",
-   "close": 308.0,
-   "vol20": 73022860,
-   "atr14": 23.532152110835607
-  },
-  {
-   "kode": "TAPG",
-   "close": 1645.0,
-   "vol20": 8177515,
-   "atr14": 54.86557823693041
-  },
-  {
-   "kode": "TEBE",
-   "close": 1720.0,
-   "vol20": 16146985,
-   "atr14": 167.74781006556304
-  },
-  {
-   "kode": "TINS",
-   "close": 3120.0,
-   "vol20": 42992415,
-   "atr14": 148.84166780140032
-  },
-  {
-   "kode": "TMPO",
-   "close": 246.0,
-   "vol20": 69658725,
-   "atr14": 20.614206693869438
-  },
-  {
-   "kode": "TOBA",
-   "close": 360.0,
-   "vol20": 42137890,
-   "atr14": 29.510053156686254
-  },
-  {
-   "kode": "TOWR",
-   "close": 356.0,
-   "vol20": 26997775,
-   "atr14": 12.914909639196791
-  },
-  {
-   "kode": "TPIA",
-   "close": 1175.0,
-   "vol20": 103572320,
-   "atr14": 83.16326502430405
-  },
-  {
-   "kode": "UNTR",
-   "close": 25625.0,
-   "vol20": 2527075,
-   "atr14": 621.1365420187344
-  },
-  {
-   "kode": "UNVR",
-   "close": 1565.0,
-   "vol20": 20642225,
-   "atr14": 47.3134981250317
-  },
-  {
-   "kode": "VKTR",
-   "close": 280.0,
-   "vol20": 119539485,
-   "atr14": 26.505894744736956
-  },
-  {
-   "kode": "WIFI",
-   "close": 770.0,
-   "vol20": 81477240,
-   "atr14": 66.93098576187148
-  }
- ],
- "saringan_info": {
-  "ihsg_atas_ma20": false,
-  "saham_likuid_dinilai": 156,
-  "berlaku_untuk": "2026-12-14"
  }
 }

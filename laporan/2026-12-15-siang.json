@@ -1,0 +1,348 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-15",
+ "sesi": "siang",
+ "waktu_run": "2026-12-15T12:21:59.099310+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-15T12:04:28.425013+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -2,4%, Nasdaq -1,2%, S&P -1,1%, yield AS 4,86% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "14 Des net jual reguler Rp253 M"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.295, di bawah MA50 5.359; LQ45 naik 16/turun 26"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,03 dari 76 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": null,
+   "url": "https://www.bloombergtechnoz.com/detail-news/130693/penyebab-ihsg-turun-2-pepet-level-5-000",
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah melemah dan peluang kenaikan BI Rate membesar setelah The Fed hawkish, menjelang RDG BI besok"
+  },
+  {
+   "artikel_id": 19537,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah dan IHSG melemah; kejadian sama dengan berita rupiah/BI Rate, dinilai sekali"
+  },
+  {
+   "artikel_id": 19544,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penurunan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 19548,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penurunan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 19541,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "komentar analis atas penurunan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 19657,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan risiko IHSG, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 19632,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "prospek kebijakan global ketat; kejadian sama dengan The Fed hawkish, dinilai sekali"
+  },
+  {
+   "artikel_id": 19633,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pembukaan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 19552,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan pembukaan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 19549,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pembukaan rupiah, dinilai sekali lewat berita rupiah/BI Rate"
+  },
+  {
+   "artikel_id": 19555,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bursa Asia turun mengikuti Wall Street, sudah tercermin di blok global"
+  },
+  {
+   "artikel_id": 19543,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "yield SBN dekati 8%, penjelasan Kemenkeu atas kondisi yang sudah diketahui pasar"
+  },
+  {
+   "artikel_id": 19532,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video ulasan yield SBN dan minyak, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 19542,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "lelang SBN terakhir 2026, sudah terjadwal"
+  },
+  {
+   "artikel_id": 19538,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data utang luar negeri, tidak langsung ke IHSG"
+  },
+  {
+   "artikel_id": 19535,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "batu bara naik tetapi minyak turun, dampak sektoral campuran"
+  },
+  {
+   "artikel_id": 19533,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BEI minta masukan soal transaksi sepi, belum ada kebijakan"
+  },
+  {
+   "artikel_id": 19540,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "komentar BEI soal transaksi sepi, bukan kabar baru"
+  },
+  {
+   "artikel_id": 19534,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sisa IPO mungkin dialihkan ke 2027, dampak terbatas"
+  },
+  {
+   "artikel_id": 19539,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pembelian saham BMRI oleh Wamen ESDM, dampak satu emiten"
+  },
+  {
+   "artikel_id": 19652,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kontrak baru PTPP Rp4,19 T, dampak satu emiten"
+  },
+  {
+   "artikel_id": 19658,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "harga emas Antam turun, pelemahan emas sudah dinilai pagi"
+  },
+  {
+   "artikel_id": 19655,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana investasi DGNS, dampak satu emiten kecil"
+  },
+  {
+   "artikel_id": 19556,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sorotan BEI atas kepemilikan ANJT, dampak satu emiten"
+  },
+  {
+   "artikel_id": 19551,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pencatatan perdana ANDA, dampak satu emiten kecil"
+  },
+  {
+   "artikel_id": 19550,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "likuiditas MNC Bank di bawah standar, dampak satu bank kecil"
+  },
+  {
+   "artikel_id": 19546,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "persiapan uang tunai Nataru BSI, rutin"
+  },
+  {
+   "artikel_id": 19547,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana penutupan 1.000 BUMN, belum rinci"
+  },
+  {
+   "artikel_id": 19536,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video ulasan ekonomi Q4, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 19553,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekomendasi saham, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 19554,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan kekayaan pemilik emiten, reaksi harga"
+  },
+  {
+   "artikel_id": 19634,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "belanja modal satu emiten kecil"
+  },
+  {
+   "artikel_id": 19656,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kinerja Oracle, tidak langsung ke IHSG"
+  },
+  {
+   "artikel_id": 19653,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 19654,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 19660,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 19659,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 19661,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 19545,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 19567,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  }
+ ],
+ "artikel_baru": [
+  {
+   "url": "https://www.bloombergtechnoz.com/detail-news/130693/penyebab-ihsg-turun-2-pepet-level-5-000",
+   "judul": "Penyebab IHSG Turun 2,5%, Pepet Level 5.000",
+   "sumber": "Bloomberg Technoz",
+   "published_at": "2026-12-15T11:00:00+07:00",
+   "ringkasan": null,
+   "kode_terkait": []
+  }
+ ],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Rupiah melemah, peluang BI Rate naik membesar",
+  "kalender": "RDG BI (16/12 14.30); hasil neraca dagang belum ditemukan",
+  "asing_sesi1": "Angka net asing sesi I belum ditemukan (artikel sesi I Kontan tidak mencantumkannya)",
+  "sesi2": "IHSG menutup sesi I turun 0,66% di 5.136,16 (Kontan 12.00; angka di atas posisi 11.50), setelah sempat jatuh 2,5% ke kisaran 5.029 pagi tadi lalu pulih sebagian. Nilai transaksi Rp5,92 T; 88 naik vs 621 turun. Semua sektor merah, terdalam transportasi -2,05% dan konsumen primer -2,01%. BMRI +1,06%, TLKM +0,93%, dan BBRI +0,69% menahan penurunan. Level yang diamati: low hari ini 5.029,60 dan low 14 Des 5.170,50.",
+  "penutup": "IHSG pulih sebagian dari low 5.029, tetapi pelemahan masih merata dan pasar menunggu RDG BI besok."
+ },
+ "saringan": [],
+ "teks": "🕛 <b>IHSG SIANG</b>\nSelasa, 15 Des 2026 · 12.21 WIB\n\n<b>Sesi I:</b> 5.126,34 (-0,85%)\n<b>Gerak sesi I:</b> 5.030 – 5.196\n<b>Prediksi pagi:</b> naik 46%, rentang 5.093–5.248\n     ✅ masih di dalam rentang\n\n🌏 <b>Asing sesi I</b>\nAngka net asing sesi I belum ditemukan (artikel sesi I Kontan tidak mencantumkannya)\n\n🔭 <b>Sesi II</b>\nIHSG menutup sesi I turun 0,66% di 5.136,16 (Kontan 12.00; angka di atas posisi 11.50), setelah sempat jatuh 2,5% ke kisaran 5.029 pagi tadi lalu pulih sebagian. Nilai transaksi Rp5,92 T; 88 naik vs 621 turun. Semua sektor merah, terdalam transportasi -2,05% dan konsumen primer -2,01%. BMRI +1,06%, TLKM +0,93%, dan BBRI +0,69% menahan penurunan. Level yang diamati: low hari ini 5.029,60 dan low 14 Des 5.170,50.\n\n🎯 <b>Kandidat pagi</b>\n• <b>MDKA</b> 1.880 — 🛑 SL tersentuh\n\n💬 <i>IHSG pulih sebagian dari low 5.029, tetapi pelemahan masih merata dan pasar menunggu RDG BI besok.</i>"
+}

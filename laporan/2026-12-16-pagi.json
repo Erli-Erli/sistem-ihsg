@@ -1,0 +1,825 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-16",
+ "sesi": "pagi",
+ "waktu_run": "2026-12-16T08:35:53.306334+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-16T07:57:41.452223+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -3,2%, Nasdaq -0,9%, S&P -1,3%, yield AS 4,84% turun"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "15 Des net jual reguler Rp106 M"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.286, di bawah MA50 5.338; LQ45 naik 7/turun 37"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,00 dari 50 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": "Keputusan RDG Bank Indonesia Desember"
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.75,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.75,
+   "peluang_naik": 0.4813,
+   "arah": "turun",
+   "rentang_bawah": 4999.13,
+   "rentang_atas": 5241.87,
+   "harga_acuan": 5120.5,
+   "volatilitas_tinggi": true,
+   "target": "IHSG",
+   "horizon": "penutupan_hari_ini",
+   "tanggal_target": "2026-12-16"
+  }
+ ],
+ "kandidat": [
+  {
+   "kode": "ADRO",
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 2330.0,
+   "support": 2280.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 2280,
+   "masuk_atas": 2310,
+   "stop_loss": 2240,
+   "tp1": 2410,
+   "tp2": 2480,
+   "atr": 70.74,
+   "lot_contoh": 14,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ASII",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 5575.0,
+   "support": 5475.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 5475,
+   "masuk_atas": 5550,
+   "stop_loss": 5375,
+   "tp1": 5575,
+   "tp2": 5900,
+   "atr": 178.3,
+   "lot_contoh": 5,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ITMG",
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 25000.0,
+   "support": 24857.38,
+   "sumber_support": "MA200",
+   "masuk_bawah": 24850,
+   "masuk_atas": 25025,
+   "stop_loss": 24650,
+   "tp1": 25575,
+   "tp2": 25600,
+   "atr": 375.9,
+   "lot_contoh": 2,
+   "tier": 3,
+   "poin_kriteria": 3,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AADI",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 8925.0,
+   "support": 8800.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 8800,
+   "masuk_atas": 8975,
+   "stop_loss": 8600,
+   "tp1": 9525,
+   "tp2": 9900,
+   "atr": 366.47,
+   "lot_contoh": 2,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ADMR",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 1060.0,
+   "support": 1035.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 1035,
+   "masuk_atas": 1060,
+   "stop_loss": 1005,
+   "tp1": 1140,
+   "tp2": 1195,
+   "atr": 50.98,
+   "lot_contoh": 18,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "AKRA",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 1190.0,
+   "support": 1160.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 1160,
+   "masuk_atas": 1180,
+   "stop_loss": 1135,
+   "tp1": 1245,
+   "tp2": 1290,
+   "atr": 45.79,
+   "lot_contoh": 22,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ANTM",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 2600.0,
+   "support": 2550.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 2550,
+   "masuk_atas": 2590,
+   "stop_loss": 2500,
+   "tp1": 2690,
+   "tp2": 2810,
+   "atr": 90.27,
+   "lot_contoh": 11,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBNI",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 3290.0,
+   "support": 3250.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 3250,
+   "masuk_atas": 3290,
+   "stop_loss": 3200,
+   "tp1": 3420,
+   "tp2": 3510,
+   "atr": 89.68,
+   "lot_contoh": 11,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BBTN",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 925.0,
+   "support": 910.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 910,
+   "masuk_atas": 925,
+   "stop_loss": 890,
+   "tp1": 975,
+   "tp2": 1010,
+   "atr": 31.73,
+   "lot_contoh": 28,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "BMRI",
+   "kriteria": [
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 3840.0,
+   "support": 3700.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 3700,
+   "masuk_atas": 3740,
+   "stop_loss": 3650,
+   "tp1": 3870,
+   "tp2": 3960,
+   "atr": 90.2,
+   "lot_contoh": 11,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kode": "ESSA",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 472.0,
+   "support": 460.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 460,
+   "masuk_atas": 470,
+   "stop_loss": 448,
+   "tp1": 500,
+   "tp2": 525,
+   "atr": 20.32,
+   "lot_contoh": 45,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "ICBP",
+   "kriteria": [
+    "tren",
+    "dekat_support"
+   ],
+   "harga_acuan": 7000.0,
+   "support": 6975.38,
+   "sumber_support": "MA200",
+   "masuk_bawah": 6975,
+   "masuk_atas": 7050,
+   "stop_loss": 6875,
+   "tp1": 7125,
+   "tp2": 7300,
+   "atr": 181.04,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "INCO",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 3500.0,
+   "support": 3360.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 3360,
+   "masuk_atas": 3440,
+   "stop_loss": 3270,
+   "tp1": 3530,
+   "tp2": 3860,
+   "atr": 168.06,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "INDF",
+   "kriteria": [
+    "tren",
+    "dekat_support"
+   ],
+   "harga_acuan": 7350.0,
+   "support": 7275.0,
+   "sumber_support": "low 7 Des",
+   "masuk_bawah": 7275,
+   "masuk_atas": 7350,
+   "stop_loss": 7175,
+   "tp1": 7600,
+   "tp2": 7650,
+   "atr": 190.71,
+   "lot_contoh": 5,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "INDY",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 1415.0,
+   "support": 1355.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 1355,
+   "masuk_atas": 1400,
+   "stop_loss": 1305,
+   "tp1": 1540,
+   "tp2": 1635,
+   "atr": 97.05,
+   "lot_contoh": 10,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "INKP",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 5650.0,
+   "support": 5600.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 5600,
+   "masuk_atas": 5700,
+   "stop_loss": 5475,
+   "tp1": 6025,
+   "tp2": 6250,
+   "atr": 216.47,
+   "lot_contoh": 4,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "MEDC",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 1145.0,
+   "support": 1105.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 1105,
+   "masuk_atas": 1130,
+   "stop_loss": 1075,
+   "tp1": 1210,
+   "tp2": 1265,
+   "atr": 54.41,
+   "lot_contoh": 18,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  },
+  {
+   "kode": "WIFI",
+   "kriteria": [
+    "jenuh_jual",
+    "dekat_support"
+   ],
+   "harga_acuan": 710.0,
+   "support": 705.0,
+   "sumber_support": "low 15 Des",
+   "masuk_bawah": 705,
+   "masuk_atas": 735,
+   "stop_loss": 670,
+   "tp1": 830,
+   "tp2": 895,
+   "atr": 64.65,
+   "lot_contoh": 15,
+   "tier": 4,
+   "poin_kriteria": 2,
+   "label": "pantau saja"
+  }
+ ],
+ "skor_berita": [
+  {
+   "artikel_id": 20063,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "tiga perwira polisi jadi tersangka makar, menambah ketidakpastian politik domestik"
+  },
+  {
+   "artikel_id": 20058,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kasus makar yang sama, sudah dinilai sekali"
+  },
+  {
+   "artikel_id": 20191,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kasus makar yang sama, sudah dinilai sekali"
+  },
+  {
+   "artikel_id": 20189,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "minyak ke level terendah 4 bulan, meringankan beban subsidi dan rupiah; negatif untuk saham migas"
+  },
+  {
+   "artikel_id": 20190,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "emas naik sekitar 1%, dampak terbatas pada saham emas"
+  },
+  {
+   "artikel_id": 20195,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "HBA naik, dampak sektor batu bara dan mengikuti harga pasar yang sudah diketahui"
+  },
+  {
+   "artikel_id": 20187,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "usaha patungan PGEO-PLN 45 MW, dampak satu emiten"
+  },
+  {
+   "artikel_id": 20067,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan arus asing kemarin, sudah dihitung di skor asing"
+  },
+  {
+   "artikel_id": 20068,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan arus asing kemarin, sudah dihitung di skor asing"
+  },
+  {
+   "artikel_id": 20188,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pembayaran dividen BBCA dan dua emiten sudah terjadwal"
+  },
+  {
+   "artikel_id": 20192,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "risiko El Nino bagi emiten sawit 2027, dampak sektoral"
+  },
+  {
+   "artikel_id": 20194,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "private placement HELI, dampak satu emiten kecil"
+  },
+  {
+   "artikel_id": 20054,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "target kontrak WSKT 2027, dampak satu emiten"
+  },
+  {
+   "artikel_id": 20057,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "lanjutan pergantian menteri, belum ada keputusan baru"
+  },
+  {
+   "artikel_id": 19934,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kredit macet 6 perusahaan leasing, dampak terbatas"
+  },
+  {
+   "artikel_id": 19935,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi kredit bank 2027, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 19936,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pemindahan kantor BSI Dubai, dampak kecil untuk BRIS"
+  },
+  {
+   "artikel_id": 19937,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "komentar ekonom soal rupiah, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 19938,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "defisit APBN dan rupiah Rp18.400, ulasan data yang sudah diketahui"
+  },
+  {
+   "artikel_id": 19940,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi BI Rate naik; tema sudah dinilai di laporan siang 15/12"
+  },
+  {
+   "artikel_id": 20035,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan IHSG, reaksi harga"
+  },
+  {
+   "artikel_id": 20069,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20070,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20071,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20193,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20196,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20034,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20055,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20056,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20059,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20060,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20061,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 20062,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  },
+  {
+   "artikel_id": 19939,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "reguler",
+   "net": -106350000000,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-097-ke-posisi-5120-disertai-net-sell-pada-hari-ini-1512"
+  },
+  {
+   "kode": "TOTAL",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -99590000000,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-097-ke-posisi-5120-disertai-net-sell-pada-hari-ini-1512"
+  },
+  {
+   "kode": "BRMS",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": 79300000000,
+   "peringkat": 1,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-097-ke-posisi-5120-disertai-net-sell-pada-hari-ini-1512"
+  },
+  {
+   "kode": "BBCA",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": 63400000000,
+   "peringkat": 2,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-097-ke-posisi-5120-disertai-net-sell-pada-hari-ini-1512"
+  },
+  {
+   "kode": "BMRI",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": 37200000000,
+   "peringkat": 3,
+   "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-097-ke-posisi-5120-disertai-net-sell-pada-hari-ini-1512"
+  },
+  {
+   "kode": "BBNI",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -75340000000,
+   "peringkat": 1,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "BRPT",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -63910000000,
+   "peringkat": 2,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "BREN",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -63730000000,
+   "peringkat": 3,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "CPIN",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -34230000000,
+   "peringkat": 4,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "GOTO",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -33040000000,
+   "peringkat": 5,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "TPIA",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -14220000000,
+   "peringkat": 6,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "BBRI",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -13320000000,
+   "peringkat": 7,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "NCKL",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -11190000000,
+   "peringkat": 8,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "EXCL",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -11020000000,
+   "peringkat": 9,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  },
+  {
+   "kode": "UNTR",
+   "tanggal": "2026-12-15",
+   "jenis_pasar": "semua",
+   "net": -10100000000,
+   "peringkat": 10,
+   "sumber": "https://investasi.kontan.co.id/news/ihsg-kembali-terkoreksi-ke-5120-cek-saham-net-sell-terbesar-asing-selasa-1512"
+  }
+ ],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Minyak terendah 4 bulan; kasus makar bertambah",
+  "kalender": "RDG BI hari ini 14.30; ekonom terbelah",
+  "portofolio": "BBCA dibeli asing Rp63 M, BBRI dijual Rp13 M (15/12)",
+  "penutup": "Wall Street melemah dan asing masih jual bersih Rp106 M di pasar reguler; perhatian utama hari ini keputusan BI Rate pukul 14.30."
+ },
+ "saringan": [
+  {
+   "kode": "GULA",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +3%, RSI 66; volume 2,3x rata-rata",
+   "harga_acuan": 830.0,
+   "chg_pct": 3.75,
+   "vol_x": 2.32,
+   "rsi14": 65.8,
+   "atr": 23.85,
+   "nilai20": 12612888500,
+   "masuk_bawah": 815,
+   "masuk_atas": 830,
+   "stop_loss": 790,
+   "tp1": 850,
+   "tp2": 875,
+   "lot_contoh": 25,
+   "asing": false,
+   "buka_masuk": 820,
+   "buka_lewati": 840,
+   "nama": "Aman Agrindo Tbk.",
+   "peringkat": 1
+  }
+ ],
+ "saringan_pantauan": [],
+ "teks": "🌅 <b>IHSG PAGI</b>\nRabu, 16 Des 2026 · 08.35 WIB\n\n<b>Acuan:</b> 5.120,50 (15 Des, -0,97%)\n<b>Peluang naik:</b> 48% ⚖️ netral\n<b>Rentang:</b> 4.999 – 5.242\n<b>Support:</b> 5.030\n⚠️ <b>VOLATILITAS TINGGI</b>: peluang ditarik ke 50%, rentang diperlebar\n\n💬 <i>Wall Street melemah dan asing masih jual bersih Rp106 M di pasar reguler; perhatian utama hari ini keputusan BI Rate pukul 14.30.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,75)\n🔴 <b>Global -1</b>\n     EIDO -3,2%, Nasdaq -0,9%, S&amp;P -1,3%, yield AS 4,84% turun\n⚪ <b>Asing 0</b>\n     15 Des net jual reguler Rp106 M\n🔴 <b>Teknikal -2</b>\n     di bawah MA20 5.286, di bawah MA50 5.338; LQ45 naik 7/turun 37\n⚪ <b>Berita 0</b>\n     Minyak terendah 4 bulan; kasus makar bertambah\n📅 <b>Kalender:</b> ⚠️ RDG BI hari ini 14.30; ekonom terbelah\n\n💼 <b>Portofolio</b>\nBBCA dibeli asing Rp63 M, BBRI dijual Rp13 M (15/12)\n\n━━━━━━━━━━━━━━\n🎯 <b>Kandidat rebound LQ45</b>\n<i>Dibatasi: IHSG di bawah MA50, peristiwa berdampak tinggi 24 jam</i>\n\n<b>T3 · ADRO</b> <i>(pantau saja)</i>\n   Masuk 2.280–2.310 · SL 2.240\n   TP1 2.410 · TP2 2.480 · 14 lot\n   Support 2.280 (low 15 Des)\n\n<b>T3 · ASII</b> <i>(pantau saja)</i>\n   Masuk 5.475–5.550 · SL 5.375\n   TP1 5.575 · TP2 5.900 · 5 lot\n   Support 5.475 (low 15 Des)\n\n<b>T3 · ITMG</b> <i>(pantau saja)</i>\n   Masuk 24.850–25.025 · SL 24.650\n   TP1 25.575 · TP2 25.600 · 2 lot\n   Support 24.857 (MA200)\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan hari ini</b> · 1 saham\n<i>Dari 151 saham likuid · IHSG di bawah MA20</i>\n\n⭐ <b>TOP BUY:</b> tidak ada hari ini (tidak ada rebound yang lolos; breakout tidak dikejar pagi).\n\n🚀 <b>Breakout / momentum — jangan dikejar pagi</b> · 1\n<i>Kenaikan lanjutan biasanya sudah terjadi saat pembukaan. Sudah memegang: dibuka naik = momen ambil untung. Belum memegang: tidak disarankan beli pagi.</i>\n\n<b>GULA</b> · Breakout · RSI 66 · 830 (+3,8%) · vol 2,3x\n   Bagi yang memegang: SL 790 · TP1 850 · TP2 875\n   <i>5 hari +3%, RSI 66; volume 2,3x rata-rata</i>\n\n<i>Dijeda setelah kena SL: BBCA (SL 15/12), BBRI (SL 11/12), BRPT (SL 11/12), DEWA (SL 15/12), EMTK (SL 11/12), JPFA (SL 11/12), MDKA (SL 15/12), MMIX (SL 15/12), PANI (SL 15/12), PTBA (SL 9/12), TLKM (SL 11/12), UNVR (SL 14/12)</i>\n\n<i>Lot contoh: modal Rp10 jt, risiko 1%. Bukan sinyal beli.</i>"
+}

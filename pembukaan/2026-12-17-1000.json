@@ -1,0 +1,60 @@
+{
+ "tanggal": "2026-12-17",
+ "jam": "1000",
+ "dibuat_at": "2026-12-17T09:57:08.210337+07:00",
+ "data_sampai": "09.50",
+ "sumber_daftar": "laporan pagi",
+ "saham_dipindai": 69,
+ "versi_aturan": "1.4",
+ "daftar": [
+  {
+   "kode": "VKTR",
+   "buka": 230.0,
+   "kini": 224.0,
+   "status": "🟡 dibuka datar, di bawah harga buka: tunggu"
+  },
+  {
+   "kode": "AADI",
+   "buka": 9000.0,
+   "kini": 8950.0,
+   "status": "✅ zona tersentuh"
+  },
+  {
+   "kode": "ASII",
+   "buka": 5525.0,
+   "kini": 5525.0,
+   "status": "✅ zona tersentuh"
+  },
+  {
+   "kode": "PTBA",
+   "buka": 2920.0,
+   "kini": 2880.0,
+   "status": "🛑 SL tersentuh"
+  },
+  {
+   "kode": "WIFI",
+   "buka": 720.0,
+   "kini": 710.0,
+   "status": "✅ zona tersentuh"
+  }
+ ],
+ "baru": [
+  {
+   "kode": "EMAS",
+   "harga_acuan": 4610.0,
+   "harga_buka": 4640.0,
+   "harga_masuk": 4830.0,
+   "chg_pct": 4.77,
+   "dari_buka_pct": 4.09,
+   "vol_x": 0.33,
+   "posisi": 1.0,
+   "masuk_bawah": 4750,
+   "masuk_atas": 4830,
+   "stop_loss": 4610,
+   "tp1": 5100,
+   "tp2": 5375,
+   "atr": 280.34,
+   "lot_contoh": 4
+  }
+ ]
+}

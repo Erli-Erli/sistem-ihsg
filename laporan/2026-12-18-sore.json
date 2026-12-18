@@ -1,0 +1,401 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-18",
+ "sesi": "sore",
+ "waktu_run": "2026-12-18T16:41:42.916333+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-18T16:23:32.073257+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +0,3%, Nasdaq +4,1%, S&P +3,2%, yield AS 4,97% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 18 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "di bawah MA20 5.273, di bawah MA50 5.279; LQ45 naik 30/turun 12"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,06 dari 71 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": 0.0,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": 0.0,
+   "peluang_naik": 0.5,
+   "arah": "netral",
+   "rentang_bawah": 5113.54,
+   "rentang_atas": 5269.46,
+   "harga_acuan": 5191.5,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-21"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 22459,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "pemeriksaan dugaan makar di lingkar Istana menambah ketidakpastian politik"
+  },
+  {
+   "artikel_id": 22450,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isu pergantian Mentan, dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22451,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isu pergantian Mentan, dampak kecil"
+  },
+  {
+   "artikel_id": 22331,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan reaksi harga, bukan kejadian baru"
+  },
+  {
+   "artikel_id": 22452,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "koreksi tembaga tipis"
+  },
+  {
+   "artikel_id": 22453,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen interim BBRI sudah diumumkan siang"
+  },
+  {
+   "artikel_id": 22334,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen interim BMRI sudah diperkirakan, dampak sektor bank"
+  },
+  {
+   "artikel_id": 22332,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video dividen BMRI, sama dengan berita lain"
+  },
+  {
+   "artikel_id": 22333,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pernyataan harapan BEI, belum ada arus nyata"
+  },
+  {
+   "artikel_id": 22336,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BoJ naik bunga sudah dinilai siang"
+  },
+  {
+   "artikel_id": 22337,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "BoE tahan bunga sesuai perkiraan"
+  },
+  {
+   "artikel_id": 22338,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat tipis"
+  },
+  {
+   "artikel_id": 22457,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat tipis, sama dengan berita lain"
+  },
+  {
+   "artikel_id": 22339,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "sanksi satu sekuritas, dampak kecil"
+  },
+  {
+   "artikel_id": 22340,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kajian OJK jangka panjang"
+  },
+  {
+   "artikel_id": 22341,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "wacana kebutuhan dana pasar modal"
+  },
+  {
+   "artikel_id": 22342,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana IPO BUMN jangka panjang"
+  },
+  {
+   "artikel_id": 22343,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan OJK bank sakit sudah dinilai siang"
+  },
+  {
+   "artikel_id": 22344,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video harga emas"
+  },
+  {
+   "artikel_id": 22345,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ringkasan sesi I"
+  },
+  {
+   "artikel_id": 22315,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rebalancing indeks global di penutupan, sudah diketahui"
+  },
+  {
+   "artikel_id": 22314,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "dividen kecil IPCM"
+  },
+  {
+   "artikel_id": 22316,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penyaluran BSU, rutin"
+  },
+  {
+   "artikel_id": 22456,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "eksplorasi migas, jangka panjang"
+  },
+  {
+   "artikel_id": 22330,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 22454,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 22455,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  },
+  {
+   "artikel_id": 22458,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Angka asing hari ini belum terbit saat analisis (16.40 WIB)",
+  "berita": "IHSG rebound 2,57% dipimpin bank besar; isu politik (makar) jadi risiko",
+  "portofolio": "BBCA +6,7%, BBRI +6,3%; BBRI bagi dividen interim Rp140/saham",
+  "penutup": "Rebound setelah lima hari turun, namun arus asing belum terkonfirmasi berbalik."
+ },
+ "saringan": [
+  {
+   "kode": "TKIM",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 5,
+   "alasan": "RSI 21, 20 hari -21%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 12,8x rata-rata",
+   "harga_acuan": 4430.0,
+   "chg_pct": -5.94,
+   "vol_x": 12.82,
+   "rsi14": 21.1,
+   "atr": 223.39,
+   "nilai20": 11117680875,
+   "masuk_bawah": 4310,
+   "masuk_atas": 4430,
+   "stop_loss": 4080,
+   "tp1": 4650,
+   "tp2": 4870,
+   "lot_contoh": 2,
+   "asing": false,
+   "buka_masuk": 4380,
+   "buka_lewati": 4480,
+   "nama": "Pabrik Kertas Tjiwi Kimia Tbk",
+   "top_buy": true,
+   "peringkat": 1
+  },
+  {
+   "kode": "SMIL",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 32, 20 hari -32%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 284.0,
+   "chg_pct": -6.58,
+   "vol_x": 1.03,
+   "rsi14": 31.8,
+   "atr": 24.71,
+   "nilai20": 23111086280,
+   "masuk_bawah": 270,
+   "masuk_atas": 284,
+   "stop_loss": 244,
+   "tp1": 308,
+   "tp2": 332,
+   "lot_contoh": 25,
+   "asing": false,
+   "buka_masuk": 280,
+   "buka_lewati": 288,
+   "nama": "Sarana Mitra Luas Tbk.",
+   "peringkat": 2
+  },
+  {
+   "kode": "RATU",
+   "setup": [
+    "breakout"
+   ],
+   "skor": 3,
+   "alasan": "5 hari +54%, RSI 73; volume 8,1x rata-rata",
+   "harga_acuan": 3150.0,
+   "chg_pct": 25.0,
+   "vol_x": 8.07,
+   "rsi14": 73.3,
+   "atr": 213.82,
+   "nilai20": 29138430725,
+   "masuk_bawah": 3040,
+   "masuk_atas": 3150,
+   "stop_loss": 2820,
+   "tp1": 3360,
+   "tp2": 3570,
+   "lot_contoh": 3,
+   "asing": false,
+   "buka_masuk": 3110,
+   "buka_lewati": 3190,
+   "nama": "Raharja Energi Cepu Tbk.",
+   "peringkat": 3
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-12-14",
+  "sampai": "2026-12-18",
+  "jenis": {
+   "Top Buy": {
+    "dikirim": 4,
+    "tidak_masuk": 0,
+    "target": 1,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": -10.67,
+    "rata_berjalan_pct": -2.11
+   },
+   "Saringan rebound": {
+    "dikirim": 4,
+    "tidak_masuk": 0,
+    "target": 1,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": -10.67,
+    "rata_berjalan_pct": -2.11
+   },
+   "Saham baru 10.00": {
+    "dikirim": 3,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 3,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": -4.61,
+    "rata_berjalan_pct": null
+   },
+   "Rebound LQ45": {
+    "dikirim": 16,
+    "tidak_masuk": 2,
+    "target": 3,
+    "tp2": 0,
+    "sl": 2,
+    "waktu": 0,
+    "berjalan": 9,
+    "rata_selesai_pct": -1.57,
+    "rata_berjalan_pct": 0.89
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nJumat, 18 Des 2026 · 16.41 WIB\n\n<b>Tutup:</b> 5.191,50 (+2,57%)\n<b>Prediksi pagi:</b> naik 46% → ❌ SALAH\n     Dalam rentang: ❌ tidak · Brier 0,29\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Senin, 21 Des 2026</b>\n\n<b>Peluang naik:</b> 50% ⚖️ netral\n<b>Rentang:</b> 5.114 – 5.269\n<b>Support:</b> 5.030\n\n💬 <i>Rebound setelah lima hari turun, namun arus asing belum terkonfirmasi berbalik.</i>\n\n📊 <b>Skor per blok</b> (gabungan 0,00)\n🟢 <b>Global +1</b>\n     EIDO +0,3%, Nasdaq +4,1%, S&amp;P +3,2%, yield AS 4,97% naik\n⚪ <b>Asing 0</b>\n     Angka asing hari ini belum terbit saat analisis (16.40 WIB)\n🔴 <b>Teknikal -1</b>\n     di bawah MA20 5.273, di bawah MA50 5.279; LQ45 naik 30/turun 12\n⚪ <b>Berita 0</b>\n     IHSG rebound 2,57% dipimpin bank besar; isu politik (makar) jadi risiko\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n💼 <b>Portofolio</b>\nBBCA +6,7%, BBRI +6,3%; BBRI bagi dividen interim Rp140/saham\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 6/18 benar (perlu ≥20 hari)\n• Pagi: 12/22 = 55% ±21% (selalu naik: 36%)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (14 Des–18 Des)\n• <b>Top Buy</b>: 4 dikirim\n   ✅ 1 target · 🛑 1 SL · ⏳ 2 berjalan\n   rata selesai -10,7% · rata berjalan -2,1%\n• <b>Saringan rebound</b>: 4 dikirim\n   ✅ 1 target · 🛑 1 SL · ⏳ 2 berjalan\n   rata selesai -10,7% · rata berjalan -2,1%\n• <b>Saham baru 10.00</b>: 3 dikirim\n   ✅ 0 target · 🛑 3 SL · ⏳ 0 berjalan\n   rata selesai -4,6%\n• <b>Rebound LQ45</b>: 16 dikirim\n   ✅ 3 target · 🛑 2 SL · ⏳ 9 berjalan · ⛔ 2 tak masuk zona\n   rata selesai -1,6% · rata berjalan +0,9%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 21 Des</b> · 3 saham\n<i>Dari 148 saham likuid · IHSG di bawah MA20</i>\n\n⭐ <b>TOP BUY: TKIM</b> · Rebound ★5\n   4.430 (-5,9%) · vol 12,8x\n   Masuk 4.310–4.430 · SL 4.080\n   Buka ≤4.380 masuk awal · ≥4.480 lewati\n   TP1 4.650 · TP2 4.870 · 2 lot\n   <i>RSI 21, 20 hari -21%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 12,8x rata-rata</i>\n   <i>Rebound dengan skor tertinggi. Belum terbukti lebih unggul dari rebound lain; hasilnya dicatat terpisah di rekap sore.</i>\n\n🟢 <b>Rebound lain — rencana beli pagi</b> · 1\n<i>Dibuka turun = masuk awal · dibuka naik = lewati · datar = tunggu laporan 09.15.</i>\n\n<b>SMIL</b> · ★4 · 284 (-6,6%) · vol 1,0x\n   Masuk 270–284 · SL 244\n   Buka ≤280 masuk awal · ≥288 lewati\n   TP1 308 · TP2 332 · 25 lot\n   <i>RSI 32, 20 hari -32%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n🚀 <b>Breakout / momentum — jangan dikejar pagi</b> · 1\n<i>Kenaikan lanjutan biasanya sudah terjadi saat pembukaan. Sudah memegang: dibuka naik = momen ambil untung. Belum memegang: tidak disarankan beli pagi.</i>\n\n<b>RATU</b> · Breakout · RSI 73 · 3.150 (+25,0%) · vol 8,1x\n   Bagi yang memegang: SL 2.820 · TP1 3.360 · TP2 3.570\n   <i>5 hari +54%, RSI 73; volume 8,1x rata-rata</i>\n\n<i>Dijeda setelah kena SL: BBCA (SL 15/12), DEWA (SL 15/12), EMAS (SL 17/12), JSMR (SL 17/12), MDKA (SL 15/12), MMIX (SL 15/12), PANI (SL 18/12), PGEO (SL 16/12), PKPK (SL 16/12), PTBA (SL 17/12), UNVR (SL 14/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

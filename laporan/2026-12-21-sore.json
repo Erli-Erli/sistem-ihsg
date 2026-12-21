@@ -1,0 +1,433 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-21",
+ "sesi": "sore",
+ "waktu_run": "2026-12-21T16:41:43.715904+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-21T16:23:11.700842+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +2,9%, Nasdaq +1,9%, S&P +1,5%, yield AS 4,98% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 21 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.272, di bawah MA50 5.264; LQ45 naik 17/turun 20"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata 0,00 dari 80 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.25,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.25,
+   "peluang_naik": 0.4875,
+   "arah": "turun",
+   "rentang_bawah": 5117.1,
+   "rentang_atas": 5266.56,
+   "harga_acuan": 5191.83,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-22"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 23248,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23249,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23228,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rupiah menguat tipis sore, belum membalik tren pelemahan"
+  },
+  {
+   "artikel_id": 23128,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ringkasan penutupan, reaksi harga"
+  },
+  {
+   "artikel_id": 23229,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23250,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23129,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan laba bank, sudah tercermin"
+  },
+  {
+   "artikel_id": 23251,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rapat subsidi energi/BBM 2027, belum ada keputusan"
+  },
+  {
+   "artikel_id": 23130,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian di Hong Kong, dampak langsung kecil"
+  },
+  {
+   "artikel_id": 23252,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23253,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23254,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23255,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23131,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jadwal operasional bank, tidak relevan"
+  },
+  {
+   "artikel_id": 23256,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23132,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23257,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23133,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana IPO kecil"
+  },
+  {
+   "artikel_id": 23134,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "transaksi mata uang lokal RI-HK, dampak jangka panjang"
+  },
+  {
+   "artikel_id": 23135,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan cicilan 2027"
+  },
+  {
+   "artikel_id": 23136,
+   "url": null,
+   "target": "IHSG",
+   "skor": 1,
+   "alasan": "R&I mempertahankan rating RI BBB+, meredakan risiko penurunan peringkat"
+  },
+  {
+   "artikel_id": 23137,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 22986 (sudah dinilai)"
+  },
+  {
+   "artikel_id": 23138,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan industri asuransi"
+  },
+  {
+   "artikel_id": 23139,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video harga komoditas, dampak sektor kecil"
+  },
+  {
+   "artikel_id": 23114,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22994,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "video ulasan pasar"
+  },
+  {
+   "artikel_id": 22995,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ulasan minat asing pada bank, bukan arus nyata"
+  },
+  {
+   "artikel_id": 22996,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "net sell asing sesi I Rp246,5 M; dicatat di catatan asing, tidak dihitung ganda"
+  },
+  {
+   "artikel_id": 23115,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "private placement emiten kecil"
+  },
+  {
+   "artikel_id": 23116,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22997,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ringkasan sesi I"
+  },
+  {
+   "artikel_id": 23117,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23118,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kontrak tambang BUMA, kabar emiten tunggal"
+  },
+  {
+   "artikel_id": 22998,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22999,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ringkasan sesi I"
+  },
+  {
+   "artikel_id": 23157,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "duplikat berita rupiah dibuka"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Net asing hari penuh belum ditemukan di sumber utama saat 16.40 WIB; sesi I net sell Rp246,5 M (CNBC Indonesia)",
+  "berita": "R&I pertahankan rating RI BBB+; rupiah sedikit pulih sore",
+  "kalender": "Pekan ini bursa hanya buka Senin–Rabu (libur Natal)",
+  "penutup": "IHSG nyaris datar di 5.191 dengan transaksi tipis Rp5,51 T; indeks masih di bawah MA20 dan asing cenderung jual."
+ },
+ "saringan": [
+  {
+   "kode": "SMIL",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 29, 20 hari -35%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 266.0,
+   "chg_pct": -6.34,
+   "vol_x": 0.32,
+   "rsi14": 29.3,
+   "atr": 24.37,
+   "nilai20": 21920999800,
+   "masuk_bawah": 252,
+   "masuk_atas": 266,
+   "stop_loss": 226,
+   "tp1": 290,
+   "tp2": 314,
+   "lot_contoh": 25,
+   "asing": false,
+   "buka_masuk": 262,
+   "buka_lewati": 270,
+   "nama": "Sarana Mitra Luas Tbk.",
+   "top_buy": true,
+   "peringkat": 1
+  },
+  {
+   "kode": "RATU",
+   "setup": [
+    "breakout",
+    "momentum"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +49%, RSI 75; volume 5,1x rata-rata",
+   "harga_acuan": 3300.0,
+   "chg_pct": 4.76,
+   "vol_x": 5.06,
+   "rsi14": 75.4,
+   "atr": 225.69,
+   "nilai20": 38071395875,
+   "masuk_bawah": 3180,
+   "masuk_atas": 3300,
+   "stop_loss": 2950,
+   "tp1": 3520,
+   "tp2": 3750,
+   "lot_contoh": 2,
+   "asing": false,
+   "buka_masuk": 3260,
+   "buka_lewati": 3340,
+   "nama": "Raharja Energi Cepu Tbk.",
+   "peringkat": 2
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-12-15",
+  "sampai": "2026-12-21",
+  "jenis": {
+   "Top Buy": {
+    "dikirim": 4,
+    "tidak_masuk": 1,
+    "target": 1,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 1,
+    "berjalan": 1,
+    "rata_selesai_pct": -2.88,
+    "rata_berjalan_pct": 0.91
+   },
+   "Saringan rebound": {
+    "dikirim": 5,
+    "tidak_masuk": 1,
+    "target": 1,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 1,
+    "berjalan": 2,
+    "rata_selesai_pct": -2.88,
+    "rata_berjalan_pct": -0.28
+   },
+   "Saham baru 10.00": {
+    "dikirim": 2,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 2,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": -5.17,
+    "rata_berjalan_pct": null
+   },
+   "Rebound LQ45": {
+    "dikirim": 25,
+    "tidak_masuk": 4,
+    "target": 3,
+    "tp2": 0,
+    "sl": 2,
+    "waktu": 0,
+    "berjalan": 16,
+    "rata_selesai_pct": -1.57,
+    "rata_berjalan_pct": 0.99
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSenin, 21 Des 2026 · 16.41 WIB\n\n<b>Tutup:</b> 5.191,83 (+0,01%)\n<b>Prediksi pagi:</b> naik 47% → ❌ SALAH\n     Dalam rentang: ✅ ya · Brier 0,28\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Selasa, 22 Des 2026</b>\n\n<b>Peluang naik:</b> 49% ⚖️ netral\n<b>Rentang:</b> 5.117 – 5.267\n<b>Support:</b> 5.030\n\n💬 <i>IHSG nyaris datar di 5.191 dengan transaksi tipis Rp5,51 T; indeks masih di bawah MA20 dan asing cenderung jual.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,25)\n🟢 <b>Global +1</b>\n     EIDO +2,9%, Nasdaq +1,9%, S&amp;P +1,5%, yield AS 4,98% naik\n⚪ <b>Asing 0</b>\n     Net asing hari penuh belum ditemukan di sumber utama saat 16.40 WIB; sesi I net sell Rp246,5 M (CNBC Indonesia)\n🔴 <b>Teknikal -2</b>\n     di bawah MA20 5.272, di bawah MA50 5.264; LQ45 naik 17/turun 20\n⚪ <b>Berita 0</b>\n     R&amp;I pertahankan rating RI BBB+; rupiah sedikit pulih sore\n📅 <b>Kalender:</b> Pekan ini bursa hanya buka Senin–Rabu (libur Natal)\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 6/18 benar (perlu ≥20 hari)\n• Pagi: 12/23 = 52% ±20% (selalu naik: 38%)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (15 Des–21 Des)\n• <b>Top Buy</b>: 4 dikirim\n   ✅ 1 target · 🛑 0 SL · ⌛ 1 habis waktu · ⏳ 1 berjalan · ⛔ 1 tak masuk zona\n   rata selesai -2,9% · rata berjalan +0,9%\n• <b>Saringan rebound</b>: 5 dikirim\n   ✅ 1 target · 🛑 0 SL · ⌛ 1 habis waktu · ⏳ 2 berjalan · ⛔ 1 tak masuk zona\n   rata selesai -2,9% · rata berjalan -0,3%\n• <b>Saham baru 10.00</b>: 2 dikirim\n   ✅ 0 target · 🛑 2 SL · ⏳ 0 berjalan\n   rata selesai -5,2%\n• <b>Rebound LQ45</b>: 25 dikirim\n   ✅ 3 target · 🛑 2 SL · ⏳ 16 berjalan · ⛔ 4 tak masuk zona\n   rata selesai -1,6% · rata berjalan +1,0%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 22 Des</b> · 2 saham\n<i>Dari 144 saham likuid · IHSG di bawah MA20</i>\n\n⭐ <b>TOP BUY: SMIL</b> · Rebound ★4\n   266 (-6,3%) · vol 0,3x\n   Masuk 252–266 · SL 226\n   Buka ≤262 masuk awal · ≥270 lewati\n   TP1 290 · TP2 314 · 25 lot\n   <i>RSI 29, 20 hari -35%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n   <i>Rebound dengan skor tertinggi. Belum terbukti lebih unggul dari rebound lain; hasilnya dicatat terpisah di rekap sore.</i>\n\n🚀 <b>Breakout / momentum — jangan dikejar pagi</b> · 1\n<i>Kenaikan lanjutan biasanya sudah terjadi saat pembukaan. Sudah memegang: dibuka naik = momen ambil untung. Belum memegang: tidak disarankan beli pagi.</i>\n\n<b>RATU</b> · Breakout+Momentum · RSI 75 · 3.300 (+4,8%) · vol 5,1x\n   Bagi yang memegang: SL 2.950 · TP1 3.520 · TP2 3.750\n   <i>5 hari +49%, RSI 75; volume 5,1x rata-rata</i>\n\n<i>Dijeda setelah kena SL: BBCA (SL 15/12), DEWA (SL 15/12), EMAS (SL 17/12), JSMR (SL 17/12), MDKA (SL 15/12), MMIX (SL 15/12), PANI (SL 18/12), PGEO (SL 16/12), PKPK (SL 16/12), PTBA (SL 17/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

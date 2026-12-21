@@ -1,0 +1,401 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-21",
+ "sesi": "siang",
+ "waktu_run": "2026-12-21T12:21:47.636822+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-21T12:04:55.374180+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO +2,9%, Nasdaq +1,9%, S&P +1,5%, yield AS 4,98% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "18 Des net jual reguler Rp221 M, 3 hari net jual"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "di bawah MA20 5.273, di bawah MA50 5.279; LQ45 naik 30/turun 12"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,02 dari 46 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 22862,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22863,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kabar emiten tunggal, dampak kecil"
+  },
+  {
+   "artikel_id": 22864,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22865,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pelemahan rupiah sudah dinilai lewat artikel 22987"
+  },
+  {
+   "artikel_id": 22866,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan 22986"
+  },
+  {
+   "artikel_id": 22982,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22867,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22868,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22869,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kenaikan BI Rate ke 6,25% sudah diketahui; artikel berisi tanggapan pengamat"
+  },
+  {
+   "artikel_id": 22983,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22984,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22870,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22985,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22986,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penghapusan saham HSC dari FTSE/S&P DJI sudah diumumkan, efektif hari ini; sudah diperkirakan"
+  },
+  {
+   "artikel_id": 22962,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekap pergerakan IHSG pagi; reaksi harga, bukan kabar baru"
+  },
+  {
+   "artikel_id": 22871,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "jadwal dividen interim bank sudah diumumkan"
+  },
+  {
+   "artikel_id": 22987,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah awal pekan melemah ke Rp18.423/US$, menekan minat asing"
+  },
+  {
+   "artikel_id": 22872,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22988,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pengetatan pengawasan multifinance, dampak terbatas"
+  },
+  {
+   "artikel_id": 22963,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22873,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22874,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22875,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22989,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22876,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22990,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22991,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22877,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "bursa Asia menguat; sudah tercermin di blok global"
+  },
+  {
+   "artikel_id": 22878,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22728,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22729,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22730,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22731,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22848,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22849,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22850,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22851,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22852,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22732,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22853,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22854,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22855,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22856,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22857,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22733,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22734,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22735,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22736,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 22737,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Rupiah melemah ke Rp18.423; saham HSC keluar FTSE/S&P DJI hari ini",
+  "asing_sesi1": "Angka net asing sesi I hari ini belum ditemukan saat laporan disusun (artikel sesi I Investortrust tidak mencantumkannya). Investortrust menyebut asing net sell Rp1,35 T sepanjang pekan lalu.",
+  "sesi2": "IHSG menutup sesi I naik tipis 8,62 poin (0,17%) ke 5.200, bergerak di rentang 5.161–5.205; nilai transaksi Rp2,82 T (Investortrust). Sektor energi, industri, konsumen non-primer, keuangan, properti, dan infrastruktur menguat; material dasar, konsumen primer, teknologi, transportasi, dan kesehatan melemah. Level yang diamati di sesi II: high 5.205 dan low 5.161; MA20 5.273 masih di atas.",
+  "penutup": "IHSG bertahan tipis di atas penutupan Jumat dengan transaksi sepi, sementara rupiah melemah dan arus asing sesi I belum terkonfirmasi; indeks masih di bawah MA20."
+ },
+ "saringan": [],
+ "teks": "🕛 <b>IHSG SIANG</b>\nSenin, 21 Des 2026 · 12.21 WIB\n\n<b>Sesi I:</b> 5.192,31 (+0,02%)\n<b>Gerak sesi I:</b> 5.162 – 5.205\n<b>Prediksi pagi:</b> naik 47%, rentang 5.114–5.269\n     ✅ masih di dalam rentang\n\n🌏 <b>Asing sesi I</b>\nAngka net asing sesi I hari ini belum ditemukan saat laporan disusun (artikel sesi I Investortrust tidak mencantumkannya). Investortrust menyebut asing net sell Rp1,35 T sepanjang pekan lalu.\n\n🔭 <b>Sesi II</b>\nIHSG menutup sesi I naik tipis 8,62 poin (0,17%) ke 5.200, bergerak di rentang 5.161–5.205; nilai transaksi Rp2,82 T (Investortrust). Sektor energi, industri, konsumen non-primer, keuangan, properti, dan infrastruktur menguat; material dasar, konsumen primer, teknologi, transportasi, dan kesehatan melemah. Level yang diamati di sesi II: high 5.205 dan low 5.161; MA20 5.273 masih di atas.\n\n🎯 <b>Kandidat pagi</b>\n• <b>AMMN</b> 3.700 — ✅ zona tersentuh, aman dari SL\n• <b>ANTM</b> 2.570 — ✅ zona tersentuh, aman dari SL\n• <b>ASII</b> 5.625 — ⏳ zona belum tersentuh\n• <b>ICBP</b> 6.900 — ✅ zona tersentuh, aman dari SL\n• <b>INDF</b> 7.275 — ⏳ zona belum tersentuh\n• <b>INKP</b> 5.550 — ✅ zona tersentuh, aman dari SL\n• <b>KLBF</b> 765 — ✅ zona tersentuh, aman dari SL\n• <b>MEDC</b> 1.120 — ✅ zona tersentuh, aman dari SL\n• <b>SMGR</b> 1.390 — ✅ zona tersentuh, aman dari SL\n\n💬 <i>IHSG bertahan tipis di atas penutupan Jumat dengan transaksi sepi, sementara rupiah melemah dan arus asing sesi I belum terkonfirmasi; indeks masih di bawah MA20.</i>"
+}

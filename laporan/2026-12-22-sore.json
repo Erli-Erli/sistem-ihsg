@@ -1,0 +1,740 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-22",
+ "sesi": "sore",
+ "waktu_run": "2026-12-22T16:41:48.229696+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-22T16:23:20.370815+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": 1,
+   "keterangan": "EIDO -0,2%, Nasdaq +0,5%, S&P +0,7%, yield AS 5,01% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 22 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.269, di bawah MA50 5.249; LQ45 naik 13/turun 25"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,03 dari 80 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.25,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.25,
+   "peluang_naik": 0.4875,
+   "arah": "turun",
+   "rentang_bawah": 5114.38,
+   "rentang_atas": 5258.52,
+   "harga_acuan": 5186.45,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-23"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 23917,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laba satu bank turun, dampak terbatas"
+  },
+  {
+   "artikel_id": 24037,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ringkasan penutupan, reaksi harga"
+  },
+  {
+   "artikel_id": 24038,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23918,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "ringkasan penutupan, reaksi harga"
+  },
+  {
+   "artikel_id": 23919,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "gejolak politik Malaysia tekan ringgit dan bursa regional, risiko sentimen negatif EM"
+  },
+  {
+   "artikel_id": 24039,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 24040,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23920,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23921,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "perpanjangan masa penyehatan bank, dampak terbatas"
+  },
+  {
+   "artikel_id": 24041,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23922,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 24042,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 24043,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 24044,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 24045,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "potensi balasan China soal chip, belum terjadi"
+  },
+  {
+   "artikel_id": 23923,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "rupiah melemah ke Rp18.426/USD, tekanan bagi asing"
+  },
+  {
+   "artikel_id": 23924,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 24046,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23925,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "duplikat berita delisting"
+  },
+  {
+   "artikel_id": 23926,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23927,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "delisting emiten kecil terkait free float, dampak IHSG kecil"
+  },
+  {
+   "artikel_id": 23785,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23905,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23906,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23907,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23786,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23787,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "skema debt switch SBN 2027, sudah pernah dilakukan"
+  },
+  {
+   "artikel_id": 23908,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23909,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23910,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23911,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23912,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23913,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tarif AS untuk antrasit, ekspor RI dominan batu bara termal"
+  },
+  {
+   "artikel_id": 23914,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23788,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23789,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "data sesi I, sudah tercermin"
+  },
+  {
+   "artikel_id": 23790,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23791,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "net buy asing sesi I kecil, angka harian belum ada"
+  },
+  {
+   "artikel_id": 23792,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "skema pembelian SBN 2027, sudah diperkirakan"
+  },
+  {
+   "artikel_id": 23793,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23794,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23795,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23774,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23775,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23654,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan Malaysia (dinilai sekali)"
+  },
+  {
+   "artikel_id": 23655,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23656,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23776,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23777,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23657,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "divestasi anak usaha TLKM, dampak IHSG kecil"
+  },
+  {
+   "artikel_id": 23778,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23779,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kejadian sama dengan Malaysia (dinilai sekali)"
+  },
+  {
+   "artikel_id": 23754,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23755,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23658,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23756,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23659,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23780,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23781,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23782,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23945,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23660,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23661,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23783,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23662,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan bursa mineral, dampak jangka pendek kecil"
+  },
+  {
+   "artikel_id": 23947,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "duplikat berita bursa mineral"
+  },
+  {
+   "artikel_id": 23663,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23664,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23665,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23950,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23666,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23667,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23668,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23642,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23643,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23522,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23644,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23523,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 23645,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "harga minyak bergejolak, arah belum jelas"
+  },
+  {
+   "artikel_id": 23524,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "asing": "Data asing harian 22 Des belum terbit saat analisis",
+  "berita": "Gejolak politik Malaysia; rupiah Rp18.426/USD",
+  "penutup": "IHSG konsolidasi tipis jelang Nataru dengan sentimen regional cenderung negatif; data asing harian belum tersedia."
+ },
+ "saringan": [
+  {
+   "kode": "SMIL",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 3,
+   "alasan": "RSI 30, 20 hari -37%; IHSG lemah (rebound lebih sering berhasil)",
+   "harga_acuan": 268.0,
+   "chg_pct": 0.75,
+   "vol_x": 0.59,
+   "rsi14": 30.0,
+   "atr": 24.63,
+   "nilai20": 21206231000,
+   "masuk_bawah": 254,
+   "masuk_atas": 268,
+   "stop_loss": 228,
+   "tp1": 292,
+   "tp2": 316,
+   "lot_contoh": 25,
+   "asing": false,
+   "buka_masuk": 264,
+   "buka_lewati": 272,
+   "nama": "Sarana Mitra Luas Tbk.",
+   "top_buy": true,
+   "peringkat": 1
+  },
+  {
+   "kode": "RATU",
+   "setup": [
+    "breakout",
+    "momentum"
+   ],
+   "skor": 4,
+   "alasan": "5 hari +55%, RSI 79; volume 3,4x rata-rata",
+   "harga_acuan": 3600.0,
+   "chg_pct": 9.09,
+   "vol_x": 3.44,
+   "rsi14": 79.0,
+   "atr": 241.0,
+   "nilai20": 45938090375,
+   "masuk_bawah": 3470,
+   "masuk_atas": 3600,
+   "stop_loss": 3220,
+   "tp1": 3840,
+   "tp2": 4080,
+   "lot_contoh": 2,
+   "asing": false,
+   "buka_masuk": 3560,
+   "buka_lewati": 3640,
+   "nama": "Raharja Energi Cepu Tbk.",
+   "peringkat": 2
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-12-16",
+  "sampai": "2026-12-22",
+  "jenis": {
+   "Top Buy": {
+    "dikirim": 4,
+    "tidak_masuk": 1,
+    "target": 1,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 2,
+    "rata_selesai_pct": 5.26,
+    "rata_berjalan_pct": 0.83
+   },
+   "Saringan rebound": {
+    "dikirim": 5,
+    "tidak_masuk": 1,
+    "target": 1,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 3,
+    "rata_selesai_pct": 5.26,
+    "rata_berjalan_pct": 0.31
+   },
+   "Saham baru 10.00": {
+    "dikirim": 4,
+    "tidak_masuk": 0,
+    "target": 0,
+    "tp2": 0,
+    "sl": 3,
+    "waktu": 0,
+    "berjalan": 1,
+    "rata_selesai_pct": -4.41,
+    "rata_berjalan_pct": 0.42
+   },
+   "Rebound LQ45": {
+    "dikirim": 27,
+    "tidak_masuk": 6,
+    "target": 4,
+    "tp2": 0,
+    "sl": 3,
+    "waktu": 2,
+    "berjalan": 12,
+    "rata_selesai_pct": -1.31,
+    "rata_berjalan_pct": 0.7
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSelasa, 22 Des 2026 · 16.41 WIB\n\n<b>Tutup:</b> 5.186,45 (-0,10%)\n<b>Prediksi pagi:</b> naik 49% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,24\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Rabu, 23 Des 2026</b>\n\n<b>Peluang naik:</b> 49% ⚖️ netral\n<b>Rentang:</b> 5.114 – 5.259\n<b>Support:</b> 5.030\n\n💬 <i>IHSG konsolidasi tipis jelang Nataru dengan sentimen regional cenderung negatif; data asing harian belum tersedia.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,25)\n🟢 <b>Global +1</b>\n     EIDO -0,2%, Nasdaq +0,5%, S&amp;P +0,7%, yield AS 5,01% naik\n⚪ <b>Asing 0</b>\n     Data asing harian 22 Des belum terbit saat analisis\n🔴 <b>Teknikal -2</b>\n     di bawah MA20 5.269, di bawah MA50 5.249; LQ45 naik 13/turun 25\n⚪ <b>Berita 0</b>\n     Gejolak politik Malaysia; rupiah Rp18.426/USD\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 7/19 benar (perlu ≥20 hari)\n• Pagi: 13/24 = 54% ±20% (selalu naik: 37%)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (16 Des–22 Des)\n• <b>Top Buy</b>: 4 dikirim\n   ✅ 1 target · 🛑 0 SL · ⏳ 2 berjalan · ⛔ 1 tak masuk zona\n   rata selesai +5,3% · rata berjalan +0,8%\n• <b>Saringan rebound</b>: 5 dikirim\n   ✅ 1 target · 🛑 0 SL · ⏳ 3 berjalan · ⛔ 1 tak masuk zona\n   rata selesai +5,3% · rata berjalan +0,3%\n• <b>Saham baru 10.00</b>: 4 dikirim\n   ✅ 0 target · 🛑 3 SL · ⏳ 1 berjalan\n   rata selesai -4,4% · rata berjalan +0,4%\n• <b>Rebound LQ45</b>: 27 dikirim\n   ✅ 4 target · 🛑 3 SL · ⌛ 2 habis waktu · ⏳ 12 berjalan · ⛔ 6 tak masuk zona\n   rata selesai -1,3% · rata berjalan +0,7%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 23 Des</b> · 2 saham\n<i>Dari 141 saham likuid · IHSG di bawah MA20</i>\n\n⭐ <b>TOP BUY: SMIL</b> · Rebound ★3\n   268 (+0,8%) · vol 0,6x\n   Masuk 254–268 · SL 228\n   Buka ≤264 masuk awal · ≥272 lewati\n   TP1 292 · TP2 316 · 25 lot\n   <i>RSI 30, 20 hari -37%; IHSG lemah (rebound lebih sering berhasil)</i>\n   <i>Rebound dengan skor tertinggi. Belum terbukti lebih unggul dari rebound lain; hasilnya dicatat terpisah di rekap sore.</i>\n\n🚀 <b>Breakout / momentum — jangan dikejar pagi</b> · 1\n<i>Kenaikan lanjutan biasanya sudah terjadi saat pembukaan. Sudah memegang: dibuka naik = momen ambil untung. Belum memegang: tidak disarankan beli pagi.</i>\n\n<b>RATU</b> · Breakout+Momentum · RSI 79 · 3.600 (+9,1%) · vol 3,4x\n   Bagi yang memegang: SL 3.220 · TP1 3.840 · TP2 4.080\n   <i>5 hari +55%, RSI 79; volume 3,4x rata-rata</i>\n\n<i>Dijeda setelah kena SL: AMMN (SL 22/12), EMAS (SL 17/12), JSMR (SL 17/12), PANI (SL 18/12), PGEO (SL 16/12), PKPK (SL 16/12), PTBA (SL 17/12), SMGR (SL 22/12), TAPG (SL 22/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}

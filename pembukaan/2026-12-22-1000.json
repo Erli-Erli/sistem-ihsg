@@ -1,0 +1,77 @@
+{
+ "tanggal": "2026-12-22",
+ "jam": "1000",
+ "dibuat_at": "2026-12-22T09:57:04.193683+07:00",
+ "data_sampai": "09.50",
+ "sumber_daftar": "laporan pagi",
+ "saham_dipindai": 74,
+ "versi_aturan": "1.4",
+ "daftar": [
+  {
+   "kode": "SMIL",
+   "buka": 288.0,
+   "kini": 268.0,
+   "status": "🎯 zona & TP1 tersentuh"
+  },
+  {
+   "kode": "RATU",
+   "buka": 3340.0,
+   "kini": 3560.0,
+   "status": "🎯 zona & TP1 tersentuh"
+  },
+  {
+   "kode": "ASII",
+   "buka": 5650.0,
+   "kini": 5625.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "CPIN",
+   "buka": 2150.0,
+   "kini": 2150.0,
+   "status": "⏳ zona belum tersentuh"
+  },
+  {
+   "kode": "JPFA",
+   "buka": 1300.0,
+   "kini": 1295.0,
+   "status": "✅ zona tersentuh"
+  }
+ ],
+ "baru": [
+  {
+   "kode": "PTRO",
+   "harga_acuan": 2190.0,
+   "harga_buka": 2220.0,
+   "harga_masuk": 2340.0,
+   "chg_pct": 6.85,
+   "dari_buka_pct": 5.41,
+   "vol_x": 0.64,
+   "posisi": 0.81,
+   "masuk_bawah": 2300,
+   "masuk_atas": 2340,
+   "stop_loss": 2200,
+   "tp1": 2490,
+   "tp2": 2650,
+   "atr": 155.08,
+   "lot_contoh": 7
+  },
+  {
+   "kode": "TAPG",
+   "harga_acuan": 1670.0,
+   "harga_buka": 1680.0,
+   "harga_masuk": 1730.0,
+   "chg_pct": 3.59,
+   "dari_buka_pct": 2.98,
+   "vol_x": 0.5,
+   "posisi": 1.0,
+   "masuk_bawah": 1715,
+   "masuk_atas": 1730,
+   "stop_loss": 1680,
+   "tp1": 1775,
+   "tp2": 1825,
+   "atr": 48.39,
+   "lot_contoh": 20
+  }
+ ]
+}

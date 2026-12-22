@@ -1,0 +1,1791 @@
+{
+ "versi_format": 1,
+ "dibuat_at": "2026-12-22T12:04:37.071075+07:00",
+ "sesi": "siang",
+ "tanggal": "2026-12-22",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "peringatan": [],
+ "hari_bursa": true,
+ "tanggal_acuan": "2026-12-21",
+ "tanggal_target": "2026-12-22",
+ "ihsg": {
+  "tanggal": "2026-12-21",
+  "close": 5191.83,
+  "chg_pct": 0.01,
+  "ma20": 5272.0195,
+  "ma50": 5264.145799999999,
+  "ma200": 6257.7766,
+  "atr14": 99.63637511980271,
+  "rsi14": 45.3,
+  "lq45_naik": 17,
+  "lq45_turun": 20,
+  "support": [
+   {
+    "level": 5029.6,
+    "sumber": "low 15 Des"
+   }
+  ],
+  "bar": [
+   {
+    "tanggal": "2026-12-15",
+    "open": 5176.12,
+    "high": 5196.1,
+    "low": 5029.6,
+    "close": 5120.5,
+    "chg_pct": -0.97
+   },
+   {
+    "tanggal": "2026-12-16",
+    "open": 5106.04,
+    "high": 5122.46,
+    "low": 5057.18,
+    "close": 5076.0,
+    "chg_pct": -0.87
+   },
+   {
+    "tanggal": "2026-12-17",
+    "open": 5088.52,
+    "high": 5100.19,
+    "low": 5036.22,
+    "close": 5061.28,
+    "chg_pct": -0.29
+   },
+   {
+    "tanggal": "2026-12-18",
+    "open": 5094.38,
+    "high": 5191.5,
+    "low": 5094.38,
+    "close": 5191.5,
+    "chg_pct": 2.57
+   },
+   {
+    "tanggal": "2026-12-21",
+    "open": 5198.04,
+    "high": 5205.34,
+    "low": 5161.71,
+    "close": 5191.83,
+    "chg_pct": 0.01
+   }
+  ]
+ },
+ "global": {
+  "BZ=F": {
+   "nama": "Minyak Brent",
+   "tanggal": "2026-12-21",
+   "close": 88.78,
+   "chg": -1.38
+  },
+  "DX-Y.NYB": {
+   "nama": "Indeks dolar AS",
+   "tanggal": "2026-12-21",
+   "close": 106.182,
+   "chg": -0.1
+  },
+  "EIDO": {
+   "nama": "ETF MSCI Indonesia (AS)",
+   "tanggal": "2026-12-21",
+   "close": 10.09,
+   "chg": -0.2
+  },
+  "GC=F": {
+   "nama": "Emas",
+   "tanggal": "2026-12-21",
+   "close": 3633.6001,
+   "chg": -1.2
+  },
+  "IDR=X": {
+   "nama": "USD/IDR",
+   "tanggal": "2026-12-21",
+   "close": 18418.9004,
+   "chg": -0.05
+  },
+  "^GSPC": {
+   "nama": "S&P 500",
+   "tanggal": "2026-12-21",
+   "close": 7349.1602,
+   "chg": 0.66
+  },
+  "^IXIC": {
+   "nama": "Nasdaq",
+   "tanggal": "2026-12-21",
+   "close": 25017.2832,
+   "chg": 0.52
+  },
+  "^TNX": {
+   "nama": "Imbal hasil obligasi AS 10 tahun",
+   "tanggal": "2026-12-21",
+   "close": 5.01,
+   "chg": 0.62
+  }
+ },
+ "asing": {
+  "total_reguler": [
+   {
+    "tanggal": "2026-12-18",
+    "net": -221200000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://pusatdata.kontan.co.id/news/ihsg-melonjak-257-jadi-5191-pada-jumat-1812-meski-masih-ada-net-sell-asing"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "net": -372140000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-5-hari-berturut-turut-net-sell-asing-berlanjut-hingga-kamis-1712"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "net": -369860000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://pusatdata.kontan.co.id/news/ihsg-makin-mendekati-5000-net-sell-asing-berlanjut-hingga-rabu-1612"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "net": -106350000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-097-ke-posisi-5120-disertai-net-sell-pada-hari-ini-1512"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "net": -252790000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://pusatdata.kontan.co.id/news/ihsg-turun-5170-hari-ini-1412-masih-ada-net-buy-asing-di-saham-saham-ini"
+   },
+   {
+    "tanggal": "2026-12-04",
+    "net": 10750000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://pusatdata.kontan.co.id/news/turun-tipis-ihsg-ditutup-5410-disertai-net-buy-asing-pada-jumat-412"
+   },
+   {
+    "tanggal": "2026-12-02",
+    "net": -643760000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://www.cnbcindonesia.com/market/20261203063832-17-790655/ihsg-memerah-10-saham-ini-jadi-sasaran-jual-asing"
+   },
+   {
+    "tanggal": "2026-12-01",
+    "net": 648980000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://www.cnbcindonesia.com/market/20261202063040-17-790286/dana-asing-masuk-rp618-m-tapi-10-saham-ini-banyak-dilepas"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "net": -151910000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://www.cnbcindonesia.com/market/20261201063717-17-789885/bursa-menghijau-asing-malah-kompak-lego-10-saham-ini"
+   },
+   {
+    "tanggal": "2026-11-26",
+    "net": 93290000000.0,
+    "beli": null,
+    "jual": null,
+    "sumber": "https://www.cnbcindonesia.com/market/20261127071606-17-788913/asing-gencar-borong-10-saham-ini-kala-ihsg-menguat"
+   }
+  ],
+  "total_semua": [
+   {
+    "tanggal": "2026-12-21",
+    "net": -238130000000.0
+   },
+   {
+    "tanggal": "2026-12-18",
+    "net": -315220000000.0
+   },
+   {
+    "tanggal": "2026-12-17",
+    "net": -409000000000.0
+   },
+   {
+    "tanggal": "2026-12-16",
+    "net": -356280000000.0
+   },
+   {
+    "tanggal": "2026-12-15",
+    "net": -99590000000.0
+   },
+   {
+    "tanggal": "2026-12-14",
+    "net": -178820000000.0
+   },
+   {
+    "tanggal": "2026-12-11",
+    "net": -2850000000000.0
+   },
+   {
+    "tanggal": "2026-12-09",
+    "net": -197900000000.0
+   },
+   {
+    "tanggal": "2026-12-08",
+    "net": 39200000000.0
+   },
+   {
+    "tanggal": "2026-12-07",
+    "net": -71240000000.0
+   }
+  ],
+  "top_beli_3h": [
+   "AADI",
+   "ASII",
+   "BBCA",
+   "BBRI",
+   "TLKM"
+  ],
+  "top_jual_3h": [
+   "BBNI",
+   "BBRI",
+   "BMRI",
+   "BREN",
+   "BRIS"
+  ],
+  "per_saham_5h": [
+   {
+    "kode": "BBCA",
+    "tanggal": "2026-12-18",
+    "jenis_pasar": "semua",
+    "net": 389800000000.0,
+    "peringkat": 1
+   },
+   {
+    "kode": "BBRI",
+    "tanggal": "2026-12-18",
+    "jenis_pasar": "semua",
+    "net": 115400000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "TLKM",
+    "tanggal": "2026-12-18",
+    "jenis_pasar": "semua",
+    "net": 72300000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BMRI",
+    "tanggal": "2026-12-18",
+    "jenis_pasar": "semua",
+    "net": -75000000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BRIS",
+    "tanggal": "2026-12-18",
+    "jenis_pasar": "semua",
+    "net": -79400000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "BREN",
+    "tanggal": "2026-12-18",
+    "jenis_pasar": "semua",
+    "net": -280900000000.0,
+    "peringkat": 1
+   },
+   {
+    "kode": "ASII",
+    "tanggal": "2026-12-17",
+    "jenis_pasar": "semua",
+    "net": 32100000000.0,
+    "peringkat": 1
+   },
+   {
+    "kode": "TLKM",
+    "tanggal": "2026-12-17",
+    "jenis_pasar": "semua",
+    "net": 30200000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "AADI",
+    "tanggal": "2026-12-17",
+    "jenis_pasar": "semua",
+    "net": 18100000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BBNI",
+    "tanggal": "2026-12-17",
+    "jenis_pasar": "semua",
+    "net": -59000000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BREN",
+    "tanggal": "2026-12-17",
+    "jenis_pasar": "semua",
+    "net": -87300000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "BBRI",
+    "tanggal": "2026-12-17",
+    "jenis_pasar": "semua",
+    "net": -116700000000.0,
+    "peringkat": 1
+   },
+   {
+    "kode": "BRMS",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 30130000000.0,
+    "peringkat": 1
+   },
+   {
+    "kode": "BUMI",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 20880000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "AMMN",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 19540000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BBCA",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 17350000000.0,
+    "peringkat": 4
+   },
+   {
+    "kode": "DEWA",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 12850000000.0,
+    "peringkat": 5
+   },
+   {
+    "kode": "WIFI",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 11530000000.0,
+    "peringkat": 6
+   },
+   {
+    "kode": "TPIA",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 11430000000.0,
+    "peringkat": 7
+   },
+   {
+    "kode": "ASII",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 11170000000.0,
+    "peringkat": 8
+   },
+   {
+    "kode": "ICBP",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 10950000000.0,
+    "peringkat": 9
+   },
+   {
+    "kode": "AADI",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": 9600000000.0,
+    "peringkat": 10
+   },
+   {
+    "kode": "INCO",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -8740000000.0,
+    "peringkat": 10
+   },
+   {
+    "kode": "MTEL",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -9000000000.0,
+    "peringkat": 9
+   },
+   {
+    "kode": "RATU",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -10700000000.0,
+    "peringkat": 8
+   },
+   {
+    "kode": "GOTO",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -13450000000.0,
+    "peringkat": 7
+   },
+   {
+    "kode": "BRPT",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -24330000000.0,
+    "peringkat": 6
+   },
+   {
+    "kode": "ANTM",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -30900000000.0,
+    "peringkat": 5
+   },
+   {
+    "kode": "TLKM",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -35440000000.0,
+    "peringkat": 4
+   },
+   {
+    "kode": "BBNI",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -46110000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BREN",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -66410000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "BBRI",
+    "tanggal": "2026-12-16",
+    "jenis_pasar": "semua",
+    "net": -119750000000.0,
+    "peringkat": 1
+   },
+   {
+    "kode": "BRMS",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": 79300000000.0,
+    "peringkat": 1
+   },
+   {
+    "kode": "BBCA",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": 63400000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "BMRI",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": 37200000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "UNTR",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -10100000000.0,
+    "peringkat": 10
+   },
+   {
+    "kode": "EXCL",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -11020000000.0,
+    "peringkat": 9
+   },
+   {
+    "kode": "NCKL",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -11190000000.0,
+    "peringkat": 8
+   },
+   {
+    "kode": "BBRI",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -13320000000.0,
+    "peringkat": 7
+   },
+   {
+    "kode": "TPIA",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -14220000000.0,
+    "peringkat": 6
+   },
+   {
+    "kode": "GOTO",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -33040000000.0,
+    "peringkat": 5
+   },
+   {
+    "kode": "CPIN",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -34230000000.0,
+    "peringkat": 4
+   },
+   {
+    "kode": "BREN",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -63730000000.0,
+    "peringkat": 3
+   },
+   {
+    "kode": "BRPT",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -63910000000.0,
+    "peringkat": 2
+   },
+   {
+    "kode": "BBNI",
+    "tanggal": "2026-12-15",
+    "jenis_pasar": "semua",
+    "net": -75340000000.0,
+    "peringkat": 1
+   }
+  ]
+ },
+ "berita": [
+  {
+   "id": 23774,
+   "judul": "Dirikan Anak Usaha Baru, SAPX Perluas Bisnis Kurir dan Logistik",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/dirikan-anak-usaha-baru-sapx-perluas-bisnis-kurir-dan-logistik",
+   "published_at": "2026-12-22T04:35:00+00:00",
+   "kode_terkait": [
+    "SAPX"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23775,
+   "judul": "Ooredoo Tunda Caplok Data Center di Indonesia, Bagaimana Prospek Bisnis AI ISAT?",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/ooredoo-tunda-caplok-data-center-di-indonesia-bagaimana-prospek-bisnis-ai-isat",
+   "published_at": "2026-12-22T04:30:00+00:00",
+   "kode_terkait": [
+    "ISAT"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23654,
+   "judul": "Bursa Saham Malaysia Tertekan di Tengah Gejolak Politik",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222104720-17-796260/bursa-saham-malaysia-tertekan-di-tengah-gejolak-politik",
+   "published_at": "2026-12-22T04:05:21+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23655,
+   "judul": "WANG dan RAIN Mau IPO, Awas Ada Risiko Ini Mengintai",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222100327-17-796241/wang-dan-rain-mau-ipo-awas-ada-risiko-ini-mengintai",
+   "published_at": "2026-12-22T03:35:27+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23656,
+   "judul": "Emiten Kena Sanksi OJK Bisa Ajukan Keberatan, Ini Syarat dan Batas Waktu",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222102802-17-796254/emiten-kena-sanksi-ojk-bisa-ajukan-keberatan-ini-syarat-batas-waktu",
+   "published_at": "2026-12-22T03:31:48+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23776,
+   "judul": "OJK Minta Perbankan Perkuat Keamanan Siber Demi Jaga Layanan Transaksi saat Libur Nataru",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/banking/ojk-minta-perbankan-perkuat-keamanan-siber-demi-jaga-layanan-transaksi-saat-libur-nataru",
+   "published_at": "2026-12-22T03:30:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23777,
+   "judul": "OJK Terbitkan 4 Aturan Bursa Mineral, Berlaku 1 Januari 2027",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/ojk-terbitkan-4-aturan-bursa-mineral-berlaku-1-januari-2027",
+   "published_at": "2026-12-22T03:26:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23657,
+   "judul": "Anak Telkom (TLKM) Jual Bisnis Teknologi Ini ke Kanada, Cuan Rp304,9 M",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222095112-17-796238/anak-telkom--tlkm--jual-bisnis-teknologi-ini-ke-kanada-cuan-rp3049-m",
+   "published_at": "2026-12-22T03:20:14+00:00",
+   "kode_terkait": [
+    "TLKM"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23778,
+   "judul": "Penuhi Aturan Free Float, ECII Alihkan 119,45 Juta Saham Treasuri",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/penuhi-aturan-free-float-ecii-alihkan-11945-juta-saham-treasuri",
+   "published_at": "2026-12-22T03:18:00+00:00",
+   "kode_terkait": [
+    "ECII"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23779,
+   "judul": "Menhan Malaysia Batal Jadi Wakil PM, Anwar Ibrahim Hadapi Krisis Politik",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/menhan-malaysia-batal-jadi-wakil-pm-anwar-ibrahim-hadapi-krisis-politik",
+   "published_at": "2026-12-22T03:18:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23754,
+   "judul": "IHSG Selasa dibuka menguat 1,24 poin ke posisi 5.193",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5932145/ihsg-selasa-dibuka-menguat-124-poin-ke-posisi-5193",
+   "published_at": "2026-12-22T03:17:46+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23755,
+   "judul": "OJK rilis empat aturan pelaksanaan bursa mineral-komoditas strategis",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5932136/ojk-rilis-empat-aturan-pelaksanaan-bursa-mineral-komoditas-strategis",
+   "published_at": "2026-12-22T03:16:03+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23658,
+   "judul": "Jelang Rilis Data Inflasi AS, Gerak Mata Uang Asia Bervariasi",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222095850-17-796239/jelang-rilis-data-inflasi-as-gerak-mata-uang-asia-bervariasi",
+   "published_at": "2026-12-22T03:07:25+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23756,
+   "judul": "IHSG melemah seiring transaksi investor terbatas jelang libur Nataru",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5932127/ihsg-melemah-seiring-transaksi-investor-terbatas-jelang-libur-nataru",
+   "published_at": "2026-12-22T03:05:46+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23659,
+   "judul": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+   "published_at": "2026-12-22T03:05:01+00:00",
+   "kode_terkait": [
+    "PACK"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23780,
+   "judul": "Jaga Harga BBM atau Ruang Fiskal? Ini Dilema Ekonomi Indonesia pada 2027",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/jaga-harga-bbm-atau-ruang-fiskal-ini-dilema-ekonomi-indonesia-pada-2027",
+   "published_at": "2026-12-22T03:00:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23781,
+   "judul": "DEWA Alokasikan Capex Rp2,6 Triliun di 2027, Ekspansi ke Sektor Mineral",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/dewa-alokasikan-capex-rp26-triliun-di-2027-ekspansi-ke-sektor-mineral",
+   "published_at": "2026-12-22T02:40:00+00:00",
+   "kode_terkait": [
+    "DEWA"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23782,
+   "judul": "Kapolri Redistribusi Personel Mabes dan Polda, 9.218 Orang Dikirim ke Polres-Polsek",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/kapolri-redistribusi-personel-mabes-dan-polda-9218-orang-dikirim-ke-polres-polsek",
+   "published_at": "2026-12-22T02:36:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23660,
+   "judul": "Emiten Tommy Soeharto (HITS) Cabut Dari Bursa RI, Alasannya Terungkap",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto--hits--cabut-dari-bursa-ri-alasannya-terungkap",
+   "published_at": "2026-12-22T02:35:39+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23661,
+   "judul": "Ada BPR di Jateng Tutup, LPS Beri Pengumuman Penting Buat Nasabah",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222081012-17-796194/ada-bpr-di-jateng-tutup-lps-beri-pengumuman-penting-buat-nasabah",
+   "published_at": "2026-12-22T02:25:12+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23783,
+   "judul": "BNPB Intensifkan Operasi Modifikasi Cuaca untuk Tangani Banjir-Cuaca Ekstrem di Jatim",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/bnpb-intensifkan-operasi-modifikasi-cuaca-untuk-tangani-banjir-cuaca-ekstrem-di-jatim",
+   "published_at": "2026-12-22T02:24:00+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23662,
+   "judul": "Era Baru Bursa Mineral RI, OJK Terbitkan 4 Aturan Baru",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/era-baru-bursa-mineral-ri-ojk-terbitkan-4-aturan-baru",
+   "published_at": "2026-12-22T02:18:40+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23663,
+   "judul": "Nilai Tukar Rupiah Pagi Ini Dibuka Rp18.400 per Dolar AS",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222090413-17-796214/nilai-tukar-rupiah-pagi-ini-dibuka-rp18400-per-dolar-as",
+   "published_at": "2026-12-22T02:06:45+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23664,
+   "judul": "Awal Sesi I, IHSG Menguat 0,02% ke Level 5.193",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222085517-17-796212/awal-sesi-i-ihsg-menguat-002-ke-level-5193",
+   "published_at": "2026-12-22T02:02:27+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23665,
+   "judul": "Jala Cuan Jelang Natal, Simak 5 Saham Pilihan Hari Ini",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222081803-17-796195/jala-cuan-jelang-natal-simak-5-saham-pilihan-hari-ini",
+   "published_at": "2026-12-22T01:55:01+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23666,
+   "judul": "OJK Ingatkan Bank, Tanggung Jawab Siber Tak Bisa Dilempar ke Vendor",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222071603-17-796189/ojk-ingatkan-bank-tanggung-jawab-siber-tak-bisa-dilempar-ke-vendor",
+   "published_at": "2026-12-22T01:50:36+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23667,
+   "judul": "Saham Teknologi Masih Jadi Sorotan, Bursa Asia Bergerak Beragam",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222080134-17-796193/saham-teknologi-masih-jadi-sorotan-bursa-asia-bergerak-beragam",
+   "published_at": "2026-12-22T01:40:34+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23668,
+   "judul": "Investor Bisa Panen Cuan Dividen Akhir Tahun, Ini Daftar 8 Sahamnya",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222065239-17-796182/investor-bisa-panen-cuan-dividen-akhir-tahun-ini-daftar-8-sahamnya",
+   "published_at": "2026-12-22T01:05:25+00:00",
+   "kode_terkait": [],
+   "skor": null,
+   "alasan": null
+  },
+  {
+   "id": 23642,
+   "judul": "Huang Minta Maaf kepada Staf Nvidia, Tegaskan Dirinya Berkomitmen Penuh ke Perusahaan",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/technology/huang-minta-maaf-kepada-staf-nvidia-tegaskan-dirinya-berkomitmen-penuh-ke-perusahaan",
+   "published_at": "2026-12-22T00:41:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23643,
+   "judul": "Seruan \"DeClaude\" Meluas, Saham Anthropic Anjlok 12 Persen saat Debut di Nasdaq 100",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/technology/seruan-declaude-meluas-saham-anthropic-anjlok-12-persen-saat-debut-di-nasdaq-100",
+   "published_at": "2026-12-22T00:33:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "saham teknologi AS; tidak langsung relevan untuk IHSG"
+  },
+  {
+   "id": 23522,
+   "judul": "Ruang Gerak IHSG Sempit di Awal Pekan, Tapi Asing Borong 10 Saham Ini",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222063430-17-796179/ruang-gerak-ihsg-sempit-di-awal-pekan-tapi-asing-borong-10-saham-ini",
+   "published_at": "2026-12-22T00:20:28+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": 0,
+   "alasan": "rekap beli asing per saham; data lalu"
+  },
+  {
+   "id": 23644,
+   "judul": "Pertama Kali Pohon Natal Hiasi Istana, Seskab: Tidak Kalah dengan White House",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/pertama-kali-pohon-natal-hiasi-istana-seskab-tidak-kalah-dengan-white-house",
+   "published_at": "2026-12-22T00:14:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23523,
+   "judul": "Dana Asing Keluar Rp238 M di Awal Pekan, Asing Lepas 10 Saham Ini",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222062438-17-796178/dana-asing-keluar-rp238-m-di-awal-pekan-asing-lepas-10-saham-ini",
+   "published_at": "2026-12-22T00:10:01+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": 0,
+   "alasan": "rekap net sell asing Senin Rp238 M; data lalu, tercermin di blok asing"
+  },
+  {
+   "id": 23645,
+   "judul": "Harga Minyak Bergejolak, Potensi Surplus Pasokan Berhadapan dengan Konflik Timur Tengah",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/harga-minyak-bergejolak-potensi-surplus-pasokan-berhadapan-dengan-konflik-timur-tengah",
+   "published_at": "2026-12-21T23:48:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "harga minyak bergejolak tanpa arah jelas; netral untuk IHSG"
+  },
+  {
+   "id": 23524,
+   "judul": "Mau IPO, Macbramindo (WANG) Tawarkan Harga Rp350-Rp380 per Saham",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261222061111-17-796173/mau-ipo-macbramindo--wang--tawarkan-harga-rp350-rp380-per-saham",
+   "published_at": "2026-12-21T23:45:11+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23646,
+   "judul": "Harga Emas Tertekan Imbal Hasil US Treasury, Pasar Waspadai Suku Bunga The Fed",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/harga-emas-tertekan-imbal-hasil-us-treasury-pasar-waspadai-suku-bunga-the-fed",
+   "published_at": "2026-12-21T23:38:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "emas tertekan imbal hasil UST; dampak terbatas pada IHSG"
+  },
+  {
+   "id": 23647,
+   "judul": "Adopsi 5G Bisa Dongkrak Tarif Paket Internet, Emiten Mana Paling Diuntungkan?",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/adopsi-5g-bisa-dongkrak-tarif-paket-internet-emiten-mana-paling-diuntungkan",
+   "published_at": "2026-12-21T23:29:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23525,
+   "judul": "Dicoret dari Indeks FTSE Russell, Begini Nasib 14 Saham RI",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221225830-17-796166/dicoret-dari-indeks-ftse-russell-begini-nasib-14-saham-ri",
+   "published_at": "2026-12-21T23:20:31+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "penghapusan 14 saham dari FTSE sudah diumumkan, efektif kemarin; sudah diperkirakan"
+  },
+  {
+   "id": 23648,
+   "judul": "Telkomsigma Tuntaskan Divestasi Saham Collega Senilai Rp305 Miliar",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/telkomsigma-tuntaskan-divestasi-saham-collega-senilai-rp305-miliar",
+   "published_at": "2026-12-21T23:00:00+00:00",
+   "kode_terkait": [
+    "TLKM"
+   ],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23649,
+   "judul": "Defisit APBN 2026 Diproyeksi 2,85 Persen PDB, Peringkat RI Bertahan di BBB+",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/defisit-apbn-2026-diproyeksi-285-persen-pdb-peringkat-ri-bertahan-di-bbb",
+   "published_at": "2026-12-21T22:52:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "proyeksi defisit APBN 2,85% PDB dan rating BBB+ bertahan; sesuai perkiraan"
+  },
+  {
+   "id": 23650,
+   "judul": "Pemerintah Targetkan Investasi KEK 2027 Lebih Tinggi, Ekspansi Lahan Jadi Andalan",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/pemerintah-targetkan-investasi-kek-2027-lebih-tinggi-ekspansi-lahan-jadi-andalan",
+   "published_at": "2026-12-21T21:00:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23651,
+   "judul": "5 Destinasi Wisata Menarik di Semarang, Naik Kereta Bersejarah dan Berburu Barang Antik",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/ecotainment/5-destinasi-wisata-menarik-di-semarang-naik-kereta-bersejarah-dan-berburu-barang-antik",
+   "published_at": "2026-12-21T20:00:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23510,
+   "judul": "10 Pasar Natal di Eropa yang Unik dan Menarik untuk Dikunjungi",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/ecotainment/10-pasar-natal-di-eropa-yang-unik-dan-menarik-untuk-dikunjungi",
+   "published_at": "2026-12-21T18:00:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23511,
+   "judul": "Bulog Targetkan Laba Rp3,2 Triliun, Ekuitas Naik Jadi Rp12 Triliun",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/bulog-targetkan-laba-rp32-triliun-ekuitas-naik-jadi-rp12-triliun",
+   "published_at": "2026-12-21T17:25:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23512,
+   "judul": "Bulog Serap 4,35 Juta Ton Beras hingga Desember 2026, Lampaui Target Pemerintah",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/bulog-serap-435-juta-ton-beras-hingga-desember-2026-lampaui-target-pemerintah",
+   "published_at": "2026-12-21T16:30:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23513,
+   "judul": "ITMA Menang Tender PLTMG Rp315,3 Miliar, Durasi Kontrak 10 Tahun",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/itma-menang-tender-pltmg-rp3153-miliar-durasi-kontrak-10-tahun",
+   "published_at": "2026-12-21T16:00:00+00:00",
+   "kode_terkait": [
+    "ITMA"
+   ],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23514,
+   "judul": "Jelang Nataru, Pemerintah Pastikan Stok Pangan Aman, Harga Cabai Merah Naik",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/jelang-nataru-pemerintah-pastikan-stok-pangan-aman-harga-cabai-merah-naik",
+   "published_at": "2026-12-21T15:45:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23515,
+   "judul": "57 Persen Ibu di Indonesia Alami Baby Blues, Dukungan Keluarga Dibutuhkan",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/57-persen-ibu-di-indonesia-alami-baby-blues-dukungan-keluarga-dibutuhkan",
+   "published_at": "2026-12-21T14:55:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23516,
+   "judul": "IHSG Naik 0,01 Persen ke Level 5.191, Transaksi Bursa Capai Rp7,23 Triliun",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/market-news/ihsg-naik-001-persen-ke-level-5191-transaksi-bursa-capai-rp723-triliun",
+   "published_at": "2026-12-21T14:38:00+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23517,
+   "judul": "H-5 Natal 2026, Arus Kendaraan di Gerbang Tol Arah Merak dan Bandung Mulai Ramai",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/h-5-natal-2026-arus-kendaraan-di-gerbang-tol-arah-merak-dan-bandung-mulai-ramai",
+   "published_at": "2026-12-21T13:48:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23518,
+   "judul": "Sarinah Siapkan Perayaan Natal Bernuansa Papua, Malam Tahun Baru Diisi Souljah hingga Wijaya 80",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/ecotainment/sarinah-siapkan-perayaan-natal-bernuansa-papua-malam-tahun-baru-diisi-souljah-hingga-wijaya-80",
+   "published_at": "2026-12-21T13:39:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23519,
+   "judul": "Gelar Rapat Terbatas, Prabowo Bahas Stabilitas dan Kesiapan Hadapi Dinamika Ekonomi 2027",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/gelar-rapat-terbatas-prabowo-bahas-stabilitas-dan-kesiapan-hadapi-dinamika-ekonomi-2027",
+   "published_at": "2026-12-21T13:19:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23390,
+   "judul": "Libur Akhir Tahun, OJK Minta Bank Perkuat Benteng Siber",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221200038-17-796143/libur-akhir-tahun-ojk-minta-bank-perkuat-benteng-siber",
+   "published_at": "2026-12-21T13:06:26+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23391,
+   "judul": "Ramalan 2027! Siaga Utang Meledak, Pecah Rekor Rp 405 Kuadriliun",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221170603-17-796094/ramalan-2027-siaga-utang-meledak-pecah-rekor-rp-405-kuadriliun",
+   "published_at": "2026-12-21T12:40:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23380,
+   "judul": "Pajak Ekonomi Digital Capai Rp61,84 Triliun, Setoran PMSE Rp47,46 Triliun",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/pajak-ekonomi-digital-capai-rp6184-triliun-setoran-pmse-rp4746-triliun",
+   "published_at": "2026-12-21T12:20:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23381,
+   "judul": "127 Juta Orang Diprediksi Bepergian saat Nataru 2026, InJourney Bersiap Hadapi Lonjakan",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/127-juta-orang-diprediksi-bepergian-saat-nataru-2026-injourney-bersiap-hadapi-lonjakan",
+   "published_at": "2026-12-21T12:15:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23382,
+   "judul": "BTN Siapkan Uang Tunai Rp19,04 Triliun untuk Kebutuhan Nataru 2026/2027",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/banking/btn-siapkan-uang-tunai-rp1904-triliun-untuk-kebutuhan-nataru-20262027",
+   "published_at": "2026-12-21T12:00:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23383,
+   "judul": "Paspampres Punya Dua Satuan Baru: Grup E dan Batalyon Zeni, Apa Tugasnya?",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/paspampres-punya-dua-satuan-baru-grup-e-dan-batalyon-zeni-apa-tugasnya",
+   "published_at": "2026-12-21T11:57:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23260,
+   "judul": "Ada Aturan Baru OJK, Laporan Keuangan Emiten Bakal Lebih Transparan",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221183806-17-796139/ada-aturan-baru-ojk-laporan-keuangan-emiten-bakal-lebih-transparan",
+   "published_at": "2026-12-21T11:48:07+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23384,
+   "judul": "Pesawat Trigana Air Tergelincir di Bandara Kepi Papua Selatan, Begini Kondisinya",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/pesawat-trigana-air-tergelincir-di-bandara-kepi-papua-selatan-begini-kondisinya",
+   "published_at": "2026-12-21T11:38:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23385,
+   "judul": "Investasi KEK Capai Rp382,2 Triliun, Serap 333 Ribu Tenaga Kerja",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/investasi-kek-capai-rp3822-triliun-serap-333-ribu-tenaga-kerja",
+   "published_at": "2026-12-21T11:36:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23386,
+   "judul": "BPBD DKI Jakarta Peringatkan Angin Kencang Bakal Landa Wilayah Kepulauan Seribu",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/bpbd-dki-jakarta-peringatkan-angin-kencang-bakal-landa-wilayah-kepulauan-seribu",
+   "published_at": "2026-12-21T11:33:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23387,
+   "judul": "Penumpang Whoosh Diprediksi Naik 20 Persen Selama Nataru",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/penumpang-whoosh-diprediksi-naik-20-persen-selama-nataru",
+   "published_at": "2026-12-21T11:33:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23388,
+   "judul": "Wakil PM Malaysia Mengundurkan Diri, Diganti Menhan",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/wakil-pm-malaysia-mengundurkan-diri-diganti-menhan",
+   "published_at": "2026-12-21T11:27:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23261,
+   "judul": "Trem Bali Beroperasi 2030, Bandara Ngurah Rai-Canggu 40 Menit",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221172219-17-796118/trem-bali-beroperasi-2030-bandara-ngurah-rai-canggu-40-menit",
+   "published_at": "2026-12-21T11:05:44+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23389,
+   "judul": "Kendaraan Keluar Jakarta via Gerbang Tol Naik 213 Persen Jelang Natal 2026",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/kendaraan-keluar-jakarta-via-gerbang-tol-naik-213-persen-jelang-natal-2026",
+   "published_at": "2026-12-21T10:48:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23262,
+   "judul": "OJK Terbitkan Aturan Baru Pelaporan Kripto, Dilarang Manipulasi Data!",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221171235-17-796117/ojk-terbitkan-aturan-baru-pelaporan-kripto-dilarang-manipulasi-data",
+   "published_at": "2026-12-21T10:23:32+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23263,
+   "judul": "Jumlah ATM Dan Kantor Cabang Turun Terus, Bagaimana Nasib Uang Tunai?",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221165835-17-796089/jumlah-atm-dan-kantor-cabang-turun-terus-bagaimana-nasib-uang-tunai",
+   "published_at": "2026-12-21T10:03:50+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23360,
+   "judul": "IHSG ditutup menguat ikuti bursa Asia dipicu pulihnya sektor teknologi",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5930978/ihsg-ditutup-menguat-ikuti-bursa-asia-dipicu-pulihnya-sektor-teknologi",
+   "published_at": "2026-12-21T09:48:08+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23264,
+   "judul": "Manipulasi Saham Mengintai, BEI Siapkan Peringatan Dini",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221162244-17-796062/manipulasi-saham-mengintai-bei-siapkan-peringatan-dini",
+   "published_at": "2026-12-21T09:32:45+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23265,
+   "judul": "Bos Danantara Minta Bank Mandiri Inovatif, Tak Terlena di Comfort Zone",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221162249-17-796063/bos-danantara-minta-bank-mandiri-inovatif-tak-terlena-di-comfort-zone",
+   "published_at": "2026-12-21T09:28:25+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23361,
+   "judul": "Asuransi Rama segera IPO bidik Rp175,5 miliar untuk ekspansi bisnis",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5930927/asuransi-rama-segera-ipo-bidik-rp1755-miliar-untuk-ekspansi-bisnis",
+   "published_at": "2026-12-21T09:26:15+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23248,
+   "judul": "PLN Siagakan 5.500 SPKLU Layani 34 Ribu Mobil Listrik saat Nataru",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/economics/pln-siagakan-5500-spklu-layani-34-ribu-mobil-listrik-saat-nataru",
+   "published_at": "2026-12-21T09:17:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23249,
+   "judul": "Kemenhub Catat 1,25 Juta Penumpang Angkutan Umum Berangkat H-5 Natal",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/kemenhub-catat-125-juta-penumpang-angkutan-umum-berangkat-h-5-natal",
+   "published_at": "2026-12-21T09:09:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23228,
+   "judul": "Rupiah menguat seiring respons positif atas terbitnya rincian APBN",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5930876/rupiah-menguat-seiring-respons-positif-atas-terbitnya-rincian-apbn",
+   "published_at": "2026-12-21T09:08:30+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "rupiah menguat tipis sore, belum membalik tren pelemahan"
+  },
+  {
+   "id": 23128,
+   "judul": "IHSG Ditutup Menguat Tipis 0,01% ke Level 5.191,83",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221155355-17-796053/ihsg-ditutup-menguat-tipis-001-ke-level-519183",
+   "published_at": "2026-12-21T09:03:38+00:00",
+   "kode_terkait": [
+    "IHSG"
+   ],
+   "skor": 0,
+   "alasan": "ringkasan penutupan, reaksi harga"
+  },
+  {
+   "id": 23229,
+   "judul": "Pemkab Lombok Timur dukung pengembangan gastronomi",
+   "sumber": "Antara Bursa",
+   "url": "https://www.antaranews.com/berita/5930843/pemkab-lombok-timur-dukung-pengembangan-gastronomi",
+   "published_at": "2026-12-21T08:58:53+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23398,
+   "judul": "BTN Siapkan KPR untuk Pekerja Migran, Bunga Subsidi Cuma 5%",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221204825-17-796156/btn-siapkan-kpr-untuk-pekerja-migran-bunga-subsidi-cuma-5",
+   "published_at": "2026-12-21T08:57:40+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23250,
+   "judul": "Ada Potensi Bencana Hidrometeorologi di Sejumlah Daerah, Tito Larang Kepala Daerah ke Luar Negeri",
+   "sumber": "IDX Channel",
+   "url": "https://www.idxchannel.com/news/ada-potensi-bencana-hidrometeorologi-di-sejumlah-daerah-tito-larang-kepala-daerah-ke-luar-negeri",
+   "published_at": "2026-12-21T08:56:00+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "id": 23129,
+   "judul": "Adu Laba Bank Jumbo RI November 2026, Siapa Paling Cuan?",
+   "sumber": "CNBC Indonesia Market",
+   "url": "https://www.cnbcindonesia.com/market/20261221144635-17-796013/adu-laba-bank-jumbo-ri-november-2026-siapa-paling-cuan",
+   "published_at": "2026-12-21T08:50:35+00:00",
+   "kode_terkait": [],
+   "skor": 0,
+   "alasan": "ulasan laba bank, sudah tercermin"
+  }
+ ],
+ "peristiwa_7h": [],
+ "peristiwa_tinggi_24j": [],
+ "skor_otomatis": {
+  "global": {
+   "skor": 1,
+   "keterangan": "EIDO -0,2%, Nasdaq +0,5%, S&P +0,7%, yield AS 5,01% naik"
+  },
+  "teknikal": {
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.272, di bawah MA50 5.264; LQ45 naik 17/turun 20"
+  },
+  "asing": {
+   "skor": 0,
+   "keterangan": "data asing 21 Des belum ada",
+   "catatan": "dihitung ulang di susun_laporan bila Claude menambah data asing"
+  }
+ },
+ "portofolio": [
+  {
+   "kode": "BBCA",
+   "tanggal": "2026-12-21",
+   "close": 5975.0,
+   "chg_pct": 0,
+   "ma20": 5920.0,
+   "ma50": 5559.6,
+   "ma200": 6120.525,
+   "rsi14": 55.7,
+   "atr14": 182.8760770369076,
+   "support": [
+    {
+     "level": 5600.0,
+     "sumber": "low 15 Des"
+    },
+    {
+     "level": 5559.6,
+     "sumber": "MA50"
+    }
+   ],
+   "asing_net_5h": 470550000000.0
+  },
+  {
+   "kode": "BBRI",
+   "tanggal": "2026-12-21",
+   "close": 3000.0,
+   "chg_pct": -1.32,
+   "ma20": 3019.5,
+   "ma50": 2947.0,
+   "ma200": 3111.15,
+   "rsi14": 51.0,
+   "atr14": 86.67867118963474,
+   "support": [
+    {
+     "level": 2947.0,
+     "sumber": "MA50"
+    },
+    {
+     "level": 2790.0,
+     "sumber": "low 15 Des"
+    }
+   ],
+   "asing_net_5h": -134370000000.0
+  },
+  {
+   "kode": "BRIS",
+   "tanggal": "2026-12-21",
+   "close": 1100.0,
+   "chg_pct": 2.33,
+   "ma20": 1136.25,
+   "ma50": 1124.4,
+   "ma200": 1666.25,
+   "rsi14": 44.8,
+   "atr14": 45.48605032993721,
+   "support": [
+    {
+     "level": 1045.0,
+     "sumber": "low 17 Des"
+    }
+   ],
+   "asing_net_5h": -79400000000.0
+  }
+ ],
+ "daftar_pantau": [
+  {
+   "kode": "TLKM",
+   "tanggal": "2026-12-21",
+   "close": 2170.0,
+   "chg_pct": -1.36,
+   "ma20": 2104.0,
+   "ma50": 2087.7,
+   "ma200": 2602.075,
+   "rsi14": 54.7,
+   "atr14": 73.50011608780592,
+   "support": [
+    {
+     "level": 2087.7,
+     "sumber": "MA50"
+    },
+    {
+     "level": 2060.0,
+     "sumber": "low 11 Des"
+    }
+   ],
+   "asing_net_5h": 67060000000.0
+  },
+  {
+   "kode": "MDKA",
+   "tanggal": "2026-12-21",
+   "close": 1815.0,
+   "chg_pct": -2.94,
+   "ma20": 1923.25,
+   "ma50": 2031.9,
+   "ma200": 2726.525,
+   "rsi14": 39.0,
+   "atr14": 98.84505084085212,
+   "support": [
+    {
+     "level": 1805.0,
+     "sumber": "low 16 Des"
+    },
+    {
+     "level": 1740.0,
+     "sumber": "low20 25 Nov"
+    }
+   ],
+   "asing_net_5h": null
+  },
+  {
+   "kode": "ASII",
+   "tanggal": "2026-12-21",
+   "close": 5650.0,
+   "chg_pct": 0.89,
+   "ma20": 5635.0,
+   "ma50": 5223.3,
+   "ma200": 5291.825,
+   "rsi14": 56.6,
+   "atr14": 161.30175981384662,
+   "support": [
+    {
+     "level": 5450.0,
+     "sumber": "low 16 Des"
+    },
+    {
+     "level": 5325.0,
+     "sumber": "low20 24 Nov"
+    }
+   ],
+   "asing_net_5h": 43270000000.0
+  },
+  {
+   "kode": "BMRI",
+   "tanggal": "2026-12-21",
+   "close": 3950.0,
+   "chg_pct": 1.54,
+   "ma20": 3943.0,
+   "ma50": 3847.8,
+   "ma200": 4229.125,
+   "rsi14": 54.1,
+   "atr14": 94.02530550933426,
+   "support": [
+    {
+     "level": 3847.8,
+     "sumber": "MA50"
+    },
+    {
+     "level": 3700.0,
+     "sumber": "low 15 Des"
+    }
+   ],
+   "asing_net_5h": -37800000000.0
+  },
+  {
+   "kode": "AADI",
+   "tanggal": "2026-12-21",
+   "close": 9150.0,
+   "chg_pct": -1.08,
+   "ma20": 9712.5,
+   "ma50": 10295.5,
+   "ma200": 9955.5,
+   "rsi14": 38.8,
+   "atr14": 330.77219745999224,
+   "support": [
+    {
+     "level": 8800.0,
+     "sumber": "low 15 Des"
+    }
+   ],
+   "asing_net_5h": 27700000000.0
+  },
+  {
+   "kode": "AMMN",
+   "tanggal": "2026-12-21",
+   "close": 3680.0,
+   "chg_pct": -1.87,
+   "ma20": 3589.0,
+   "ma50": 3648.0,
+   "ma200": 4280.5,
+   "rsi14": 51.9,
+   "atr14": 158.39106433060567,
+   "support": [
+    {
+     "level": 3648.0,
+     "sumber": "MA50"
+    },
+    {
+     "level": 3540.0,
+     "sumber": "low 16 Des"
+    }
+   ],
+   "asing_net_5h": 19540000000.0
+  },
+  {
+   "kode": "DEWA",
+   "tanggal": "2026-12-21",
+   "close": 238.0,
+   "chg_pct": 0,
+   "ma20": 255.6,
+   "ma50": 251.48,
+   "ma200": 376.46,
+   "rsi14": 42.7,
+   "atr14": 16.165430447429866,
+   "support": [
+    {
+     "level": 230.0,
+     "sumber": "low 16 Des"
+    }
+   ],
+   "asing_net_5h": 12850000000.0
+  }
+ ],
+ "jeda_sl": {
+  "BBCA": "SL 15/12",
+  "DEWA": "SL 15/12",
+  "EMAS": "SL 17/12",
+  "JSMR": "SL 17/12",
+  "MDKA": "SL 15/12",
+  "MMIX": "SL 15/12",
+  "PANI": "SL 18/12",
+  "PGEO": "SL 16/12",
+  "PKPK": "SL 16/12",
+  "PTBA": "SL 17/12"
+ },
+ "prediksi_pagi": [
+  {
+   "prediksi_id": 61,
+   "run_id": 91,
+   "target": "IHSG",
+   "horizon": "penutupan_hari_ini",
+   "tanggal_target": "2026-12-22",
+   "arah": "turun",
+   "peluang_naik": 0.4875,
+   "rentang_bawah": 5117.1,
+   "rentang_atas": 5266.56,
+   "harga_acuan": 5191.83,
+   "volatilitas_tinggi": false,
+   "harga_aktual": null,
+   "arah_benar": null,
+   "dalam_rentang": null,
+   "skor_brier": null
+  }
+ ],
+ "kandidat_hari_ini": [
+  {
+   "kandidat_id": 497,
+   "run_id": 91,
+   "tanggal": "2026-12-22",
+   "kode": "ASII",
+   "tier": 3,
+   "poin_kriteria": 3,
+   "kriteria": [
+    "tren",
+    "pantulan",
+    "asing"
+   ],
+   "harga_acuan": 5650.0,
+   "support": 5450.0,
+   "sumber_support": "low 16 Des",
+   "masuk_bawah": 5450.0,
+   "masuk_atas": 5525.0,
+   "stop_loss": 5350.0,
+   "tp1": 5625.0,
+   "tp2": 5900.0,
+   "atr": 161.3,
+   "lot_contoh": 5,
+   "label": "pantau saja; sudah telat, jangan dikejar"
+  },
+  {
+   "kandidat_id": 498,
+   "run_id": 91,
+   "tanggal": "2026-12-22",
+   "kode": "CPIN",
+   "tier": 3,
+   "poin_kriteria": 3,
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 2150.0,
+   "support": 2080.0,
+   "sumber_support": "low 18 Des",
+   "masuk_bawah": 2080.0,
+   "masuk_atas": 2110.0,
+   "stop_loss": 2040.0,
+   "tp1": 2210.0,
+   "tp2": 2280.0,
+   "atr": 73.36,
+   "lot_contoh": 14,
+   "label": "pantau saja"
+  },
+  {
+   "kandidat_id": 499,
+   "run_id": 91,
+   "tanggal": "2026-12-22",
+   "kode": "JPFA",
+   "tier": 3,
+   "poin_kriteria": 3,
+   "kriteria": [
+    "jenuh_jual",
+    "pantulan",
+    "dekat_support"
+   ],
+   "harga_acuan": 1300.0,
+   "support": 1270.0,
+   "sumber_support": "low 21 Des",
+   "masuk_bawah": 1270.0,
+   "masuk_atas": 1290.0,
+   "stop_loss": 1245.0,
+   "tp1": 1355.0,
+   "tp2": 1400.0,
+   "atr": 45.94,
+   "lot_contoh": 22,
+   "label": "pantau saja"
+  }
+ ],
+ "saringan_hari_ini": [],
+ "intraday": {
+  "^JKSE": {
+   "waktu": "2026-12-22T11:50:00+07:00",
+   "harga": 5168.59521484375,
+   "high": 5198.1591796875,
+   "low": 5148.05810546875,
+   "open": 5193.07177734375
+  },
+  "ASII.JK": {
+   "waktu": "2026-12-22T11:50:00+07:00",
+   "harga": 5600.0,
+   "high": 5650.0,
+   "low": 5575.0,
+   "open": 5650.0
+  },
+  "CPIN.JK": {
+   "waktu": "2026-12-22T11:50:00+07:00",
+   "harga": 2150.0,
+   "high": 2160.0,
+   "low": 2130.0,
+   "open": 2150.0
+  },
+  "JPFA.JK": {
+   "waktu": "2026-12-22T11:50:00+07:00",
+   "harga": 1295.0,
+   "high": 1300.0,
+   "low": 1285.0,
+   "open": 1300.0
+  },
+  "BBCA.JK": {
+   "waktu": "2026-12-22T11:50:00+07:00",
+   "harga": 5950.0,
+   "high": 5975.0,
+   "low": 5875.0,
+   "open": 5975.0
+  },
+  "BBRI.JK": {
+   "waktu": "2026-12-22T11:50:00+07:00",
+   "harga": 2980.0,
+   "high": 3000.0,
+   "low": 2950.0,
+   "open": 2990.0
+  },
+  "BRIS.JK": {
+   "waktu": "2026-12-22T11:50:00+07:00",
+   "harga": 1065.0,
+   "high": 1105.0,
+   "low": 1065.0,
+   "open": 1100.0
+  }
+ }
+}

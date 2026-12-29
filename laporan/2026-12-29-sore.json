@@ -1,0 +1,551 @@
+{
+ "versi_format": 1,
+ "tanggal": "2026-12-29",
+ "sesi": "sore",
+ "waktu_run": "2026-12-29T16:41:59.586716+07:00",
+ "versi_aturan": "1.4",
+ "versi_instruksi": "1.2",
+ "data_asof": "2026-12-29T16:23:22.633266+07:00",
+ "skor_blok": [
+  {
+   "blok": "global",
+   "target": "IHSG",
+   "skor": -1,
+   "keterangan": "EIDO -0,8%, Nasdaq -0,4%, S&P -0,2%, yield AS 5,04% naik"
+  },
+  {
+   "blok": "asing",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "data asing 29 Des belum ada"
+  },
+  {
+   "blok": "teknikal",
+   "target": "IHSG",
+   "skor": -2,
+   "keterangan": "di bawah MA20 5.255, di bawah MA50 5.219; LQ45 naik 12/turun 28"
+  },
+  {
+   "blok": "berita",
+   "target": "IHSG",
+   "skor": 0,
+   "keterangan": "rata-rata -0,06 dari 80 berita"
+  },
+  {
+   "blok": "kalender",
+   "target": "IHSG",
+   "skor": null,
+   "keterangan": null
+  },
+  {
+   "blok": "gabungan",
+   "target": "IHSG",
+   "skor": -0.75,
+   "keterangan": null
+  }
+ ],
+ "prediksi": [
+  {
+   "gabungan": -0.75,
+   "peluang_naik": 0.4625,
+   "arah": "turun",
+   "rentang_bawah": 5052.2,
+   "rentang_atas": 5189.0,
+   "harga_acuan": 5120.6,
+   "volatilitas_tinggi": false,
+   "target": "IHSG",
+   "horizon": "penutupan_besok",
+   "tanggal_target": "2026-12-30"
+  }
+ ],
+ "kandidat": [],
+ "skor_berita": [
+  {
+   "artikel_id": 27831,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "respons BTN atas ancaman siber, belum ada insiden besar"
+  },
+  {
+   "artikel_id": 27951,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27832,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tantangan bank akhir tahun, bersifat umum"
+  },
+  {
+   "artikel_id": 27833,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan penutupan, reaksi harga yang sudah terjadi"
+  },
+  {
+   "artikel_id": 27834,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "keluhan nasabah, tidak spesifik dan dampak kecil"
+  },
+  {
+   "artikel_id": 27835,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rekap tahunan MSCI, sudah diketahui"
+  },
+  {
+   "artikel_id": 27952,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27953,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27836,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "retorika Trump soal The Fed, dampak tidak langsung"
+  },
+  {
+   "artikel_id": 27955,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27954,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27956,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pelemahan rupiah sudah dinilai di sesi siang (27692)"
+  },
+  {
+   "artikel_id": 27837,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "reaksi harga yang sudah terjadi"
+  },
+  {
+   "artikel_id": 27838,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "empat indeks global keluarkan saham RI, tekanan aliran dana pasif"
+  },
+  {
+   "artikel_id": 27957,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27958,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "peluang kenaikan bunga The Fed Januari 2027 naik ke 89%, tekan pasar berkembang"
+  },
+  {
+   "artikel_id": 27839,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27959,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27960,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27840,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27931,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan internal BEI, dampak pasar kecil"
+  },
+  {
+   "artikel_id": 27841,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27842,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pelemahan rupiah, kejadian sama dengan 27692"
+  },
+  {
+   "artikel_id": 27819,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aksi korporasi emiten kecil"
+  },
+  {
+   "artikel_id": 27820,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penanganan ancaman siber, belum ada dampak langsung"
+  },
+  {
+   "artikel_id": 27699,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "PMK 95/2026 tambang sudah dinilai pagi (27300)"
+  },
+  {
+   "artikel_id": 27700,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "prospek emiten MIND ID, bersifat opini"
+  },
+  {
+   "artikel_id": 27701,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "pergantian pengurus Danantara sudah dinilai siang (27572)"
+  },
+  {
+   "artikel_id": 27821,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "proyeksi analis 2027, bukan kabar baru"
+  },
+  {
+   "artikel_id": 27822,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "rencana harga Pertalite 2027, belum diputuskan"
+  },
+  {
+   "artikel_id": 27823,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27824,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "kebijakan AS terhadap China, dampak tidak langsung"
+  },
+  {
+   "artikel_id": 27702,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "aturan OJK produk terstruktur, dampak jangka panjang"
+  },
+  {
+   "artikel_id": 27825,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27826,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "subsidi energi APBN 2027 sudah ditetapkan"
+  },
+  {
+   "artikel_id": 27827,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27828,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "analisis dampak konflik AS-Kuba, kejadian sudah dinilai (27668)"
+  },
+  {
+   "artikel_id": 27703,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27704,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "arus asing sesi I, reaksi yang sudah terjadi"
+  },
+  {
+   "artikel_id": 27705,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan sesi I, reaksi yang sudah terjadi"
+  },
+  {
+   "artikel_id": 27706,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "penegakan hukum pasar modal, positif tata kelola tetapi dampak terbatas"
+  },
+  {
+   "artikel_id": 27707,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "regulasi kripto, tidak relevan langsung"
+  },
+  {
+   "artikel_id": 27708,
+   "url": null,
+   "target": "IHSG",
+   "skor": -1,
+   "alasan": "proyeksi BI Rate naik ke 6,5% pada 2027 menambah beban valuasi"
+  },
+  {
+   "artikel_id": 27709,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "tidak relevan atau dampak kecil untuk IHSG"
+  },
+  {
+   "artikel_id": 27710,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "laporan sesi I, reaksi yang sudah terjadi"
+  },
+  {
+   "artikel_id": 27715,
+   "url": null,
+   "target": "IHSG",
+   "skor": 0,
+   "alasan": "isu kepercayaan MSCI sudah diketahui"
+  }
+ ],
+ "artikel_baru": [],
+ "asing": [],
+ "peristiwa_emiten": [],
+ "status_emiten": [],
+ "peristiwa_baru": [],
+ "catatan": {
+  "berita": "Fed hawkish, indeks global depak saham RI",
+  "asing": "Net asing sehari penuh 29 Des belum terbit saat laporan disusun. Sesi I: beli bersih Rp577,78 M di seluruh pasar (CNBC Indonesia).",
+  "penutup": "IHSG turun 1,03% ke 5.120,60 tertekan saham tambang akibat PMK 95/2026 dan rupiah lemah, meski asing tercatat beli bersih di sesi I; angka asing sehari penuh belum terkonfirmasi."
+ },
+ "saringan": [
+  {
+   "kode": "PKPK",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 5,
+   "alasan": "RSI 11, 20 hari -90%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 2,9x rata-rata",
+   "harga_acuan": 675.0,
+   "chg_pct": -3.57,
+   "vol_x": 2.86,
+   "rsi14": 11.1,
+   "atr": 524.0,
+   "nilai20": 10724566000,
+   "masuk_bawah": 412,
+   "masuk_atas": 675,
+   "stop_loss": -112,
+   "tp1": 1195,
+   "tp2": 1720,
+   "lot_contoh": 1,
+   "asing": false,
+   "buka_masuk": 665,
+   "buka_lewati": 685,
+   "nama": "Paragon Karya Perkasa Tbk.",
+   "top_buy": true,
+   "peringkat": 1
+  },
+  {
+   "kode": "NCKL",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 25, 20 hari -13%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 630.0,
+   "chg_pct": -4.55,
+   "vol_x": 1.85,
+   "rsi14": 24.8,
+   "atr": 23.99,
+   "nilai20": 21208227350,
+   "masuk_bawah": 615,
+   "masuk_atas": 630,
+   "stop_loss": 590,
+   "tp1": 650,
+   "tp2": 675,
+   "lot_contoh": 25,
+   "asing": false,
+   "buka_masuk": 620,
+   "buka_lewati": 640,
+   "nama": "Trimegah Bangun Persada",
+   "peringkat": 2
+  },
+  {
+   "kode": "PACK",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 27, 20 hari -34%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 218.0,
+   "chg_pct": -9.92,
+   "vol_x": 1.2,
+   "rsi14": 26.7,
+   "atr": 26.07,
+   "nilai20": 44727302660,
+   "masuk_bawah": 204,
+   "masuk_atas": 218,
+   "stop_loss": 177,
+   "tp1": 244,
+   "tp2": 270,
+   "lot_contoh": 24,
+   "asing": false,
+   "buka_masuk": 214,
+   "buka_lewati": 222,
+   "nama": "Abadi Nusantara Hijau Investama",
+   "peringkat": 3
+  },
+  {
+   "kode": "BRMS",
+   "setup": [
+    "rebound"
+   ],
+   "skor": 4,
+   "alasan": "RSI 28, 20 hari -34%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun",
+   "harga_acuan": 214.0,
+   "chg_pct": -5.31,
+   "vol_x": 0.69,
+   "rsi14": 27.5,
+   "atr": 19.12,
+   "nilai20": 320399369010,
+   "masuk_bawah": 204,
+   "masuk_atas": 214,
+   "stop_loss": 184,
+   "tp1": 232,
+   "tp2": 252,
+   "lot_contoh": 33,
+   "asing": false,
+   "buka_masuk": 210,
+   "buka_lewati": 218,
+   "nama": "Bumi Resources Minerals Tbk.",
+   "peringkat": 4
+  }
+ ],
+ "saringan_pantauan": [],
+ "rekap": {
+  "mulai": "2026-12-21",
+  "sampai": "2026-12-29",
+  "jenis": {
+   "Top Buy": {
+    "dikirim": 5,
+    "tidak_masuk": 1,
+    "target": 0,
+    "tp2": 0,
+    "sl": 0,
+    "waktu": 0,
+    "berjalan": 4,
+    "rata_selesai_pct": null,
+    "rata_berjalan_pct": -7.95
+   },
+   "Saringan rebound": {
+    "dikirim": 7,
+    "tidak_masuk": 1,
+    "target": 0,
+    "tp2": 0,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 5,
+    "rata_selesai_pct": -9.63,
+    "rata_berjalan_pct": -7.42
+   },
+   "Saham baru 10.00": {
+    "dikirim": 4,
+    "tidak_masuk": 0,
+    "target": 3,
+    "tp2": 1,
+    "sl": 1,
+    "waktu": 0,
+    "berjalan": 0,
+    "rata_selesai_pct": 3.47,
+    "rata_berjalan_pct": 6.65
+   },
+   "Rebound LQ45": {
+    "dikirim": 14,
+    "tidak_masuk": 5,
+    "target": 2,
+    "tp2": 0,
+    "sl": 6,
+    "waktu": 1,
+    "berjalan": 0,
+    "rata_selesai_pct": -1.76,
+    "rata_berjalan_pct": null
+   }
+  }
+ },
+ "teks": "🌇 <b>IHSG SORE</b>\nSelasa, 29 Des 2026 · 16.41 WIB\n\n<b>Tutup:</b> 5.120,60 (-1,03%)\n<b>Prediksi pagi:</b> naik 46% → ✅ BENAR\n     Dalam rentang: ✅ ya · Brier 0,21\n\n━━━━━━━━━━━━━━\n🔮 <b>Untuk Rabu, 30 Des 2026</b>\n\n<b>Peluang naik:</b> 46% ⚖️ netral\n<b>Rentang:</b> 5.052 – 5.189\n<b>Support:</b> 5.030\n\n💬 <i>IHSG turun 1,03% ke 5.120,60 tertekan saham tambang akibat PMK 95/2026 dan rupiah lemah, meski asing tercatat beli bersih di sesi I; angka asing sehari penuh belum terkonfirmasi.</i>\n\n📊 <b>Skor per blok</b> (gabungan -0,75)\n🔴 <b>Global -1</b>\n     EIDO -0,8%, Nasdaq -0,4%, S&amp;P -0,2%, yield AS 5,04% naik\n⚪ <b>Asing 0</b>\n     Net asing sehari penuh 29 Des belum terbit saat laporan disusun. Sesi I: beli bersih Rp577,78 M di seluruh pasar (CNBC Indonesia).\n🔴 <b>Teknikal -2</b>\n     di bawah MA20 5.255, di bawah MA50 5.219; LQ45 naik 12/turun 28\n⚪ <b>Berita 0</b>\n     Fed hawkish, indeks global depak saham RI\n📅 <b>Kalender:</b> tidak ada peristiwa besar 24 jam\n\n📈 <b>Ketepatan sejauh ini</b>\n• Sore: 9/22 = 41% ±21% (selalu naik: 38%)\n• Pagi: 15/27 = 56% ±19% (selalu naik: 36%)\n\n━━━━━━━━━━━━━━\n📋 <b>Rekap rekomendasi</b> (21 Des–29 Des)\n• <b>Top Buy</b>: 5 dikirim\n   ✅ 0 target · 🛑 0 SL · ⏳ 4 berjalan · ⛔ 1 tak masuk zona\n   rata berjalan -8,0%\n• <b>Saringan rebound</b>: 7 dikirim\n   ✅ 0 target · 🛑 1 SL · ⏳ 5 berjalan · ⛔ 1 tak masuk zona\n   rata selesai -9,6% · rata berjalan -7,4%\n• <b>Saham baru 10.00</b>: 4 dikirim\n   ✅ 3 target (1 TP2) · 🛑 1 SL · ⏳ 0 berjalan\n   rata selesai +3,5% · rata berjalan +6,7%\n• <b>Rebound LQ45</b>: 14 dikirim\n   ✅ 2 target · 🛑 6 SL · ⌛ 1 habis waktu · ⏳ 0 berjalan · ⛔ 5 tak masuk zona\n   rata selesai -1,8%\n\n━━━━━━━━━━━━━━\n🔎 <b>Saringan untuk 30 Des</b> · 4 saham\n<i>Dari 137 saham likuid · IHSG di bawah MA20</i>\n\n⭐ <b>TOP BUY: PKPK</b> · Rebound ★5\n   675 (-3,6%) · vol 2,9x\n   Masuk 412–675 · SL -112\n   Buka ≤665 masuk awal · ≥685 lewati\n   TP1 1.195 · TP2 1.720 · 1 lot\n   <i>RSI 11, 20 hari -90%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun; volume 2,9x rata-rata</i>\n   <i>Rebound dengan skor tertinggi. Belum terbukti lebih unggul dari rebound lain; hasilnya dicatat terpisah di rekap sore.</i>\n\n🟢 <b>Rebound lain — rencana beli pagi</b> · 3\n<i>Dibuka turun = masuk awal · dibuka naik = lewati · datar = tunggu laporan 09.15.</i>\n\n<b>NCKL</b> · ★4 · 630 (-4,5%) · vol 1,9x\n   Masuk 615–630 · SL 590\n   Buka ≤620 masuk awal · ≥640 lewati\n   TP1 650 · TP2 675 · 25 lot\n   <i>RSI 25, 20 hari -13%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>PACK</b> · ★4 · 218 (-9,9%) · vol 1,2x\n   Masuk 204–218 · SL 177\n   Buka ≤214 masuk awal · ≥222 lewati\n   TP1 244 · TP2 270 · 24 lot\n   <i>RSI 27, 20 hari -34%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<b>BRMS</b> · ★4 · 214 (-5,3%) · vol 0,7x\n   Masuk 204–214 · SL 184\n   Buka ≤210 masuk awal · ≥218 lewati\n   TP1 232 · TP2 252 · 33 lot\n   <i>RSI 28, 20 hari -34%; IHSG lemah (rebound lebih sering berhasil); kemarin masih turun</i>\n\n<i>Dijeda setelah kena SL: ADMR (SL 29/12), AMMN (SL 23/12), ANTM (SL 29/12), ITMG (SL 23/12), JPFA (SL 29/12), MEDC (SL 29/12), SMGR (SL 22/12), SMIL (SL 28/12), TAPG (SL 22/12)</i>\n\n<i>Daftar final dikirim di laporan pagi (bisa berubah karena data asing dan berita).</i>"
+}
